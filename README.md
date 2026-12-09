@@ -253,7 +253,32 @@ npm run build
 
 The output is generated in `build/`. Deploy that directory to a static host such as GitHub Pages, Netlify, or Vercel. Ensure `public/data/latest.json` and `public/data/editions/` are included in the build.
 
-Because the application fetches `/data/latest.json`, deploy it at the same path expected by the hosting provider. If the site is hosted under a repository subdirectory, set the React `homepage` or hosting configuration appropriately.
+### Vercel
+
+This repository includes `vercel.json` for a standard Create React App deployment. Deploy directly from the repository root:
+
+1. Import the repository in Vercel.
+2. Leave the framework preset as Create React App.
+3. Leave the root directory empty.
+4. Deploy.
+
+Vercel uses `npm run build`, serves the generated `build/` directory, and routes non-data application URLs back to `index.html`. Requests for `/data/*` continue to serve the generated JSON files and are sent with `Cache-Control: no-store`.
+
+If Vercel reports that `public/index.html` is missing, verify that **Root Directory** is not set to `public/` or another subdirectory and redeploy from the latest GitHub branch. The repository root must contain `package.json` and `public/index.html`.
+
+### Netlify
+
+The repository includes `public/_redirects`, which allows client routes to fall back to `index.html` on Netlify. Use these settings:
+
+| Setting | Value |
+|---|---|
+| Base directory | Repository root |
+| Build command | `npm run build` |
+| Publish directory | `build` |
+
+### GitHub Pages and subdirectory hosting
+
+The package uses `"homepage": "."`, so generated asset URLs are relative. This makes the build suitable for hosting in a subdirectory. Commit the generated `build/` output only if your Pages workflow uses that directory directly.
 
 ## Data Format
 

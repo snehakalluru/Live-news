@@ -20,7 +20,7 @@ export default class Navbar extends Component {
     return (
       <header className="site-header">
         <div className="header-inner">
-          <a className="wordmark" href="/" aria-label="The Daily Brief home">
+          <a className="wordmark" href="./" aria-label="The Daily Brief home">
             <span className="wordmark-icon" aria-hidden="true">B</span>
             <span>THE DAILY <strong>BRIEF</strong></span>
           </a>
