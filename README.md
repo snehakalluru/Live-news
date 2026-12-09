@@ -335,6 +335,4 @@ The package uses `"homepage": "."`, so generated asset URLs are relative. This m
 - Add automated deployment after generated editions are committed
 - Replace local JSON storage with an API or database for larger-scale operation
 
-## License
 
-Add a license file before using or distributing this project as an open-source product.
