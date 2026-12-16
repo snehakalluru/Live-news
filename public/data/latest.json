@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-16T13:37:12.087430+00:00",
-  "edition": "evening",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T21:17:10.673825+00:00",
+  "edition": "morning",
+  "date": "2026-12-17",
   "articleCount": 60,
   "collectionWarnings": [],
   "articles": [
+    {
+      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+      "description": "Fans will need extra subscription for Champions League Skydance could show elite tournament on Channel 5 TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after the channel’s acquisition by the US giant Paramount Skydance , but fans face having to buy another subscription to watch the Champions League, which has been earmarked for the company’s streaming service Paramount+. Skydance has chosen to keep TNT, having considered selling it after completing an £83bn takeover of TNT’s parent company Warner Bros Discovery (WBD) in October. The TNT brand will be retained in the UK, where it also has exclusive rights for the Australian and French Open tennis grand slams and most of the England men’s cricket team’s winter tours. Continue reading...",
+      "summary": "Fans will need extra subscription for Champions League Skydance could show elite tournament on Channel 5 TNT Sports will continue to broadcast the Premier League and Prem Rugby in the UK next season after the channel’s acquisition by the US giant Paramount Skydance , but fans face having to buy another subscription to watch the Champions League, which has been earmarked for the company’s streaming service Paramount+. Skydance has chosen to keep TNT, having considered selling it after completing an £83bn takeover of TNT’s parent company Warner Bros Discovery (WBD) in October.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+      "imageUrl": "https://i.guim.co.uk/img/media/fb97ddfdbc0ed24f810fce85ebb273302f092c47/303_0_3187_2550/master/3187.jpg?width=140&quality=85&auto=format&fit=max&s=ebe338616e4d8eef7a059c2acbe3a73f",
+      "author": "Exclusive by Matt Hughes",
+      "publishedAt": "2026-12-16T15:36:32+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
     {
       "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
       "description": "USL team is no more due to not having a stadium, which reflects the failings of a sports model solely focused on revenue The Oakland Roots seemed to have everything going for them, all of the things aligned that help a minor league sports team thrive. A large, eager, affluent market. Interesting and distinctive jerseys . A compelling message. An obvious sensibility for branding. In the second-tier United Soccer League (USL) Championship, the Roots drew upwards of 8,000 fans per home game in their 2025 season, and just under 6,000 in 2026, setting a high-water mark at 26,575. While the drop off was significant, this past season’s number was still good for the ninth-best in the 25-team league and very respectable for a lower league soccer team, especially one with a Major League Soccer franchise across the bay and plenty of other big league competition close by, albeit very much not in Oakland proper. Continue reading...",
@@ -15,17 +26,6 @@
       "publishedAt": "2026-12-16T10:00:35+00:00",
       "source": "The Guardian",
       "category": "sports"
-    },
-    {
-      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-      "description": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence. Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raised the issue directly with the cabinet secretary, Antonia Romeo. Continue reading...",
-      "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weapons UK politics live – latest updates Business live – latest updates Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence. Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raised the issue directly with the cabinet secretary, Antonia Romeo.",
-      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-      "imageUrl": "https://i.guim.co.uk/img/media/7f6995a23d5d3f6329ff0534734e33fbe49f1a39/0_0_3313_2652/master/3313.jpg?width=140&quality=85&auto=format&fit=max&s=54f8b67b1b85ba7dd35162c939c67036",
-      "author": "Robert Booth and Kiran Stacey",
-      "publishedAt": "2026-12-15T11:11:55+00:00",
-      "source": "The Guardian",
-      "category": "technology"
     },
     {
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
@@ -50,15 +50,48 @@
       "category": "science"
     },
     {
-      "title": "Nandy says new BBC licence fee will be £100 for poorer households – UK politics live",
-      "description": "Nandy says existing BBC licence fee concessions would remain in place Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. We should be tough on salaries. There are inflated salaries I can’t justify. Continue reading...",
-      "summary": "We should be tough on salaries. There are inflated salaries I can’t justify.",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-      "imageUrl": "https://i.guim.co.uk/img/media/583656d05838d457f38c3fa388ace431a9c62a50/449_0_4910_3928/master/4910.jpg?width=140&quality=85&auto=format&fit=max&s=c7cdace61dfd58448a531012193d8950",
-      "author": "Andrew Sparrow",
-      "publishedAt": "2026-12-16T13:25:25+00:00",
+      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "description": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books. The physical copies were set to be destroyed in a process known as “destructive scanning”, in which a book’s spine is cut off so its pages can be fed through a scanner. Continue reading...",
+      "summary": "Tech company’s ‘destructive scanning’ project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly set out to buy and digitise as many as 20m books.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+      "imageUrl": "https://i.guim.co.uk/img/media/f08bc69f7c287bc38d47c342528b604b2f0d869b/178_0_1875_1500/master/1875.jpg?width=140&quality=85&auto=format&fit=max&s=b23d872e4fb4f0f35f1506e88007e2cb",
+      "author": "Emma Loffhagen",
+      "publishedAt": "2026-12-16T18:39:55+00:00",
       "source": "The Guardian",
-      "category": "world"
+      "category": "technology"
+    },
+    {
+      "title": "Some football clubs have looked to profit from associated charities, report claims",
+      "description": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. The vital role that football club charities (FCCs) play in England and Wales is outlined in a report by a team of sports lecturers at Liverpool John Moores University published on Wednesday. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes. Continue reading...",
+      "summary": "Concerns over charges to charities and transparency Calls for independent regulator to become involved Some clubs have been seeking to make money from their associated charities, a report has claimed, prompting calls for the independent football regulator to bring the charity sector under its supervision. It shows how, amid the cost of living crisis and cuts to social care, local communities have become increasingly reliant on FCCs for public services such as dementia care, dental care, homelessness, cancer aftercare, food banks, social isolation and crime reduction programmes.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
+      "imageUrl": "https://i.guim.co.uk/img/media/7162fbfbdbdd71cf2bede9b0a2bd7d11a6d331c1/421_0_4482_3586/master/4482.jpg?width=140&quality=85&auto=format&fit=max&s=1e4aa922d4065e5b486ea8c2d3851949",
+      "author": "Andy Hunter",
+      "publishedAt": "2026-12-16T17:56:32+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "They were laid off in the AI boom. But they’re still betting on tech",
+      "description": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. She worried she’d be too upset to write them if she was cut, so she decided to get ahead. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job. Continue reading...",
+      "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would slash its workforce, the 46-year-old executive drafted farewell notes before going to bed. A generic 6am email the next morning, 31 March, confirmed her fears – she and thousands of her co-workers were out of a job.",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
+      "imageUrl": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=140&quality=85&auto=format&fit=max&s=8982e0bb08444646fd46b89b967c4a5a",
+      "author": "Sanya Mansoor",
+      "publishedAt": "2026-12-16T17:00:49+00:00",
+      "source": "The Guardian",
+      "category": "technology"
+    },
+    {
+      "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+      "description": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. “This is not hyperbole. Defendants are playing Russian roulette with the lives of every resident in each of our states,” the complaint states. Continue reading...",
+      "summary": "States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety, comparing AI to nuclear weapons A group of four US states ⁠sued leading American and Chinese AI ⁠companies on Wednesday, alleging that the danger of their technology is similar to that of nuclear weapons, and asked a federal court to “protect the public” from “risks more profound than perhaps any we have yet faced”. Defendants are playing Russian roulette with the lives of every resident in each of our states,” the complaint states.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+      "imageUrl": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=cf330c4251c3bcf38c3eeb132671b440",
+      "author": "Alba Asenjo Domínguez and agency",
+      "publishedAt": "2026-12-16T15:25:57+00:00",
+      "source": "The Guardian",
+      "category": "technology"
     },
     {
       "title": "Why cyber hacking is helping revive technology many thought obsolete",
@@ -83,17 +116,6 @@
       "category": "business"
     },
     {
-      "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
-      "description": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . The PP – which has repeatedly accused the socialist-led administration of the outgoing prime minister, Pedro Sánchez, of being mired in corruption – was forced on to the back foot on Tuesday after one of its former interior ministers was jailed for 12 years for his role in an illegal police operation. Continue reading...",
-      "summary": "Jorge Fernández Díaz’s 12-year sentence for role in illegal police operation will embarrass party that has repeatedly accused outgoing PM of corruption A damning, high-level corruption case has resurfaced to embarrass Spain’s conservative People’s party (PP) as it prepares to return to government after winning last month’s snap general election . The PP – which has repeatedly accused the socialist-led administration of the outgoing prime minister, Pedro Sánchez, of being mired in corruption – was forced on to the back foot on Tuesday after one of its former interior ministers was jailed for 12 years for his role in an illegal police operation.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
-      "imageUrl": "https://i.guim.co.uk/img/media/3c745c304beed89d10951d88d7cff5b44f8e3ef0/0_61_2667_2133/master/2667.jpg?width=140&quality=85&auto=format&fit=max&s=c48e9b347be15a70d4286a5328f88adc",
-      "author": "Sam Jones in Madrid",
-      "publishedAt": "2026-12-16T11:18:18+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
       "title": "The Knicks waited 53 years for a championship. How did it all go wrong so quickly?",
       "description": "Less than six months after ending a drought stretching back to 1973, the Knicks are beset by injuries, losing streaks and controversies of their own making Basketball is tenderly interwoven into New York City and the love for the game radiates throughout the five boroughs. From kids dribbling down the sidewalk accompanied by the sharp “ping” of a ball to the need for three professional teams to satiate the city’s appetite for the sport. This infatuation became even more evident after the Knicks’ title win. A fandom whose identity was built upon dismal results finally witnessed a campaign worthy of the Larry O’Brien championship trophy. After more than half a century of waiting, streets overflowed and lampposts were mounted. All is finally well in the mecca of basketball, but if only it were that simple. Continue reading...",
       "summary": "Less than six months after ending a drought stretching back to 1973, the Knicks are beset by injuries, losing streaks and controversies of their own making Basketball is tenderly interwoven into New York City and the love for the game radiates throughout the five boroughs. All is finally well in the mecca of basketball, but if only it were that simple.",
@@ -105,15 +127,15 @@
       "category": "sports"
     },
     {
-      "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
-      "description": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale. Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers. Continue reading...",
-      "summary": "Founder says making decorative stone an option again in construction is ‘how beautiful cities get built’ Britain is entering a new stone age with the opening next year of the UK’s first robot-powered stone factory to carve decorative stone at industrial speed and scale. Its founder says the new technology will help revive a dwindling heritage craft by creating new work for skilled masons and making the profession more accessible to women, people with disabilities and older workers.",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
-      "imageUrl": "https://i.guim.co.uk/img/media/afa236bfe8a45f18d8ca6433ecba4efe1cf87f62/1388_228_3268_2616/master/3268.jpg?width=140&quality=85&auto=format&fit=max&s=a8b209408218af57b610d327c3b46c1c",
-      "author": "Amelia Hill",
-      "publishedAt": "2026-12-16T08:00:33+00:00",
-      "source": "The Guardian",
-      "category": "technology"
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "description": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d537/live/1a5f1900-f917-11f1-a177-cdd300155b36.jpg",
+      "author": "",
+      "publishedAt": "2026-12-16T06:09:13+00:00",
+      "source": "BBC News",
+      "category": "world"
     },
     {
       "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
@@ -127,15 +149,15 @@
       "category": "world"
     },
     {
-      "title": "Cherki runs show as Manchester City rout 10-man Bradford to reach semis",
-      "description": "As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. Yet the League One side’s trip to Manchester City was finished as a contest in the space of seven minutes; thereafter they were putty in the hands of Rayan Cherki. It felt inevitable that City’s superior talent pool and numerical advantage would come home to roost at some stage, especially after Matthew Pennington’s seventh-minute red card for tripping Antoine Semenyo, who was through on goal. And although Bradford battled their way to half-time just 2-0 down after the early ­disaster – they were already 1-0 down by then – they were undone again in an eight-minute City onslaught at the start of the second half, with Cherki the lock-picker in chief. Continue reading...",
-      "summary": "As a third-tier club facing the modern day kings of the Carabao Cup, some old football truisms felt relevant to Bradford’s task: keep it tight, nothing silly early on, get through the opening 20 minutes unscathed. And although Bradford battled their way to half-time just 2-0 down after the early ­disaster – they were already 1-0 down by then – they were undone again in an eight-minute City onslaught at the start of the second half, with Cherki the lock-picker in chief.",
-      "url": "https://www.theguardian.com/football/2026/dec/15/manchester-city-bradford-carabao-cup-quarter-final-match-report",
-      "imageUrl": "https://i.guim.co.uk/img/media/211ba6c0d103b35c1b50c328092c869851b7292c/362_0_3400_2720/master/3400.jpg?width=140&quality=85&auto=format&fit=max&s=e02fb090396bd053e0517b4e63589a07",
-      "author": "Dominic Booth at the Etihad Stadium",
-      "publishedAt": "2026-12-15T22:00:26+00:00",
+      "title": "New Israeli foreign minister promises to crack down on settler violence",
+      "description": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing. Continue reading...",
+      "summary": "Yair Lapid hopes to rebuild EU relations even as new government backs settlement expansion across occupied Palestine Israel’s new foreign minister promised to crack down on militant Israeli extremists as he sought to rebuild relations with the EU, even as the new government continues to back settlement expansion across occupied Palestine. Yair Lapid, who took up his post as Israel’s foreign minister last week, was speaking alongside the EU’s foreign policy chief, Kaja Kallas, who became the first foreign leader to visit Israel since Gadi Eisenkot’s new government took office with a promise to restore Israel’s international standing.",
+      "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+      "imageUrl": "https://i.guim.co.uk/img/media/34fdc38faadcdb230eca12430237eff955281981/330_0_5006_4005/master/5006.jpg?width=140&quality=85&auto=format&fit=max&s=84e3f4a4f88d7aff18a9a0cb29facd26",
+      "author": "Jennifer Rankin in Brussels and Emma Graham-Harrison in Jerusalem",
+      "publishedAt": "2026-12-15T20:31:46+00:00",
       "source": "The Guardian",
-      "category": "sports"
+      "category": "world"
     },
     {
       "title": "BP predicts fossil fuel demand will not start to fall until 2035 as it refocuses on production",
@@ -147,6 +169,17 @@
       "publishedAt": "2026-12-15T19:02:17+00:00",
       "source": "The Guardian",
       "category": "business"
+    },
+    {
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "description": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
+      "author": "",
+      "publishedAt": "2026-12-15T14:06:38+00:00",
+      "source": "BBC News",
+      "category": "technology"
     },
     {
       "title": "Olsen, Stephen A … McVay? The candidates to replace Troy Aikman on Monday Night Football",
@@ -180,17 +213,6 @@
       "publishedAt": "2026-12-15T10:00:00+00:00",
       "source": "NPR",
       "category": "health"
-    },
-    {
-      "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
-      "description": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus. Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the government. Continue reading...",
-      "summary": "Mehri Talebi Darestani detained after growing criticism of government as leaders seek to sustain wartime consensus A militant advocate of Iran’s compulsory hijab laws has been arrested for disturbing the peace in a sign that the country’s authorities are losing patience with perceived extremists at a time when they are seeking wartime consensus. Mehri Talebi Darestani, a former official at the Tehran Headquarters for the Promotion of Virtue and Prevention of Vice, was arrested on Sunday for “propaganda activity” after she defied judicial instructions not to use social media to attack the government.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
-      "imageUrl": "https://i.guim.co.uk/img/media/9cbe88b0f8a92dc7527f0d5dea3a47e73173f873/93_0_440_352/master/440.jpg?width=140&quality=85&auto=format&fit=max&s=b71063e0739a0b16aaefbc4bd233e509",
-      "author": "Patrick Wintour Diplomatic editor",
-      "publishedAt": "2026-12-15T06:00:12+00:00",
-      "source": "The Guardian",
-      "category": "world"
     },
     {
       "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
@@ -249,7 +271,7 @@
     },
     {
       "title": "Trump, Putin and Xi: I fear the world’s biggest nuclear powers are recklessly weaponising the cosmos | Simon Tisdall",
-      "description": "They don’t seem content with merely destroying Earth. It’s hard to fathom the mentality that believes any of this is remotely necessary or safe China’s unprecedented test of an advanced space-based weapon , Russia’s reported plan to deploy a nuclear-armed satellite within 60 days and a US admission that it already possesses a space-based arsenal have highlighted how Earth’s big three nuclear powers are recklessly projecting their rivalries across the heavens. Weaponisation of space is not a new problem. But like the growth of AI, which is feeding this nightmare, it’s happening with accelerating speed and largely absent agreed legal or regulatory limits. Today’s race for space recalls neocolonialist 19th-century pioneering free-for-alls such as the US’s “ manifest destiny ” delusion and Europe’s destructive “ scramble for Africa ”. Everything is up for grabs; the strongest win. A new set of ground rules for space is urgently required. Competitive despoliation and exploitation of once-pristine outer space is an abomination potentially surpassing even the degradation and pollution humankind has inflicted on Earth. It’s akin to spraying graffiti on a cathedral. It’s a moral offence against creation, an environmental obscenity that will come back to haunt its perpetrators, and an affront to fundamental ideas of international law and cooperation mirroring the implosion of the earthbound rules-based order. Fear and greed drive weaponisation . Still at work is Dr Strangelove’s quack logic that if we don’t do it, our enemies will. There are the commercial motives, exemplified by Elon Musk’s datacentres in space and the US government’s $300bn plans to mine the moon . And for military types, space is less the final frontier, more the ultimate battlefield. Simon Tisdall is a Guardian foreign affairs commentator Continue reading...",
+      "description": "They don’t seem content with merely destroying Earth. It’s hard to fathom the mentality that believes any of this is remotely necessary or safe China’s unprecedented test of an advanced space-based weapon , Russia’s reported plan to deploy a nuclear-armed satellite within 60 days and a US admission that it already possesses a space-based arsenal have highlighted how Earth’s big three nuclear powers are recklessly projecting their rivalries across the heavens. Weaponisation of space is not a new problem. But like the growth of AI, which is feeding this nightmare, it’s happening with accelerating speed and largely absent agreed legal or regulatory limits. Today’s race for space recalls neocolonialist 19th-century pioneering free-for-alls such as the US’s “ manifest destiny ” delusion and Europe’s destructive “ scramble for Africa ”. Everything is up for grabs; the strongest win. A new set of ground rules for space is urgently required. Competitive despoliation and exploitation of once-pristine outer space is an abomination potentially surpassing even the degradation and pollution humankind has inflicted on Earth. It’s akin to spraying graffiti on a cathedral. It’s a moral offence against creation, an environmental obscenity that will come back to haunt its perpetrators, and an affront to fundamental ideas of international law and cooperation mirroring the implosion of the earthbound rules-based order. Fear and greed drive weaponisation . Still at work is Dr Strangelove’s quack logic that if we don’t do it, our enemies will. There are the commercial motives, exemplified by Elon Musk’s datacentres in space and the US government’s $300bn plans to mine the moon . And for military types, space is less the final frontier, more the ultimate battlefield. Continue reading...",
       "summary": "Weaponisation of space is not a new problem. A new set of ground rules for space is urgently required.",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/14/destroying-earth-biggest-nuclear-powers-space-trump-putin-xi",
       "imageUrl": "https://i.guim.co.uk/img/media/5d80d838c0122c0519bd60127b14ae3a44f1f813/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e9910b7d9371b1f5d158461aba9dcb5b",
@@ -358,15 +380,268 @@
       "category": "science"
     },
     {
-      "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "title": "Liverpool v Bournemouth: Carabao Cup quarter-final – live",
+      "description": "⚽ Carabao Cup updates from 8pm GMT kick-off ⚽ Live scores | Ekitiké’s return delayed | Email Scott Bournemouth kick off in their fancy shirts. Come to think about it, Clean Marshmallow Colourway would have been a good title for an album by one of those try-hard sixties revivalists who were ten-a-penny in the 1990s. The teams are out! Liverpool are in red with white flashes, their 1989-90 throwback kit. To a certain generation, then, it screams Candy. Bournemouth then pick up and run with this bad-for-your-teeth theme, as the third kit they’re sporting tonight is based on a “clean marshmallow colourway”, or off-white as it was known during the previously 500 or so years Modern English has been spoken. We’ll be off in a couple of minutes. Continue reading...",
+      "summary": "⚽ Carabao Cup updates from 8pm GMT kick-off ⚽ Live scores | Ekitiké’s return delayed | Email Scott Bournemouth kick off in their fancy shirts. We’ll be off in a couple of minutes.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/16/liverpool-v-bournemouth-carabao-cup-quarter-final-live",
+      "imageUrl": "https://i.guim.co.uk/img/media/4fa0038acbb8c766e10251af02a1ac0db10e40b3/211_188_2497_1998/master/2497.jpg?width=140&quality=85&auto=format&fit=max&s=b76df50c869b582c3a7a27aad0119bf5",
+      "author": "Scott Murray",
+      "publishedAt": "2026-12-16T21:05:03+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Inter v Arsenal, Leuven v Chelsea and more: Women’s Champions League – live",
+      "description": "⚽ Updates from 8pm GMT games as league stage concludes ⚽ Top 100 players in the world | WCL table | Email Niall Plenty of the world’s best players are in action tonight, including eight of the top 10 – but not our No 1. Catch up with our annual list here: Bayern Munich: Mahmutovic, Gwinn, Viggosdottir, Ballisager, Kett, Zadrazil, Amani, Dallmann, Harder, Buhl, Tanikawa. Subs: Klink, Gilles, Eriksson, Potsi, Damnjanovic, Mattner-Trembleau, Sehitler, Naschenweng, Proost, Dunst, Imade. Continue reading...",
+      "summary": "⚽ Updates from 8pm GMT games as league stage concludes ⚽ Top 100 players in the world | WCL table | Email Niall Plenty of the world’s best players are in action tonight, including eight of the top 10 – but not our No 1. Subs: Klink, Gilles, Eriksson, Potsi, Damnjanovic, Mattner-Trembleau, Sehitler, Naschenweng, Proost, Dunst, Imade.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/16/inter-v-arsenal-leuven-v-chelsea-and-more-womens-champions-league-live",
+      "imageUrl": "https://i.guim.co.uk/img/media/023704261a33d81b35526889382b0e9208d2602d/370_474_1888_1511/master/1888.jpg?width=140&quality=85&auto=format&fit=max&s=71de5a4557ad5b5ed81ce30ba57b2062",
+      "author": "Niall McVeigh",
+      "publishedAt": "2026-12-16T21:04:41+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Voting firm Smartmatic asks judge to force Fox to share details on ouster of Maria Bartiromo",
+      "description": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts to get details on the network’s decision to abruptly part ways with longtime host Maria Bartiromo, a co-defendant in the case. In a filing on Tuesday, Smartmatic asked David B Cohen, the New York state supreme court justice, to overturn a determination last week by a judicial hearing officer that the company was not entitled to further discovery regarding Bartiromo’s unexplained departure, as the voting technology company had requested in September. Continue reading...",
+      "summary": "Ex-Fox News host is a defendant in ongoing lawsuit against network over its coverage of the 2020 presidential election Smartmatic, which sued Fox Corporation in early 2021 over Fox News Channel’s coverage of the voting technology’s role in the 2020 presidential election, is doubling down on efforts to get details on the network’s decision to abruptly part ways with longtime host Maria Bartiromo, a co-defendant in the case. In a filing on Tuesday, Smartmatic asked David B Cohen, the New York state supreme court justice, to overturn a determination last week by a judicial hearing officer that the company was not entitled to further discovery regarding Bartiromo’s unexplained departure, as the voting technology company had requested in September.",
+      "url": "https://www.theguardian.com/media/2026/dec/16/smartmatic-fox-news-maria-bartiromo-lawsuit",
+      "imageUrl": "https://i.guim.co.uk/img/media/9ad4c770401b8fdef9c530f6ab8ca341bdee05d3/0_92_2386_1909/master/2386.jpg?width=140&quality=85&auto=format&fit=max&s=93518907ecab3bdf8b504ade4a0f9b90",
+      "author": "Jeremy Barr in Washington",
+      "publishedAt": "2026-12-16T20:59:39+00:00",
+      "source": "The Guardian",
+      "category": "business"
+    },
+    {
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "description": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case. Continue reading...",
+      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury verdict ⁠against him for defaming New York-based writer E Jean Carroll in 2019 when he denied her rape allegation and said she made up the claim to boost sales of her book. The ⁠high court took up the ⁠justice department’s appeal of ​a lower court’s decision rejecting its attempt to substitute the US government in place of Trump as the defendant in the case.",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "imageUrl": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&quality=85&auto=format&fit=max&s=7dca20b90666623014f52b101aa73ebb",
+      "author": "Uwa Ede-Osifo (now); Lucy Campbell, Shannon Ho and Tom Ambrose (earlier)",
+      "publishedAt": "2026-12-16T20:57:44+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "description": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”. Continue reading...",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "imageUrl": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=140&quality=85&auto=format&fit=max&s=50152c74bfe52d3aae9746e2544c3988",
+      "author": "Leyland Cecco in Toronto",
+      "publishedAt": "2026-12-16T20:48:09+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+      "description": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries. Continue reading...",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military said it was carrying out military operations in Israeli-occupied southern Syria on Wednesday when an artillery shell struck a post belonging to the UN disengagement observer force (Undof) – UN peacekeepers stationed in a buffer zone between Syria and Israel since the 1970s to maintain a ceasefire between the two countries.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+      "imageUrl": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=140&quality=85&auto=format&fit=max&s=a4558526fb536b89f1b2de6bbbaeb29e",
+      "author": "William Christou in Beirut",
+      "publishedAt": "2026-12-16T20:19:39+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
+      "description": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino handed over a gold‑finished trophy. If that rings a bell, the throwbacks largely ended there. This time there was no Salt Bae to defile the party , no Lionel Messi to crown a lifetime’s work . Instead Marquinhos did a moderate impression of somebody thrilled to lift the Intercontinental Cup and Paris Saint-Germain, snug in their home from home, could add volume to the bulk of evidence that they sit supreme in this curious chapter of football history. They had beaten Mamelodi Sundowns , the African champions, 2-0 thanks to slickly worked goals from Ferran Torres and Quentin Ndjantou. Behind the north end a bank of PSG ultras celebrated going global, just as they had in the same place 12 months ago. Villa Park last week , Qatar’s fifth-largest venue the next. Continue reading...",
+      "summary": "Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s past and future On a stage in the outer reaches of Doha, Gianni Infantino handed over a gold‑finished trophy. Instead Marquinhos did a moderate impression of somebody thrilled to lift the Intercontinental Cup and Paris Saint-Germain, snug in their home from home, could add volume to the bulk of evidence that they sit supreme in this curious chapter of football history.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
+      "imageUrl": "https://i.guim.co.uk/img/media/1c0b021facc112db53c9076da21b125ae2b5a07e/0_0_5382_4306/master/5382.jpg?width=140&quality=85&auto=format&fit=max&s=7c54e243e69f02d93caf710bde1b4022",
+      "author": "Nick Ames at the Ahmad bin Ali Stadium",
+      "publishedAt": "2026-12-16T20:00:11+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Israel approves new settlement expansion in occupied West Bank",
+      "description": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government on Wednesday and promised more construction in occupied Palestine. Continue reading...",
+      "summary": "Eisenkot administration welcomes plan for construction of thousands of homes as council grants official status to three ‘outposts’ Israel has approved the construction of thousands of homes in the occupied West Bank and given official status to three “outposts”, the wildcat settlements linked to most extremist violence against Palestinians. The defence minister, Avidgor Lieberman, a settler himself, welcomed the first settlement expansion under Israel’s new government on Wednesday and promised more construction in occupied Palestine.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+      "imageUrl": "https://i.guim.co.uk/img/media/55d911f9e8f2de2d60cd7a84dcc83535d444aea3/731_181_6439_5152/master/6439.jpg?width=140&quality=85&auto=format&fit=max&s=9b5328ded7b535b1025f3d36555db619",
+      "author": "Emma Graham-Harrison in Jerusalem",
+      "publishedAt": "2026-12-16T19:45:50+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Burnham to bring in laws for openness about lobbying after Mandelson scandal",
+      "description": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light on lobbying after the Peter Mandelson scandal. The government promised on Wednesday to increase transparency, with a complete overhaul of the current system which requires only limited disclosure of lobbying activity. Continue reading...",
+      "summary": "Exclusive: Government promises overhaul of system that currently requires only limited disclosure of activity Andy Burnham’s government is to bring in laws to shine more light on lobbying after the Peter Mandelson scandal. The government promised on Wednesday to increase transparency, with a complete overhaul of the current system which requires only limited disclosure of lobbying activity.",
+      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-to-bring-in-laws-to-shine-light-on-lobbying-after-mandelson-scandal",
+      "imageUrl": "https://i.guim.co.uk/img/media/682d5bca18ad7a7cca23db3cc0f513c8587e1701/0_93_1305_1043/master/1305.jpg?width=140&quality=85&auto=format&fit=max&s=f0bc8836810629e1d218fb30beca1f4c",
+      "author": "Rowena Mason Whitehall editor",
+      "publishedAt": "2026-12-16T19:43:18+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
+      "description": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the government’s plan to force every household to fund the broadcaster, as ministers unveiled the first cut to its licence fee in history. Lisa Nandy, the culture secretary, confirmed the “national media licence” would cost every household £150 a year from 2028, instead of the £180 licence fee that 23m households pay now. Continue reading...",
+      "summary": "Corporation was cut out of final discussions and is now drawing up projections for impact of proposals • Beyond the licence fee: five key measures proposed for the BBC’s future The BBC has been scrambling to work out whether it will be better off under the government’s plan to force every household to fund the broadcaster, as ministers unveiled the first cut to its licence fee in history. Lisa Nandy, the culture secretary, confirmed the “national media licence” would cost every household £150 a year from 2028, instead of the £180 licence fee that 23m households pay now.",
+      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
+      "imageUrl": "https://i.guim.co.uk/img/media/80e2cef6975ce3b0606da421494e08b3191e14d0/0_0_5761_4608/master/5761.jpg?width=140&quality=85&auto=format&fit=max&s=08c825a7e3229e584377d08702f4fd82",
+      "author": "Michael Savage Media editor",
+      "publishedAt": "2026-12-16T18:42:04+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+      "description": "Cushing poised to take charge after winter break He won WSL with Manchester City in 2016 Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushing to become their head coach. The Englishman has a contract until 2028 with the NWSL side but it is understood that Arsenal have agreed to pay the release clause, which sources have described as a “very substantial fee” for the ­women’s game, and the 42-year-old coach is poised to take over after the winter break in the Women’s Super League. Continue reading...",
+      "summary": "Cushing poised to take charge after winter break He won WSL with Manchester City in 2016 Arsenal Women have agreed a deal with ­Denver Summit that will allow Nick Cushing to become their head coach. The Englishman has a contract until 2028 with the NWSL side but it is understood that Arsenal have agreed to pay the release clause, which sources have described as a “very substantial fee” for the ­women’s game, and the 42-year-old coach is poised to take over after the winter break in the Women’s Super League.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
+      "imageUrl": "https://i.guim.co.uk/img/media/98adf56d8c21f1b5da646e353e3478c43af6e470/28_301_3294_2634/master/3294.jpg?width=140&quality=85&auto=format&fit=max&s=90df00c52b9359322470afbd71cd8afb",
+      "author": "Tom Garry",
+      "publishedAt": "2026-12-16T17:17:47+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+      "description": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will prop up the Premier League at Christmas, there may be mixed feelings about the news that Mauricio Pochettino, United’s head coach, has taken his first steps into horse racing. The Argentinian has agreed to head a racing and breeding syndicate but it is the toxic fallout from Sir Alex Ferguson’s co-ownership of Rock Of Gibraltar, a multiple Group One and Classic winner in 2002, that still haunts the memories of many of the team’s fans. Continue reading...",
+      "summary": "Old Trafford head coach becomes a racehorse part-owner Ferguson fallout over horse began club’s precipitous slide Manchester United managers and high-end racehorses have proved to be a volatile mix in the past, so as the club’s fans face up to the possibility that they will prop up the Premier League at Christmas, there may be mixed feelings about the news that Mauricio Pochettino, United’s head coach, has taken his first steps into horse racing. The Argentinian has agreed to head a racing and breeding syndicate but it is the toxic fallout from Sir Alex Ferguson’s co-ownership of Rock Of Gibraltar, a multiple Group One and Classic winner in 2002, that still haunts the memories of many of the team’s fans.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
+      "imageUrl": "https://i.guim.co.uk/img/media/8edd9c6d1a17e83dcd57643097cfae2bfccae6e1/972_182_6292_5033/master/6292.jpg?width=140&quality=85&auto=format&fit=max&s=b72d365c779902025dbca04216deeb59",
+      "author": "Greg Wood",
+      "publishedAt": "2026-12-16T17:11:03+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "description": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99e6/live/e2c1da70-f96e-11f1-8195-9b194497d3ab.jpg",
+      "author": "",
+      "publishedAt": "2026-12-16T16:45:38+00:00",
+      "source": "BBC News",
+      "category": "science"
+    },
+    {
+      "title": "Unrivaled heads west as Santa Monica OKs 15-year deal for women’s 3x3 league",
+      "description": "Women’s 3x3 basketball league signs 15-year lease Historic Barker Hangar to become league’s new home Unrivaled recently valued at $650m after two years Unrivaled is heading west as the 3x3 basketball league is moving its headquarters to California in 2028. The company will relocate to Santa Monica from Miami starting in its fourth season. The league signed a 15-year lease that was approved by the Santa Monica city council late on Tuesday night. Continue reading...",
+      "summary": "Women’s 3x3 basketball league signs 15-year lease Historic Barker Hangar to become league’s new home Unrivaled recently valued at $650m after two years Unrivaled is heading west as the 3x3 basketball league is moving its headquarters to California in 2028. The league signed a 15-year lease that was approved by the Santa Monica city council late on Tuesday night.",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/unrivaled-womens-basketball-santa-monica-miami-move",
+      "imageUrl": "https://i.guim.co.uk/img/media/dfdd018d329e12a362efa779bfa1d396c0f8c6fe/520_0_4678_3745/master/4678.jpg?width=140&quality=85&auto=format&fit=max&s=a771ef5bb9d592f85aa1af7a9c3d073f",
+      "author": "Agencies",
+      "publishedAt": "2026-12-16T16:31:51+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
+      "description": "Spain last hosted event at Valderrama in 1997 ‘It’s an incredible honour to help design the course’ Rory McIlroy will help to design the course for the 2031 Ryder Cup in Spain. The six-time major champion will collaborate with the renowned golf architect Gil Hanse and his design partner Jim Wagner on the new championship course at ­Camiral in Catalonia. Work has begun on the course that is scheduled to open late in 2029. It will be the first time Spain has hosted the event since 1997 when Seve ­Ballesteros famously led Europe to victory at Valderrama. Continue reading...",
+      "summary": "Spain last hosted event at Valderrama in 1997 ‘It’s an incredible honour to help design the course’ Rory McIlroy will help to design the course for the 2031 Ryder Cup in Spain. Work has begun on the course that is scheduled to open late in 2029.",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
+      "imageUrl": "https://i.guim.co.uk/img/media/ac4aa9646d6a7c7db367c65a93f25c06dd093332/538_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=560d72fedbf76d2f0b28147ddbe56921",
+      "author": "Press Association",
+      "publishedAt": "2026-12-16T16:24:10+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Galaxy discovery casts light on how stars form",
+      "description": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "summary": "Researchers say the discovery means we can view gas with evidence of the universe's first explosions.",
+      "url": "https://www.bbc.co.uk/news/articles/c8p3v0l3v1zko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d948/live/5f4d0f40-f958-11f1-b36e-f5b06db2f034.jpg",
+      "author": "",
+      "publishedAt": "2026-12-16T16:10:04+00:00",
+      "source": "BBC News",
+      "category": "science"
+    },
+    {
+      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+      "description": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdbd/live/945e3830-f962-11f1-8195-9b194497d3ab.jpg",
+      "author": "",
+      "publishedAt": "2026-12-16T16:02:12+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Young Australian paceman Mahli Beardman bought for $750,000 in IPL auction",
+      "description": "The 21-year-old snapped up by Delhi Capitals Spencer Johnson joins Lucknow for $337,000 Mahli Beardman has scooped a handsome pay-day after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction. The 21-year-old will make his IPL debut next March for the Delhi Capitals, who won the battle for the Western Australian’s signature on Wednesday, eventually snapping him up for $A750,000, effectively twice as much as his base price. Continue reading...",
+      "summary": "The 21-year-old snapped up by Delhi Capitals Spencer Johnson joins Lucknow for $337,000 Mahli Beardman has scooped a handsome pay-day after the promising young Australian quick bowler found himself the subject of a bidding war at the Indian Premier League auction. The 21-year-old will make his IPL debut next March for the Delhi Capitals, who won the battle for the Western Australian’s signature on Wednesday, eventually snapping him up for $A750,000, effectively twice as much as his base price.",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/young-australian-paceman-mahli-beardman-bought-for-750000-in-ipl-auction",
+      "imageUrl": "https://i.guim.co.uk/img/media/445ce1e55a4bd8dc49934e14b4b251742125ced9/608_0_4126_3303/master/4126.jpg?width=140&quality=85&auto=format&fit=max&s=4f30d6cb22f19d7ae7153cc03160c481",
+      "author": "Australian Associated Press",
+      "publishedAt": "2026-12-16T15:51:09+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – as it happened",
       "description": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
       "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons.",
       "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
       "imageUrl": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=0e70da7a39ac7149cde8194bff95bc20",
       "author": "Jakub Krupa",
-      "publishedAt": "2026-12-16T13:12:21+00:00",
+      "publishedAt": "2026-12-16T15:43:40+00:00",
       "source": "The Guardian",
       "category": "world"
+    },
+    {
+      "title": "​The environmental impact of the proposed datacentre boom is fuelling a fierce backlash",
+      "description": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? Sign up here Few things have tested my patience this year quite like Marie. For days, I had rung a building management company to fix the broken heater in my bedroom but failed to get past “Marie, the AI-assistant”. In the rapid patter of an overly agreeable gen Z person, the chatbot falsely told me all employees were in calls, misspelled my name three times when taking my email address (“You’re right, A-J-I-T, Agit”), and refused to connect me with a human being. I am not the first to feel my blood boil while dealing with customer service bots, but I was making those calls while doing the final checks on an investigation into Europe’s datacentre boom. Together with journalists from Investigate Europe , Le Monde, El País, Die Zeit, and several more of Europe’s leading media organisations, we built the first public map of the continent’s datacentre pipeline and estimated the environmental toll it could take. Continue reading...",
+      "summary": "​Governments and tech companies are pushing for record expansion but people are demanding to have a say when the social and environmental costs are so high • Don’t get This Is Europe delivered to your inbox? I am not the first to feel my blood boil while dealing with customer service bots, but I was making those calls while doing the final checks on an investigation into Europe’s datacentre boom.",
+      "url": "https://www.theguardian.com/world/2026/dec/16/the-environmental-impact-of-the-proposed-datacentre-boom-is-creating-a-fierce-backlash",
+      "imageUrl": "https://i.guim.co.uk/img/media/2e6cebbdc93edfcd04f7445de550e1e428c6cb16/511_0_4893_3913/master/4893.jpg?width=140&quality=85&auto=format&fit=max&s=b79a17d02b2b9823e489a8a73b85d203",
+      "author": "Ajit Niranjan, Europe environment correspondent",
+      "publishedAt": "2026-12-16T15:25:41+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
+      "description": "British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they have repeatedly stuck their nebs into contentious institutions, policies and public debates. There was that time George IV blew public funds on an extravagant seaside party palace in Brighton, Charles I marched armed soldiers into parliament to arrest five MPs, and King Charles III sent “black spider” memos lobbying government ministers on everything from farming to architecture. More recently, the king’s son got in on the act, sticking his royal boot into the financial rules that are hampering the progress of the storied institution that is his beloved Aston Villa. It was interesting that Tuesday’s Football Daily found space not just for the Celebration Police, but for a statement from a representative of their National Crime Squad equivalent. I don’t have a strong position on “rehearsed” goal celebrations, but Mike Harrison’s proposal to ban them would remove one of the few moments of joy attributable to VAR: specifically, when a player scores and celebrates in an overblown fashion, even sometimes earning a yellow card for their troubles, only to see the goal ruled out for the tiniest of infractions. Irritation is temporary, schadenfreude lasts for ever” – Ed Taylor. There is no Welsh village called LLLLLWWWWWDDDDD ( Monday’s News, Bits and Bobs , full email edition) but llwyd means grey, llwydd means prosperity and llwyddiant means success … not sure if any of these words describe that run of results” – Siôn Shaggy. Continue reading...",
+      "summary": "British monarchs and members of the royal family have long been expected to remain above politics and commercial disputes to preserve constitutional impartiality but they have repeatedly stuck their nebs into contentious institutions, policies and public debates. There is no Welsh village called LLLLLWWWWWDDDDD ( Monday’s News, Bits and Bobs , full email edition) but llwyd means grey, llwydd means prosperity and llwyddiant means success … not sure if any of these words describe that run of results” – Siôn Shaggy.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/prince-william-aston-villa-football-daily-newsletter",
+      "imageUrl": "https://i.guim.co.uk/img/media/911553d188d256a68b1570f15c7fb2b4786cf3d1/3_0_2288_1830/master/2288.jpg?width=140&quality=85&auto=format&fit=max&s=af2fb1cc9f713f1dad07931977b6280c",
+      "author": "Barry Glendenning",
+      "publishedAt": "2026-12-16T15:19:21+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
+      "description": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup. Continue reading...",
+      "summary": "Mikel Arteta’s side had 102 injuries – 31 more than any side Chelsea (71 injuries) and Liverpool (65) made up top three Arsenal won last season’s Premier League despite also topping the injury table by a huge margin, a new report has found. Mikel Arteta’s side had 102 injuries from 1 July 2025 to 30 June 2026 – far ahead of the next-placed team, Chelsea, who had 71 injuries coming off a summer where they won the Club World Cup.",
+      "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+      "imageUrl": "https://i.guim.co.uk/img/media/4f78dcb4a682af5d6febe6e0d8d37db0ac1e2257/278_129_1873_1498/master/1873.jpg?width=140&quality=85&auto=format&fit=max&s=9a75a7859ca5443ee78286354c9e9e63",
+      "author": "Sean Ingle",
+      "publishedAt": "2026-12-16T15:00:42+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+      "description": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda7/live/451eeab0-f950-11f1-b36e-f5b06db2f034.jpg",
+      "author": "",
+      "publishedAt": "2026-12-16T14:21:56+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
+      "description": "IPL signings risk clash with key summer dates Kolkata sign former captain Ben Stokes for £1.2m England expect to benefit from the “huge amount of confidence” their 23-year-old bowler Sonny Baker will gain after Delhi Capitals paid INR 24 crore (just over £2m) to sign him up to the India Premier League for the first time, making him the most expensive England player in the competition’s history. As with all foreign players in Wednesday’s IPL auction, Baker’s salary is capped at INR 18 crore (£1.53m). In March he went for £95,000 in the Hundred auction to Manchester Super Giants, but the fast bowler’s stock has been improving rapidly and he was subject of a bidding war between Lucknow Super Giants and Rajasthan Royals. Continue reading...",
+      "summary": "IPL signings risk clash with key summer dates Kolkata sign former captain Ben Stokes for £1.2m England expect to benefit from the “huge amount of confidence” their 23-year-old bowler Sonny Baker will gain after Delhi Capitals paid INR 24 crore (just over £2m) to sign him up to the India Premier League for the first time, making him the most expensive England player in the competition’s history. As with all foreign players in Wednesday’s IPL auction, Baker’s salary is capped at INR 18 crore (£1.53m).",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
+      "imageUrl": "https://i.guim.co.uk/img/media/212e609717db441efade55ad8699c2c8a6289944/59_0_2842_2274/master/2842.jpg?width=140&quality=85&auto=format&fit=max&s=acd87e3f89b822decc26b14ef2c1d446",
+      "author": "Simon Burnton in Johannesburg",
+      "publishedAt": "2026-12-16T14:12:48+00:00",
+      "source": "The Guardian",
+      "category": "sports"
     },
     {
       "title": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise America",
@@ -380,7 +655,7 @@
       "category": "technology"
     },
     {
-      "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+      "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
       "description": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
       "summary": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
       "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
@@ -389,281 +664,6 @@
       "publishedAt": "2026-12-16T12:59:23+00:00",
       "source": "BBC News",
       "category": "business"
-    },
-    {
-      "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
-      "description": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Good morning. The White House has published a 3,000-word declaration from the G20 leaders summit that made no mention of Ukraine or Russia’s invasion of the country, hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister, Sergei Lavrov. While the summit delivered few firm trade deals, it led to fierce controversy after the Russian foreign ministry posted photos of Lavrov chatting warmly with US figures a day after European leaders had confronted him over Ukraine. Russian diplomats hailed the images as proof that the Kremlin was breaking out of western isolation. It drew sharp condemnation from senior US Democrats, former diplomats and prominent Ukrainians. What did Trump say about AI after meeting with China’s Xi? Experts and tech bosses in the US have been calling on Washington to implement guardrails to constrain AI’s advancement and ensure it does not slip out of human control. However, the US president said the future of AI safety would depend on Beijing’s actions . “If they’re going to do guardrails, we’re going to do guardrails,” he told reporters. “But if they’re not going to do guardrails, we can’t.” Continue reading...",
-      "summary": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. “If they’re going to do guardrails, we’re going to do guardrails,” he told reporters.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
-      "imageUrl": "https://i.guim.co.uk/img/media/ea787149fb12a4e0cd0aaff83dfe26697712344d/896_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=6ed2c741bc9c1106c957ad32fce9fad4",
-      "author": "Martin Belam",
-      "publishedAt": "2026-12-16T12:52:22+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
-      "description": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
-      "author": "",
-      "publishedAt": "2026-12-16T12:01:59+00:00",
-      "source": "BBC News",
-      "category": "business"
-    },
-    {
-      "title": "Is Christmas more expensive this year?",
-      "description": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
-      "summary": "Is Christmas more expensive this year? The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
-      "url": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/177a2b40-f948-11f1-a177-cdd300155b36.jpg",
-      "author": "",
-      "publishedAt": "2026-12-16T11:50:47+00:00",
-      "source": "BBC News",
-      "category": "business"
-    },
-    {
-      "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-      "description": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. In a brief filed on 25 November, senators Chris Van Hollen, Jeff Merkley and Peter Welch asked the court to reject the government’s latest bid to dismiss the case and to allow limited discovery, including judicial review of a classified state department inspector general report. They are not asking the judge to halt military assistance or take control of foreign policy. Continue reading...",
-      "summary": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations Three Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit challenging US military aid to Israel, arguing that the state department cannot evade a law barring assistance to foreign military units implicated in gross human rights violations. They are not asking the judge to halt military assistance or take control of foreign policy.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-      "imageUrl": "https://i.guim.co.uk/img/media/3435b3dd2926a20cb0aa9064f04f96204bfb4c9f/683_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=5ae3884a8904310e3252aee640c7608e",
-      "author": "Joseph Gedeon in Washington",
-      "publishedAt": "2026-12-16T11:00:37+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "What can slime mould teach us about intelligence? - video",
-      "description": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. Across a number of scientific studies, slime moulds have been shown to navigate mazes, replicate rail networks and even apparently remember and learn. But how are these brainless blobs doing it? To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime moulds Continue reading...",
-      "summary": "They may be simple, made up of a single cell and resemble dog vomit, but slime moulds are the unlikely organisms at the centre of a debate over what it means to be intelligent. To understand the extraordinary capabilities of slime moulds, Madeleine Finlay speaks to Dr Audrey Dussutour, director of research at the French National Centre for Scientific Research and an expert in the behaviour of slime moulds Continue reading...",
-      "url": "https://www.theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video",
-      "imageUrl": "https://i.guim.co.uk/img/media/e88b93cb55680bd9bbfef0463a32ce3c29513b41/0_209_5625_4499/master/5625.jpg?width=140&quality=85&auto=format&fit=max&s=4b94096ae5406ed1b0c3c89138595dbb",
-      "author": "Presented and produced Madeleine Finlay, Joshan Chana, Luke John Smith , the executive producer was Ellie Bury",
-      "publishedAt": "2026-12-16T10:55:46+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
-      "description": "The three-time MVP has put forth another fantastic season in North America, but other figures in the league have him beat in some highly specific areas While some of MLS’s year-end awards felt like open competitions, Lionel Messi’s case for a third MVP award in a row was remarkably robust. Even after missing time while grieving his late father, Messi gave himself a chance to break Carlos Vela’s record for goals and assists in a season. The Los Angeles FC icon bagged 49 contributions in 2019, while Messi finished with “just” 43 across 2,664 minutes. The league’s second highest goal contributors this season, Evander and Pep Biel, had 31. Voters voted accordingly, awarding Messi the league’s top individual honor with a mammoth 79.1% share of ballots. Continue reading...",
-      "summary": "The three-time MVP has put forth another fantastic season in North America, but other figures in the league have him beat in some highly specific areas While some of MLS’s year-end awards felt like open competitions, Lionel Messi’s case for a third MVP award in a row was remarkably robust. The Los Angeles FC icon bagged 49 contributions in 2019, while Messi finished with “just” 43 across 2,664 minutes.",
-      "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
-      "imageUrl": "https://i.guim.co.uk/img/media/55eb53606b385d013a1bdc22f2342c3d9519d250/486_166_3572_2858/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=f98c584520cf9d411b603b7444783235",
-      "author": "Jeff Rueter",
-      "publishedAt": "2026-12-16T09:00:34+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
-      "description": "Head coach on having to prove herself in a male-dominated world, going to Old Trafford as a fan in 2014 and overcoming a difficult start There was one candidate who stood out unlike any other in the Catalan Football Federation’s Uefa Pro Licence coaching class of 2016-17. She recalls being the only woman on the course in Barcelona and it was a similar story when she had obtained the B and A licences. This season, Eva Olid is standing out for her results on the pitch, overseeing a club-record 15-match unbeaten run as the head coach of Manchester United, firmly defying the prejudices she experienced earlier in her career. Continue reading...",
-      "summary": "Head coach on having to prove herself in a male-dominated world, going to Old Trafford as a fan in 2014 and overcoming a difficult start There was one candidate who stood out unlike any other in the Catalan Football Federation’s Uefa Pro Licence coaching class of 2016-17. This season, Eva Olid is standing out for her results on the pitch, overseeing a club-record 15-match unbeaten run as the head coach of Manchester United, firmly defying the prejudices she experienced earlier in her career.",
-      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
-      "imageUrl": "https://i.guim.co.uk/img/media/30a5fbbc7c97f8ad7df6fe2a47dae4e64a87031a/2024_1082_4504_3603/master/4504.jpg?width=140&quality=85&auto=format&fit=max&s=0e50ef8d7559a8d755870b885c088ec9",
-      "author": "Exclusive by Tom Garry",
-      "publishedAt": "2026-12-16T08:00:32+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "description": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups By Opta Analyst There was an air of inevitability about Liverpool’s goalless draw with Leeds at Anfield on Saturday. The hosts had 18 shots, seven of which were on target, and ended with 2.40 expected goals, but “Liverpool nil” somehow felt right. After a relatively bright start to the season that hinted at a title race, Andoni Iraola’s men have stumbled in recent games. They were beaten 3-0 by Chelsea earlier this month and lost 2-1 to Porto in the Champions League last week. The latter defeat was especially galling – a frustrating night at home where Liverpool threw it away by conceding two sloppy goals late on. The Champions League can be a ruthless place. Continue reading...",
-      "summary": "Andoni Iraola is relying on a small pool of players to compete in the Premier League, Europe and domestic cups By Opta Analyst There was an air of inevitability about Liverpool’s goalless draw with Leeds at Anfield on Saturday. The Champions League can be a ruthless place.",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
-      "imageUrl": "https://i.guim.co.uk/img/media/f9432f00249417b250174207423a951a1ad178bb/243_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=2fc5a1fc569b9f61eb389495f25e818a",
-      "author": "David Segar",
-      "publishedAt": "2026-12-16T08:00:32+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "For goals scored, what was the most Scrooge-like run of festive fixtures? | The Christmas Knowledge",
-      "description": "Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible? Mail us with all of your questions and answers “We all know about the goal glut on Boxing Day 1963 , but what year were the festive fixtures more Scrooge-like, with fewest goals scored in the English top flight ( 10 fixtures minimum)?” asks Jim Hearson. “As a side quest, have any other countries had games over the Christmas period that have been more goal-filled than the oft-quoted standout?” There were 66 goals in 10 games on Boxing Day 1963, easily a record for the English top-flight. The next best is 55 in 11 games in 1955 , the only other time there have been 50+ goals. Arsenal 0-0 Cardiff Blackburn Rovers 3-0 Preston North End Huddersfield Town 2-0 Manchester City Liverpool 1-0 Newcastle United Manchester United 0-1 Burnley Middlesbrough 0-1 Chelsea Oldham Athletic 0-0 Bolton Wanderers Sheffield United 2-3 Aston Villa Sunderland 1-2 Everton Tottenham Hotspur 1-0 Bradford City West Bromwich Albion 1-0 Birmingham City Bournemouth 0-0 Crystal Palace Chelsea 1-2 Fulham Liverpool 3-1 Leicester City Manchester City 1-1 Everton Newcastle United 3-0 Aston Villa Nottingham Forest 1-0 Tottenham Hotspur Southampton 0-1 West Ham United Wolverhampton Wanderers 2-0 Manchester United Arsenal 1-0 Ipswich Town (27 Dec) Brighton & Hove Albion 0-0 Brentford (27 Dec) Continue reading...",
-      "summary": "The next best is 55 in 11 games in 1955 , the only other time there have been 50+ goals. Arsenal 0-0 Cardiff Blackburn Rovers 3-0 Preston North End Huddersfield Town 2-0 Manchester City Liverpool 1-0 Newcastle United Manchester United 0-1 Burnley Middlesbrough 0-1 Chelsea Oldham Athletic 0-0 Bolton Wanderers Sheffield United 2-3 Aston Villa Sunderland 1-2 Everton Tottenham Hotspur 1-0 Bradford City West Bromwich Albion 1-0 Birmingham City Bournemouth 0-0 Crystal Palace Chelsea 1-2 Fulham Liverpool 3-1 Leicester City Manchester City 1-1 Everton Newcastle United 3-0 Aston Villa Nottingham Forest 1-0 Tottenham Hotspur Southampton 0-1 West Ham United Wolverhampton Wanderers 2-0 Manchester United Arsenal 1-0 Ipswich Town (27 Dec) Brighton & Hove Albion 0-0 Brentford (27 Dec) Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/16/goals-scored-most-scrooge-like-run-of-festive-fixtures-christmas-knowledge",
-      "imageUrl": "https://i.guim.co.uk/img/media/58f91f80b98a3279a311e8f32cdc735de4729184/466_0_3333_2668/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=86d902a2277c0cc410d842c6af0a4584",
-      "author": "Guardian sport",
-      "publishedAt": "2026-12-16T08:00:32+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
-      "description": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "summary": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/118f/live/245353f0-f91b-11f1-82c0-4df17a7fd7e0.jpg",
-      "author": "",
-      "publishedAt": "2026-12-16T07:42:40+00:00",
-      "source": "BBC News",
-      "category": "technology"
-    },
-    {
-      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
-      "description": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. The prime minister said that he still believed it was the right path for Britain to forge closer ties with the EU – and that his 10-year plan would set out new options for a deeper relationship. But speaking to reporters at the G20 summit in Miami, he said he was now torn about whether he still believed the UK should rejoin the EU in his lifetime. Continue reading...",
-      "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, saying he was concerned about an unpredictable and changing Europe, including elections in France. But speaking to reporters at the G20 summit in Miami, he said he was now torn about whether he still believed the UK should rejoin the EU in his lifetime.",
-      "url": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
-      "imageUrl": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=140&quality=85&auto=format&fit=max&s=21f0defffa756345b159c9e6b549bc33",
-      "author": "Jessica Elgot in Miami",
-      "publishedAt": "2026-12-16T07:12:46+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
-      "description": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that has maimed and likely killed Palestinian detainees. Yair Golan promised to review detention policy “as soon as possible” and act swiftly to tackle violations and hold abusers accountable. Continue reading...",
-      "summary": "Exclusive: Yair Golan to review detention policy after abuse of Palestinians normalised under far-right predecessor Israel’s new security minister has committed to improving conditions in prisons, as the country’s supreme court investigates an outbreak of scabies, an easily treatable disease that has maimed and likely killed Palestinian detainees. Yair Golan promised to review detention policy “as soon as possible” and act swiftly to tackle violations and hold abusers accountable.",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
-      "imageUrl": "https://i.guim.co.uk/img/media/ec0fd7735dc4224d79e2e63d257aa88ef2901472/658_0_3940_3152/master/3940.jpg?width=140&quality=85&auto=format&fit=max&s=91f5ce8bb26f1e9cf48dcd7e10d63fe7",
-      "author": "Emma Graham-Harrison in Jerusalem",
-      "publishedAt": "2026-12-16T07:00:32+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "description": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Continue reading...",
-      "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple government agencies Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Continue reading...",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "imageUrl": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46",
-      "author": "Caitlin Cassidy",
-      "publishedAt": "2026-12-16T06:22:27+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-      "description": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks. Continue reading...",
-      "summary": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard repeatedly from other world leaders that the number of threats was dramatically increasing and warned there was potential for a catastrophic event to happen within weeks.",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-      "imageUrl": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=87f63eeb4a0e034c208b072393581ad8",
-      "author": "Jessica Elgot in Miami",
-      "publishedAt": "2026-12-16T06:02:47+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
-      "title": "Warning about men’s fertility found in zebrafish study, say scientists",
-      "description": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts . Increasing prevalence of plastics , forever chemicals , air pollution , unhealthy lifestyles and even the use of smartphones have all been touted as causes. Continue reading...",
-      "summary": "Male fish that share key DNA with humans can become sterile in heatwaves, researchers find Heatwaves can render male zebrafish sterile, according to researchers who say their findings are a warning about the fertility of humans in a rapidly heating world. Recent decades have seen a precipitous global drop in fertility, including a crash in human sperm counts .",
-      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
-      "imageUrl": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&quality=85&auto=format&fit=max&s=7935e95c2dbb5e1fa94ed3c7c6625290",
-      "author": "Damien Gayle",
-      "publishedAt": "2026-12-16T05:00:29+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "US House passes college sports bill capping international athletes at 20%",
-      "description": "Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed a revised version of a college sports bill late on Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules governing athlete compensation and transfers. The bill, known as the Protect College Sports Act, passed in a 218-205 vote as some Democrats joined the Republican majority, less than a week after the chamber failed to advance a Senate-passed version that was backed by Donald Trump and was the product of more than a year of negotiations. Continue reading...",
-      "summary": "Revised bill clears House by 218-205 vote on Tuesday Roster limits could have major impact on college hockey Senate faces tight deadline to approve amended bill The US House ⁠of Representatives passed a revised version of a college sports bill late on Tuesday that includes new limits on international athletes and coaches’ contract buyouts, as lawmakers race to overhaul the industry by establishing national rules governing athlete compensation and transfers. The bill, known as the Protect College Sports Act, passed in a 218-205 vote as some Democrats joined the Republican majority, less than a week after the chamber failed to advance a Senate-passed version that was backed by Donald Trump and was the product of more than a year of negotiations.",
-      "url": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports",
-      "imageUrl": "https://i.guim.co.uk/img/media/bb975e98c4e8b422e550ffa564be9d6d4156fd89/2_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=baa72794979521f44be8e622f96452b4",
-      "author": "Agencies",
-      "publishedAt": "2026-12-16T02:16:08+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
-      "description": "As a child, Muffler was displaced by British nuclear testing at Maralinga. She began painting distinctive monochromatic paintings dedicated to healing Country in her seventies Get our weekend culture and lifestyle email Warning: Aboriginal and Torres Strait Islander readers are advised that this article contains images and names of Indigenous Australians who have died. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82. Sign up for our rundown of must-reads, pop culture and tips for the weekend, every Sunday morning Continue reading...",
-      "summary": "As a child, Muffler was displaced by British nuclear testing at Maralinga. Kunmanara (Betty) Muffler, the Pitjantjatjara and Yankunytjatjara senior artist and ngangkari (traditional healer), has died aged 82.",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
-      "imageUrl": "https://i.guim.co.uk/img/media/019371c56483a039346293e93a7337d36271670a/646_0_7580_6064/master/7580.jpg?width=140&quality=85&auto=format&fit=max&s=b1a9acff325ab214ebeccaa00f74121f",
-      "author": "Sian Cain",
-      "publishedAt": "2026-12-16T01:36:31+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
-      "description": "Qualifier sends No 5 seed crashing out in first round Ryan Searle wins sudden-death leg against Tom Sykes The qualifier Joe Hunt has caused the biggest shock of the 2027 PDC world championships so far, eliminating fifth seed Jonny Clayton in the first round. Hunt, the world No 84, qualified after topping the second-tier Challenge Tour standings this year and was the clear underdog against Clayton, a multiple major winner. He began fearlessly on the Alexandra Palace stage, though, winning the first set on his opponent’s throw and then holding firm to take the second set 3-2. Continue reading...",
-      "summary": "Qualifier sends No 5 seed crashing out in first round Ryan Searle wins sudden-death leg against Tom Sykes The qualifier Joe Hunt has caused the biggest shock of the 2027 PDC world championships so far, eliminating fifth seed Jonny Clayton in the first round. Hunt, the world No 84, qualified after topping the second-tier Challenge Tour standings this year and was the clear underdog against Clayton, a multiple major winner.",
-      "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
-      "imageUrl": "https://i.guim.co.uk/img/media/e9ebe008d6b74ce88dc0b3a3fef7120b999709b4/780_0_4501_3603/master/4501.jpg?width=140&quality=85&auto=format&fit=max&s=2bf61076a0816ef3f1a58bdde47d7ab6",
-      "author": "Guardian sport and Press Association",
-      "publishedAt": "2026-12-15T23:10:54+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Deion Sanders says critics tried to paint son Shedeur as a ‘dumb Negro’ before NFL draft",
-      "description": "Sanders ‘brought to tears’ by son’s win over Falcons Browns quarterback completed 30 of 33 passes Fifth-round pick has five TDs and no interceptions Deion Sanders said he was “brought to tears” watching his son Shedeur lead the Cleveland Browns to victory over the Atlanta Falcons on Sunday and accused critics of trying to portray the quarterback as a “dumb Negro” ahead of last year’s NFL draft. The Pro Football Hall of Famer and Colorado head coach was in Cleveland to watch his son complete 30 of 33 passes for 235 yards and a touchdown in a 27-13 win over the Falcons, the team that drafted the elder Sanders in 1989. Continue reading...",
-      "summary": "Sanders ‘brought to tears’ by son’s win over Falcons Browns quarterback completed 30 of 33 passes Fifth-round pick has five TDs and no interceptions Deion Sanders said he was “brought to tears” watching his son Shedeur lead the Cleveland Browns to victory over the Atlanta Falcons on Sunday and accused critics of trying to portray the quarterback as a “dumb Negro” ahead of last year’s NFL draft. The Pro Football Hall of Famer and Colorado head coach was in Cleveland to watch his son complete 30 of 33 passes for 235 yards and a touchdown in a 27-13 win over the Falcons, the team that drafted the elder Sanders in 1989.",
-      "url": "https://www.theguardian.com/sport/2026/dec/15/deion-sanders-shedeur-critics-nfl-draft-cleveland-browns",
-      "imageUrl": "https://i.guim.co.uk/img/media/c2870d4d3ad64b01c1000a265f78d8f8da2a22fc/422_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2c3c9a994bbc4c8f899bec4904614846",
-      "author": "Guardian sport",
-      "publishedAt": "2026-12-15T23:00:06+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Prince William claims Premier League financial rules are ‘not fit for purpose’",
-      "description": "Prince of Wales ‘frustrated’ by impact on Aston Villa Sale of Jacob Ramsey to Newcastle was ‘bitter pill’ The Prince of Wales has said Premier League financial rules are “not fit for purpose” and admitted to feeling “frustrated” by Aston Villa’s restrictions in the transfer market. Unai Emery, who signed a new long-term contract last week, has taken Villa from the bottom of the Premier League to European glory in his four years in charge, with last May’s Europa League triumph his crowning moment. Continue reading...",
-      "summary": "Prince of Wales ‘frustrated’ by impact on Aston Villa Sale of Jacob Ramsey to Newcastle was ‘bitter pill’ The Prince of Wales has said Premier League financial rules are “not fit for purpose” and admitted to feeling “frustrated” by Aston Villa’s restrictions in the transfer market. Unai Emery, who signed a new long-term contract last week, has taken Villa from the bottom of the Premier League to European glory in his four years in charge, with last May’s Europa League triumph his crowning moment.",
-      "url": "https://www.theguardian.com/football/2026/dec/15/prince-william-claims-premier-league-financial-rules-are-not-fit-for-purpose",
-      "imageUrl": "https://i.guim.co.uk/img/media/a63a2251ef3ac45ddda0d271f99c9cb35caf9591/0_0_2070_1656/master/2070.jpg?width=140&quality=85&auto=format&fit=max&s=30f575e05a1e23b40fc5ff4d65c5783e",
-      "author": "Press Association",
-      "publishedAt": "2026-12-15T22:37:01+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Tech Life",
-      "description": "A music streaming platform is banning fully AI-generated content.",
-      "summary": "A music streaming platform is banning fully AI-generated content.",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptfyc9.jpg",
-      "author": "",
-      "publishedAt": "2026-12-15T21:00:00+00:00",
-      "source": "BBC News",
-      "category": "technology"
-    },
-    {
-      "title": "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics – but futsal may get call",
-      "description": "Nine disciplines at risk of IOC axe for ‘falling a little short’ BMX and water polo on list in bad news for Team GB Golf, equestrian, hockey and ­modern pentathlon are among the traditional sports and disciplines on the ­chopping block for the 2032 Brisbane Olympics, the International Olympic Committee has confirmed, because it sees them as “falling a little short”. BMX biking and water polo are also in danger of missing the cut. All of which is bad news for Team GB, given it has won medals in five of those six sports over the past three Games. Continue reading...",
-      "summary": "Nine disciplines at risk of IOC axe for ‘falling a little short’ BMX and water polo on list in bad news for Team GB Golf, equestrian, hockey and ­modern pentathlon are among the traditional sports and disciplines on the ­chopping block for the 2032 Brisbane Olympics, the International Olympic Committee has confirmed, because it sees them as “falling a little short”. BMX biking and water polo are also in danger of missing the cut.",
-      "url": "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics",
-      "imageUrl": "https://i.guim.co.uk/img/media/0e8ca3669474b51c6c9ab958c3cb0b1e3ce269d2/312_0_3116_2493/master/3116.jpg?width=140&quality=85&auto=format&fit=max&s=297fefa70093f2fc757cb0048a981cd5",
-      "author": "Sean Ingle",
-      "publishedAt": "2026-12-15T19:22:36+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Europe takes €260m step towards becoming independent space power",
-      "description": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday. Continue reading...",
-      "summary": "Head of European Space Agency hails ministers’ ‘historic’ decision to kick off decade-long project that will cost €10bn European nations have agreed to start developing their first human space flight programme, a decision hailed as “historic” as the continent urgently seeks to become an independent space power amid geopolitical and security tensions. They gave the green light to a €260m fund during a summit of ministers from member states of the European Space Agency (Esa), including the UK, in Rome on Tuesday.",
-      "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
-      "imageUrl": "https://i.guim.co.uk/img/media/4d50cdba45d5ca41483609e0996d995bdda7eb5a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0388ef8121037092861cefcc875bf35e",
-      "author": "Angela Giuffrida in Rome and Lisa O’Carroll",
-      "publishedAt": "2026-12-15T18:24:28+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "description": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f87c/live/f3e54fe0-f8a5-11f1-8663-919d455a81d5.jpg",
-      "author": "",
-      "publishedAt": "2026-12-15T17:32:27+00:00",
-      "source": "BBC News",
-      "category": "world"
-    },
-    {
-      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-      "description": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados. Continue reading...",
-      "summary": "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century. The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.",
-      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "imageUrl": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d",
-      "author": "Oliver Milman",
-      "publishedAt": "2026-12-15T17:31:49+00:00",
-      "source": "The Guardian",
-      "category": "world"
     }
   ]
 }
