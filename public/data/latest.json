@@ -1,10 +1,21 @@
 {
-  "generatedAt": "2026-12-19T17:13:28.709377+00:00",
-  "edition": "evening",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T08:28:49.121453+00:00",
+  "edition": "morning",
+  "date": "2026-12-20",
   "articleCount": 60,
   "collectionWarnings": [],
   "articles": [
+    {
+      "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
+      "description": "⚽ All the latest news before Sunday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Mail Sarah On Valentine’s Day 1891, Newton Heath LYR (Lancashire & Yorkshire Railway) made the 30-mile trip south to take on Crewe Alexandra in the Football Alliance. “Both sides were within an ace of scoring on several occasions,” Cricket and Football Field reported, before Alf Farman struck for the Heathens on the half-hour. “After the restart Crewe pressed, [John] Pearson and [Billy] Lewis were conspicuous but had hard lines.” Newton Heath won 1-0. In their 17th game of the season, they had kept their first clean sheet. On Sunday, Manchester United go to the Premier League leaders, Arsenal. If they concede, they will equal the record of 16 games from the start of a season without a clean sheet they set in 1890-91, Newton Heath having become Manchester United in 1902 . Continue reading...",
+      "summary": "In their 17th game of the season, they had kept their first clean sheet. If they concede, they will equal the record of 16 games from the start of a season without a clean sheet they set in 1890-91, Newton Heath having become Manchester United in 1902 .",
+      "url": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united",
+      "imageUrl": "https://i.guim.co.uk/img/media/e9674de024e1f69cfeae6388005e8be26794c820/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=498618de6f188995af7a827f1f7f0629",
+      "author": "Sarah Rendell",
+      "publishedAt": "2026-12-20T08:12:11+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
     {
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
       "description": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak killed 83 people in the Pacific island country, mostly children under the age of five who had not received a vaccine. Years later, after Donald Trump picked Kennedy to lead the US Department of Health and Human Services, US senators grilled Kennedy about the visit during his confirmation hearing. The senators presented concerns first raised by public health experts and government officials who said Kennedy poured fuel on the fire of an anti-vaccination crisis. January Foia production February Foia production April Foia production May Foia production June Foia production July Foia production August Foia production September Foia production October Foia production November Foia production Complaint filed by Reporters Committee on behalf of the AP and Smith Foia request and communications with the US state department Kennedy’s letter to the Samoan PM (from the August Foia production) Samoan PM’s reply to Kennedy (from the August Foia production) Continue reading...",
@@ -39,37 +50,48 @@
       "category": "science"
     },
     {
-      "title": "European football: Afonso Moreira sends Bayer Leverkusen top – for now",
-      "description": "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Deportivo Afonso Moreira scored twice to help lift Bayer Leverkusen to the top of the Bundesliga by beating Eintracht Frankfurt 4-1. Borussia Dortmund can reclaim their two-point lead at the top with a win at Leipzig later, although they have not won there since 2021. Leverkusen moved a point ahead of Dortmund and two points ahead of Bayern Munich in what is the final round before the German league’s two-week winter break. Freiburg could drop Bayern, the defending champions, back to fourth on Sunday if they win against visiting Stuttgart. This roundup will be updated Continue reading...",
-      "summary": "Borussia Dortmund can reclaim two-point lead later at Leipzig Barcelona seeking to go 11pts clear at Deportivo Afonso Moreira scored twice to help lift Bayer Leverkusen to the top of the Bundesliga by beating Eintracht Frankfurt 4-1. Borussia Dortmund can reclaim their two-point lead at the top with a win at Leipzig later, although they have not won there since 2021.",
+      "title": "Milwaukee Bucks fined $15m and stripped of two first-round picks for NBA salary cap breach",
+      "description": "NBA to void Gary Trent Jr’s $64m contract after season Bucks general manager Jon Horst banned until August Klutch Sports fined $750,000 over prohibited agreement The Milwaukee Bucks were fined $15m and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr, the NBA announced on Saturday night. General manager Jon Horst will also be suspended for more than eight months, the league said. Continue reading...",
+      "summary": "NBA to void Gary Trent Jr’s $64m contract after season Bucks general manager Jon Horst banned until August Klutch Sports fined $750,000 over prohibited agreement The Milwaukee Bucks were fined $15m and will forfeit two first-round draft picks for violating salary cap circumvention rules related to this past summer’s signing of Gary Trent Jr, the NBA announced on Saturday night. General manager Jon Horst will also be suspended for more than eight months, the league said.",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
+      "imageUrl": "https://i.guim.co.uk/img/media/7973a0ef58d6a1c71e5529830f5215039c61b9bb/487_0_4846_3879/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=104be8b194f7e61621da5a72d13b3dc3",
+      "author": "Agencies",
+      "publishedAt": "2026-12-20T02:39:37+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+      "description": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale. The Millers have suffered two relegations in three seasons, and have recorded three wins this season from 19 games. Continue reading...",
+      "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale.",
+      "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
+      "imageUrl": "https://i.guim.co.uk/img/media/872d785542bf19fc935f7a2e483cc8684b819590/57_0_1879_1503/master/1879.jpg?width=140&quality=85&auto=format&fit=max&s=df9c155bfa9b66cf2e455fbdd731ee86",
+      "author": "Press Association",
+      "publishedAt": "2026-12-19T21:28:20+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Liverpool 2-1 Tottenham: Premier League – as it happened",
+      "description": "Cody Gakpo scored twice as Liverpool saw off a spirited Tottenham challenge Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be … [Fernandes, Sandro Tonali and James Maddison] is a good balance … they are good with the ball … off the ball also … in this stadium we need to play with the ball … Dominic Solanke is playing very well … unfortunately he didn’t score but he has to be focused on the performance … we are happy with his performance, especially in the last two games.” Andoni Iraola speaks to Sky Sports. “[Virgil van Dijk] is close … he is improving … looking better … it was too early … let us see if we can have him for the next one against Hull … [Dominik Szoboszlai] has versatility … [Trey Nyoni] has had some good performances … [as well as] the goal he played really well [against Bournemouth] … he has more stamina … he can play more minutes.” Continue reading...",
+      "summary": "Cody Gakpo scored twice as Liverpool saw off a spirited Tottenham challenge Roberto De Zerbi talks to Sky Sports. “[Mateus Fernandes] is a good player like Rodrigo Bentancur … they are both good players … I have decided before the game what type the game will be … [Fernandes, Sandro Tonali and James Maddison] is a good balance … they are good with the ball … off the ball also … in this stadium we need to play with the ball … Dominic Solanke is playing very well … unfortunately he didn’t score but he has to be focused on the performance … we are happy with his performance, especially in the last two games.” Andoni Iraola speaks to Sky Sports.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
+      "imageUrl": "https://i.guim.co.uk/img/media/0395731e5939de1b78000d8846f1d3469ad80c9f/388_84_3166_2533/master/3166.jpg?width=140&quality=85&auto=format&fit=max&s=320cc1e0f9920d2fe4a8947cf2ba0bda",
+      "author": "Scott Murray",
+      "publishedAt": "2026-12-19T20:18:49+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "European football: Afonso Moreira double sends Leverkusen top; Juventus beat Roma",
+      "description": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Roma suffer third successive Serie A defeat Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men. The champions, Bayern Munich , are in ⁠third place on 29 points after Friday’s 2-0 home victory over Werder Bremen , while Leipzig are ​fifth on 25. Continue reading...",
+      "summary": "Leverkusen cruise to 4-1 win over 10-man Frankfurt Roma suffer third successive Serie A defeat Hosts Bayer Leverkusen eased past 10-man Eintracht Frankfurt 4-1 to go top of the Bundesliga after taking an early lead ⁠and then soaking up ⁠almost 50 ​minutes of pressure. Leverkusen moved up to 31 points with their sixth league win on the trot, one point ahead of Borussia Dortmund , who ⁠lost 2-0 at RB Leipzig and finished with nine men.",
       "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
       "imageUrl": "https://i.guim.co.uk/img/media/cece218c9fc145e094acbd83bc1827d9fe5cc156/1093_345_3326_2661/master/3326.jpg?width=140&quality=85&auto=format&fit=max&s=c89995008252dc686a4bb717805fbb65",
       "author": "Associated Press",
-      "publishedAt": "2026-12-19T16:57:03+00:00",
+      "publishedAt": "2026-12-19T20:12:14+00:00",
       "source": "The Guardian",
       "category": "sports"
-    },
-    {
-      "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
-      "description": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Ajala sealed their first away win in five games. The visitors, who have now won two in a row, took their chances while Birmingham wasted theirs, having 15 efforts to West Ham’s eight. Continue reading...",
-      "summary": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Ajala sealed their first away win in five games.",
-      "url": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
-      "imageUrl": "https://i.guim.co.uk/img/media/d8b5e953be503bfc5fc98e64fef74207402e4f61/151_0_4031_3225/master/4031.jpg?width=140&quality=85&auto=format&fit=max&s=bca329012e955c9c4804dd688f886b9a",
-      "author": "Press Association",
-      "publishedAt": "2026-12-19T14:50:40+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "description": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country. Continue reading...",
-      "summary": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals have been waiting months to come to Australia, with a go-slow on visa approvals put in place by the Albanese government causing many personal and career turmoil. Nearly 90,000 UK backpackers came to Australia last year, among the beneficiaries of a generous working holidaymaker visa deal that exempts British travellers from a requirement to work for 88 days in regional areas to be granted a second and third year in the country.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "imageUrl": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=a3e6dd33301233859d0d5ff3dc45ed80",
-      "author": "Tom McIlroy Political editor",
-      "publishedAt": "2026-12-19T14:00:38+00:00",
-      "source": "The Guardian",
-      "category": "world"
     },
     {
       "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
@@ -83,39 +105,6 @@
       "category": "technology"
     },
     {
-      "title": "Former Middlesex CCC chief fined for saying female employee had ‘a big bum’",
-      "description": "Andrew Cornish and county guilty of improper conduct ‘Standard expected of me was higher’ The former Middlesex chief executive Andrew Cornish has been found guilty of two charges of improper conduct towards junior female employees by the Cricket Regulator, including making “unwanted physical contact” with one colleague and saying another had a “big bum”. It was revealed in November 2025 that Cornish had been suspended by Middlesex after the club received a complaint about his conduct, which led to his dismissal last summer. Continue reading...",
-      "summary": "Andrew Cornish and county guilty of improper conduct ‘Standard expected of me was higher’ The former Middlesex chief executive Andrew Cornish has been found guilty of two charges of improper conduct towards junior female employees by the Cricket Regulator, including making “unwanted physical contact” with one colleague and saying another had a “big bum”. It was revealed in November 2025 that Cornish had been suspended by Middlesex after the club received a complaint about his conduct, which led to his dismissal last summer.",
-      "url": "https://www.theguardian.com/sport/2026/dec/18/former-middlesex-ccc-chief-andrew-cornish-fined-for-saying-female-employee-had-big-bum",
-      "imageUrl": "https://i.guim.co.uk/img/media/4901fbb28c81ea4ba3733799a333bd876af85682/0_49_2880_2303/master/2880.jpg?width=140&quality=85&auto=format&fit=max&s=523fb6aaf472fa5e743532814c7e59dd",
-      "author": "Matt Hughes",
-      "publishedAt": "2026-12-19T13:10:38+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
-      "description": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag. Continue reading...",
-      "summary": "Science minister Tim Ayres says government’s offer to ESA reflects the ‘challenging fiscal environment’ Get our breaking news email , free app or daily news podcast The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station. The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
-      "imageUrl": "https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=140&quality=85&auto=format&fit=max&s=765de6579d1365b59f599351d229e652",
-      "author": "Guardian staff",
-      "publishedAt": "2026-12-19T00:16:00+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-      "description": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly. The lawn? Green and mowed, probably, but not so immaculate as to be obnoxious. A solid citizen. Roberto Martínez the soccer coach, meanwhile, certainly has a résumé with jobs on it. Good jobs. Several of them high-profile. He is, in that sense, quite qualified for the US men’s national team coaching job. Very qualified, even, leading Belgium through two World Cups and Portugal through one. Before that, he got Swansea City promoted to the Championship and a subsequent eighth place there. He moved on to Wigan Athletic in the Premier League, keeping the club up three times before finally getting relegated but winning the FA Cup. Next, at Everton, he came fifth in his first season in 2013-14 – the last time the club placed that high – and mid-table twice. Continue reading...",
-      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Several of them high-profile.",
-      "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
-      "imageUrl": "https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=140&quality=85&auto=format&fit=max&s=0306990e8e2d9444a53b3af48bf119ec",
-      "author": "Leander Schaerlaeckens",
-      "publishedAt": "2026-12-18T19:45:27+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
       "description": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans. Continue reading...",
       "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian citizens including a bus driver and municipal landscape gardeners. In the week since Eisenkot took power, anti-government protests have escalated repeatedly into mob assaults by crowds chanting “Death to Arabs”, “May their villages burn” and other far-right slogans.",
@@ -125,17 +114,6 @@
       "publishedAt": "2026-12-18T17:00:44+00:00",
       "source": "The Guardian",
       "category": "world"
-    },
-    {
-      "title": "For Vancouver, MLS Cup is about a history honored – and hopefully continued",
-      "description": "The Canadian club hosts the league championship on Friday on a maligned pitch with relocation rumors swirling There is a video that’s been circulating around social media for a few days, one of my all-time favorite moments in North American soccer history. In it, we see Vancouver Whitecaps winger “Wee” Willie Johnston approaching the far side corner at Spartan Stadium in San Jose to take a corner kick against the Earthquakes. It’s 1979, and Johnston, a wily Scotsman who had previously plied his trade at Rangers and West Brom, makes a pit stop on his way to the corner flag, snagging a can of beer from a fan and taking a long swig. Then he bends in a perfect ball, one headed home for the game-winning goal. Johnston – who is also remembered on these shores for mooning the entire Seattle Sounders bench after scoring a match-winner – was a key contributor on the 1979 Whitecaps, the last iteration of that team to win a league championship with that name, doing so in the old North American Soccer League. (Johnston died on Monday at 79.) Videos of the Caps from that era carry a heavy dose of nostalgia, of course. Most feature sparsely filled stadiums and the slow, deliberate play of the era. They can be a bit brutal to watch. This is an extract from Soccer Desk, a newsletter from the Guardian US. Subscribe for free here . Continue reading...",
-      "summary": "The Canadian club hosts the league championship on Friday on a maligned pitch with relocation rumors swirling There is a video that’s been circulating around social media for a few days, one of my all-time favorite moments in North American soccer history. Johnston – who is also remembered on these shores for mooning the entire Seattle Sounders bench after scoring a match-winner – was a key contributor on the 1979 Whitecaps, the last iteration of that team to win a league championship with that name, doing so in the old North American Soccer League.",
-      "url": "https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation",
-      "imageUrl": "https://i.guim.co.uk/img/media/0fefd87d3f6d994d5b303f8af3d75abd760613fd/699_270_5554_4446/master/5554.jpg?width=140&quality=85&auto=format&fit=max&s=96b55325fa80ee03728d4eb5eca528e3",
-      "author": "Pablo Iglesias Maurer in Vancouver",
-      "publishedAt": "2026-12-18T16:00:11+00:00",
-      "source": "The Guardian",
-      "category": "sports"
     },
     {
       "title": "UK immigration used child refugees’ images without consent to test AI age verification",
@@ -202,17 +180,6 @@
       "publishedAt": "2026-12-16T17:00:49+00:00",
       "source": "The Guardian",
       "category": "technology"
-    },
-    {
-      "title": "High hospital prices in this Red state inspired an unusual new law",
-      "description": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-      "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-      "imageUrl": null,
-      "author": "Noam Levey",
-      "publishedAt": "2026-12-15T10:00:00+00:00",
-      "source": "NPR",
-      "category": "health"
     },
     {
       "title": "Slime mould: what can a brainless blob reveal about intelligence? – podcast",
@@ -325,26 +292,290 @@
       "category": "science"
     },
     {
-      "title": "Manchester City 2-1 Hull, Leeds 3-0 Fulham: Premier League, EFL and more – live",
-      "description": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland. Continue reading...",
-      "summary": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
-      "imageUrl": "https://i.guim.co.uk/img/media/2d2399e7f2970a7932691baa161db0925385189c/581_71_4002_3203/master/4002.jpg?width=140&quality=85&auto=format&fit=max&s=d5b3d577d431d648af77fc84a690caba",
-      "author": "Rob Smyth",
-      "publishedAt": "2026-12-19T17:04:53+00:00",
+      "title": "South Africa v England: first men’s cricket Test, day four – live",
+      "description": "8am GMT start in Johannesburg, hosts need 551 to win Sign up for The Spin | Share your thoughts with James 33rd over: South Africa 168-2 (Ackerman 111, Bavuma 21) Root has two men on the drive catching and Robinson is full and sliding the ball across Ackerman. It’s a fascinating contest, the batter is watchful and defending stoutly for four balls. A shorter ball sees a pull into the deep for a single. Bavuma blocks the last ball. 32nd over: South Africa 167-2 (Ackerman 110, Bavuma 21) Atkinson is round the wicket, Bavuma drives airily at a ball just outside off, it flies away in the air but wide of gully for four. That’s the first boundary of the day. Continue reading...",
+      "summary": "Bavuma blocks the last ball. 32nd over: South Africa 167-2 (Ackerman 110, Bavuma 21) Atkinson is round the wicket, Bavuma drives airily at a ball just outside off, it flies away in the air but wide of gully for four.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/south-africa-v-england-first-cricket-test-day-four-live",
+      "imageUrl": "https://i.guim.co.uk/img/media/4898ea70b2f0127ddbf97ee9f35a76db2e007c4f/302_92_2670_2137/master/2670.jpg?width=140&quality=85&auto=format&fit=max&s=cd3c955f5a9b1dd0d7048daf793df0dc",
+      "author": "James Wallace (now) and Tim de Lisle (later)",
+      "publishedAt": "2026-12-20T08:16:28+00:00",
       "source": "The Guardian",
       "category": "sports"
     },
     {
-      "title": "Liverpool v Tottenham: Premier League – live",
-      "description": "⚽ Premier League updates from the 5.30pm GMT kick-off ⚽ Brentford 1-4 Newcastle report | Live scores | Mail Scott Trey Nyoni starts his fourth match in a row this evening. Still just 19 years old, he’s fast becoming an integral part of a new-look Liverpool midfield. Is he the whole package? Put it this way, the goal he scored on Wednesday night was reminiscent of Fernando Torres against Marseille back in the day , which is not bad company to be keeping for a nominal No6. Andy Hunter grabed a word with Liverpool’s rising star. This game is a big one for Andy Robertson, formerly of Anfield parish. For many of his old fans, yearning may be the order of the day. Andy Hunter addressed this very subject in this weekend’s 10 Things. Anfield will get to acclaim one of its greatest left-backs for the second time this season when Andy Robertson visits a former club for the second time this week , and there may be a twinge of regret on both sides. Last summer looked the right time for a clean break for Robertson and Liverpool, with his time as first-choice at an end, his contract up, and the club starting anew with Andoni Iraola. In many respects it was the right time, enabling the Scotland captain to leave on the best terms. The indifferent form of Milos Kerkez and Kostas Tsimikas has left Anfield pining for the Robertson of old, though, with Iraola seemingly unconvinced by his left-back options. Robertson’s focus will be on Tottenham rediscovering the defensive form that underpinned their recent recovery before it went missing at Hull. But it is no stretch to suggest he could still have been starting regularly in red this season. Continue reading...",
-      "summary": "This game is a big one for Andy Robertson, formerly of Anfield parish. Last summer looked the right time for a clean break for Robertson and Liverpool, with his time as first-choice at an end, his contract up, and the club starting anew with Andoni Iraola.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/liverpool-v-tottenham-premier-league-live",
-      "imageUrl": "https://i.guim.co.uk/img/media/1b61d9ebe6af25ff014822cbd26229ba373a66b6/11_180_3982_3185/master/3982.jpg?width=140&quality=85&auto=format&fit=max&s=84aab01b929b2536539cbbd79095d874",
-      "author": "Scott Murray",
-      "publishedAt": "2026-12-19T17:00:57+00:00",
+      "title": "Australia v New Zealand: second men’s cricket Test, day four – as it happened",
+      "description": "Australia 9-0 chasing 351 for victory All results in play on scorching hot day five at Adelaide Oval 13th over: New Zealand 36-1 (Conway 14, Nicholls 5) Neser is up again for the appeal! Hits Nicholls in line with off stump, marginally, but ball-tracking says it’s going over. Luckily for the Australians, they don’t waste a review on that. 12th over: New Zealand 35-1 (Conway 13, Nicholls 5) Away with a boundary goes Nicholls, using Starc’s pace to deflect a ball off his pads through square. Continue reading...",
+      "summary": "Australia 9-0 chasing 351 for victory All results in play on scorching hot day five at Adelaide Oval 13th over: New Zealand 36-1 (Conway 14, Nicholls 5) Neser is up again for the appeal! 12th over: New Zealand 35-1 (Conway 13, Nicholls 5) Away with a boundary goes Nicholls, using Starc’s pace to deflect a ball off his pads through square.",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
+      "imageUrl": "https://i.guim.co.uk/img/media/9182f32e679f6d733a7b6020e901472130fbab9a/265_0_3769_3017/master/3769.jpg?width=140&quality=85&auto=format&fit=max&s=f562af7d02151f273223abfd11ec6bc7",
+      "author": "Jonathan Howcroft (now) and Geoff Lemon (earlier)",
+      "publishedAt": "2026-12-20T08:07:19+00:00",
       "source": "The Guardian",
       "category": "sports"
+    },
+    {
+      "title": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
+      "description": "Beaten 4-3 by leaders Huddersfield, troubled Tykes are bottom of the third tier with no win in 17 league games It has been a running theme for Barnsley this season – they play well, but they do not win games. It has been the same old story since their last league victory on 2 September, 17 games ago. If Tykes fans thought they had suffered enough this season, a 4-3 home defeat by Yorkshire rivals Huddersfield on Saturday in a game they had led 2-0, and then looked to have nicked a point from, was the latest in a miserable run. It keeps firmly bottom of the table, eight points from safety. With a litany of concerns in the boardroom, the opening 21 minutes between the best and worst sides in League One looked like they may provide a platform for a Barnsley recovery. Rylan Brownlie scored two, but was sent off in first-half stoppage time. The hosts, who went 3-2 down, then looked to have stolen a point through Makenzie Kirk, before Huddersfield nicked it at the death. Continue reading...",
+      "summary": "Beaten 4-3 by leaders Huddersfield, troubled Tykes are bottom of the third tier with no win in 17 league games It has been a running theme for Barnsley this season – they play well, but they do not win games. The hosts, who went 3-2 down, then looked to have stolen a point through Makenzie Kirk, before Huddersfield nicked it at the death.",
+      "url": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
+      "imageUrl": "https://i.guim.co.uk/img/media/1ed119a2ee2bddd1dbd3576d71ae5c238ac3d377/323_0_3228_2582/master/3228.jpg?width=140&quality=85&auto=format&fit=max&s=d6aa7440a30a21f75afc700e778776c9",
+      "author": "Dominic Booth at Oakwell",
+      "publishedAt": "2026-12-20T08:00:04+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
+      "description": "Alexandre Pato, Guillermo Ochoa and Leonardo were part of our 237-strong panel to decide this year’s best players As another year of football draws to a close we asked a large group of influential people to vote for their best male footballers of 2026. It has been another momentous 12 months, including the largest ever World Cup, Spain emerging victorious from the 39-day extravaganza. The voting panel as always is headed by a long list of former players including, this year, luminaries such as Leonardo, Dietmar Hamann, Fred, Oscar and Guillermo Ochoa. They are joined by coaches, assistant coaches and more than 200 top journalists from around the globe. Below is a full list of judges. Continue reading...",
+      "summary": "Alexandre Pato, Guillermo Ochoa and Leonardo were part of our 237-strong panel to decide this year’s best players As another year of football draws to a close we asked a large group of influential people to vote for their best male footballers of 2026. The voting panel as always is headed by a long list of former players including, this year, luminaries such as Leonardo, Dietmar Hamann, Fred, Oscar and Guillermo Ochoa.",
+      "url": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
+      "imageUrl": "https://i.guim.co.uk/img/media/9a3bd4e5312e11193d88b7f48dec67acb8b79d1f/0_0_8336_6669/master/8336.jpg?width=140&quality=85&auto=format&fit=max&s=c778b2c1dd5996c0c66f03df2d7a9db0",
+      "author": "Marcus Christenson",
+      "publishedAt": "2026-12-20T08:00:03+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "US Senate sends landmark college sports overhaul to Trump’s desk",
+      "description": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71-27 vote early on Sunday gives final approval to the package, sending it to Donald Trump’s desk. It caps a last-ditch scramble by lawmakers to push the legislation past critics and across the finish line before leaving Washington for the holidays. Continue reading...",
+      "summary": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71-27 vote early on Sunday gives final approval to the package, sending it to Donald Trump’s desk.",
+      "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+      "imageUrl": "https://i.guim.co.uk/img/media/1bb6d87e168d9da2bb51e9901b2d459d92fd5abb/832_0_6723_5379/master/6723.jpg?width=140&quality=85&auto=format&fit=max&s=c21a797a5a2145cd8561b293ff9045b0",
+      "author": "Associated Press",
+      "publishedAt": "2026-12-20T07:08:51+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Ancient woodland purchase expands nature reserve",
+      "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+      "author": "",
+      "publishedAt": "2026-12-20T07:05:49+00:00",
+      "source": "BBC News",
+      "category": "science"
+    },
+    {
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "description": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”. Continue reading...",
+      "summary": "The Indigenous minority has condemned researchers for publishing traditional knowledge without consent An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent. The study, published in the journal Scientific Reports in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments.",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "imageUrl": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da",
+      "author": "Rebecca Ratcliffe",
+      "publishedAt": "2026-12-20T06:00:59+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+      "description": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their status. “Our phones haven’t stopped ringing,” said Victoria Columba, a spokesperson for the Regularisation Now movement in Catalonia. “People are anxious, they’re calling us crying. People put everything they had into applying for this regularisation.” Continue reading...",
+      "summary": "Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties spike over what a rightwing government could mean for the nearly 1.2 million people who have applied to regularise their status. “People are anxious, they’re calling us crying.",
+      "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+      "imageUrl": "https://i.guim.co.uk/img/media/8a6481685839b28361ecbd44ce238f89c5ab6568/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=68edeb7f1389ac06b580173184128309",
+      "author": "Ashifa Kassam European community affairs correspondent",
+      "publishedAt": "2026-12-20T06:00:59+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "description": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+      "author": "",
+      "publishedAt": "2026-12-20T05:48:41+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "description": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
+      "author": "",
+      "publishedAt": "2026-12-20T05:26:43+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "description": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”. Continue reading...",
+      "summary": "Government department responsible for cybersecurity takes some online forms and portals offline as fallout over AI-fuelled hacks continues Get our breaking news email , free app or daily news podcast The home affairs department has taken some services offline as cyber-attacks continue to hit Australian businesses and organisations, with Kmart and Aldi among the latest affected. The government department, which is responsible for cyber and critical infrastructure resilience and security, posted a notice on its website on Sunday morning apologised for the inconvenience and said home affairs was: “responding to a cyber incident affecting a limited number of non-core online services”.",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "imageUrl": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=140&quality=85&auto=format&fit=max&s=3837d168f9b5ffdc13fe246fb6a7c43f",
+      "author": "Kat Wong and Josh Taylor",
+      "publishedAt": "2026-12-20T05:14:36+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "description": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grants to continue their environmental work. Continue reading...",
+      "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize , an award founded by the prince that gives winners grants to continue their environmental work.",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "imageUrl": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f",
+      "author": "Australian Associated Press and Kat Wong",
+      "publishedAt": "2026-12-20T03:07:36+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "description": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+      "author": "",
+      "publishedAt": "2026-12-20T02:00:53+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Discovering birdsong's secret language during my painful year",
+      "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+      "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+      "author": "",
+      "publishedAt": "2026-12-20T00:17:49+00:00",
+      "source": "BBC News",
+      "category": "science"
+    },
+    {
+      "title": "Nathan Aspinall fights back at PDC World Darts after Kumar denies De Decker",
+      "description": "Two-time semi-finalist loses first set but bounces back De Decker knocked out; Noppert edges past Hall Nathan Aspinall came from behind to reach the second round of the World Darts Championship after beating Jimmy van Schie 3-1 at Alexandra Palace. Van Schie claimed the first set after throwing back-to-back 12-darters against the two-time World Championship semi-finalist. Continue reading...",
+      "summary": "Two-time semi-finalist loses first set but bounces back De Decker knocked out; Noppert edges past Hall Nathan Aspinall came from behind to reach the second round of the World Darts Championship after beating Jimmy van Schie 3-1 at Alexandra Palace. Van Schie claimed the first set after throwing back-to-back 12-darters against the two-time World Championship semi-finalist.",
+      "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
+      "imageUrl": "https://i.guim.co.uk/img/media/3cb58cfa206a464a2e694c890203b32141a6d121/415_0_4153_3323/master/4153.jpg?width=140&quality=85&auto=format&fit=max&s=cacbf40c3c91dd1ee70729a1b691fcce",
+      "author": "Press Association",
+      "publishedAt": "2026-12-19T23:44:55+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "description": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago. Continue reading...",
+      "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that dropped their last leaves tens of thousands of years ago.",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "imageUrl": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
+      "author": "Graham Readfearn",
+      "publishedAt": "2026-12-19T23:43:01+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "King Charles to give Christmas message from Highgrove home for first time",
+      "description": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year he has picked his Gloucestershire residence. Continue reading...",
+      "summary": "Annual broadcast will give viewers glimpses of Gloucestershire property interior, which is not open to the public The king’s Christmas message has been recorded at his Highgrove home for the first time. KIng Charles, 78, has varied the location for his traditional festive speech to the country and the Commonwealth since becoming king in 2022, and this year he has picked his Gloucestershire residence.",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "imageUrl": "https://i.guim.co.uk/img/media/e29d4f311ffee8e5cefb2dab0d0c2e9674f49006/19_466_3726_2981/master/3726.jpg?width=140&quality=85&auto=format&fit=max&s=5715038251dfe736e8942faada00724f",
+      "author": "Nadeem Badshah",
+      "publishedAt": "2026-12-19T23:16:17+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government",
+      "description": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”. Continue reading...",
+      "summary": "Gadi Eisenkot calls for calm as Netanyahu supporters throw rocks at officers and fire pyrotechnic devices Twenty-nine Israeli police officers were wounded and rioters were arrested on Saturday, as protests by supporters of former prime minister Benjamin Netanyahu in Tel Aviv against his newly elected replacement Gadi Eisenkot turned violent. Earlier, Netanyahu had told his supporters he would fight against his rival’s new government “in the streets and everywhere”.",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "imageUrl": "https://i.guim.co.uk/img/media/7ebe000a103d851e117f11bafb33395908c0ea1d/819_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=1c05f4d06f14a3295e9a4f956b87d053",
+      "author": "AFP in Tel Aviv",
+      "publishedAt": "2026-12-19T22:46:48+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+      "description": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defeats in November’s midterm elections , the US vice-president has urged the party to refocus on voters’ economic struggles while also being careful to maintain his allegiance to Donald Trump. Continue reading...",
+      "summary": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defeats in November’s midterm elections , the US vice-president has urged the party to refocus on voters’ economic struggles while also being careful to maintain his allegiance to Donald Trump.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "imageUrl": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=140&quality=85&auto=format&fit=max&s=f40160651f29251ea44f0eefae15edfd",
+      "author": "Marina Dunbar",
+      "publishedAt": "2026-12-19T22:38:37+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "California bans quartz countertop fabrication",
+      "description": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
+      "summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+      "imageUrl": null,
+      "author": "Felix Contreras",
+      "publishedAt": "2026-12-19T22:27:18+00:00",
+      "source": "NPR",
+      "category": "health"
+    },
+    {
+      "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+      "description": "Head coach confronts referee after the match Italian backs Solanke who missed two good chances Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield where Cody Gakpo struck twice to send Liverpool third in the Premier League. Gakpo, a transfer target for Spurs in the summer, scored either side of a James Maddison equaliser to delivery victory for Andoni Iraola’s team. But the Spurs head coach insisted the visitors should have had a penalty two minutes before Gakpo’s late winner when Bradley Barcola made slight contact with Destiny Udogie as the substitute raced into the area. Referee Chris Kavanagh’s on-field decision of no penalty was backed by the video assistant referee. Continue reading...",
+      "summary": "Head coach confronts referee after the match Italian backs Solanke who missed two good chances Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield where Cody Gakpo struck twice to send Liverpool third in the Premier League. Referee Chris Kavanagh’s on-field decision of no penalty was backed by the video assistant referee.",
+      "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+      "imageUrl": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=952b66fbd2e2613c1ddc838c9a0ffdfb",
+      "author": "Andy Hunter at Anfield",
+      "publishedAt": "2026-12-19T21:47:37+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+      "description": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals. Continue reading...",
+      "summary": "PM resists call for ‘leak inquiry’ after government sources quoted criticising king’s intervention over proposals for Lords reform Andy Burnham has said unauthorised briefings against King Charles must “stop immediately” as the row over his plan to abolish the House of Lords deepened on Saturday. The prime minister is facing opposition calls for a “leak inquiry” after anonymous government sources were quoted as being critical of Buckingham Palace’s intervention over the proposals.",
+      "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "imageUrl": "https://i.guim.co.uk/img/media/583bcc1313ca61cbac4607d6d50a604fcb581226/369_0_4531_3624/master/4531.jpg?width=140&quality=85&auto=format&fit=max&s=8e9ac1e5b9b6ff5630bb5c45aa32779c",
+      "author": "Nadeem Badshah and agency",
+      "publishedAt": "2026-12-19T20:11:49+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Memphis judge gives emotional speech to man released from prison after nearly 20 years for crime he didn’t commit",
+      "description": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling him: “The world you knew when you entered the criminal justice system is not the world you are returning to today.” Andrew Hayes, who was convicted in the 2007 killing of 55-year-old Danny Harris, had his conviction overturned and was freed on Friday after spending more than two decades in prison. Continue reading...",
+      "summary": "‘I have prayed for this case,’ Judge Javier Bailey II said, as he vacated conviction of Andrew Hayes for 2007 killing A Memphis judge has gone viral for delivering an emotional speech while vacating the conviction of a man who spent nearly 20 years in prison for a crime he did not commit, telling him: “The world you knew when you entered the criminal justice system is not the world you are returning to today.” Andrew Hayes, who was convicted in the 2007 killing of 55-year-old Danny Harris, had his conviction overturned and was freed on Friday after spending more than two decades in prison.",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+      "imageUrl": "https://i.guim.co.uk/img/media/b9ce568f4e05239d6436c28dee28fc2d5e519632/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=497296a2edf0e58d2df675981b14a611",
+      "author": "Edward Helmore",
+      "publishedAt": "2026-12-19T18:33:53+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
+      "description": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. It was a confused performance as they struggled to break down 10-man Fulham, Dominic Calvert-Lewin even missed a penalty, but none of it mattered. Leeds are 12 unbeaten at home in the Premier League, the longest run in the top flight, and are eyeing a European spot, aided by Fulham offering up festive gifts. Antonee Robinson picked up two unwanted cards for silly fouls, before Kenny Tete handed Leeds a penalty by sticking his arm in the air. The referee, Peter Bankes, got the decisions correct, with some help from technology. Continue reading...",
+      "summary": "As Christmas specials go, Leeds eventually played all the right notes, but not necessarily in the right order, as they secured victory despite a disjointed display. Antonee Robinson picked up two unwanted cards for silly fouls, before Kenny Tete handed Leeds a penalty by sticking his arm in the air.",
+      "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+      "imageUrl": "https://i.guim.co.uk/img/media/34c54c376227af4c03650142f9c20de4f6c5c748/374_0_2126_1700/master/2126.jpg?width=140&quality=85&auto=format&fit=max&s=e15983740f6ebb7881639e5299915eaf",
+      "author": "Will Unwin at Elland Road",
+      "publishedAt": "2026-12-19T17:34:56+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+      "author": "",
+      "publishedAt": "2026-12-19T17:22:40+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "description": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks. One such product, Artex, deploys systems that carry out tasks without human intervention, and is wreaking havoc with scores of organisations. Continue reading...",
+      "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonomous attacks.",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "imageUrl": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f",
+      "author": "Dan Milmo and Robert Booth",
+      "publishedAt": "2026-12-19T17:00:41+00:00",
+      "source": "The Guardian",
+      "category": "technology"
     },
     {
       "title": "California church leader who called himself ‘New Age Moses’ faces 20-year sentence in $3.3m wire fraud case",
@@ -356,28 +587,6 @@
       "publishedAt": "2026-12-19T16:50:19+00:00",
       "source": "The Guardian",
       "category": "world"
-    },
-    {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "description": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-      "author": "",
-      "publishedAt": "2026-12-19T16:20:25+00:00",
-      "source": "BBC News",
-      "category": "world"
-    },
-    {
-      "title": "South Africa v England: first men’s cricket Test, day three – as it happened",
-      "description": "Joe Root hits his 42nd Test century before Marques Ackerman blitzes fastest ton at The Wanderers to keep South Africa hoping 26th over: England 104-3 (Root 22, Brook 9) Rabada beats Root, for the third time this morning, Atherton reckons. Root tries to escape with a dab to gully but Brook sends him back – Brook, as ever, a mixture of wild bravado and simple common sense. That’s another maiden for Rabada, who has conceded only 22 off his ten overs. 25th over: England 104-3 (Root 22, Brook 9) Root, facing Jansen, gets a yorker, digs it out, picks up a single straight down the ground. And then Brook goes bananas! Down the track, swinging for the hills, slicing the ball but getting away with it as it loops over backward point and goes for four. How will Jansen respond? He goes full and Brook plays a far better shot, a cool-headed block that skims past cover for four more. Continue reading...",
-      "summary": "25th over: England 104-3 (Root 22, Brook 9) Root, facing Jansen, gets a yorker, digs it out, picks up a single straight down the ground. And then Brook goes bananas!",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/19/south-africa-v-england-first-cricket-test-day-three-live-score-updates",
-      "imageUrl": "https://i.guim.co.uk/img/media/0f8c55928fd8e50935f275c3bef1640e80ad78d7/403_0_1879_1503/master/1879.jpg?width=140&quality=85&auto=format&fit=max&s=f8be0a33db936b83bedb9e3ff338b996",
-      "author": "Tim de Lisle (earlier) and James Wallace (later)",
-      "publishedAt": "2026-12-19T16:09:16+00:00",
-      "source": "The Guardian",
-      "category": "sports"
     },
     {
       "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
@@ -402,39 +611,6 @@
       "category": "sports"
     },
     {
-      "title": "Brentford 1-4 Newcastle United: Premier League – as it happened",
-      "description": "Caoimhín Kelleher’s red card proved pivotal as Newcastle delivered a counterattacking clinic with Harvey Barnes on target twice Newcastle kick off and spring upfield quickly … Na, na na, na na na naaaaa … “Hey Jude” rings out over the Gtech PA, and we’re just about ready to go. Continue reading...",
-      "summary": "Caoimhín Kelleher’s red card proved pivotal as Newcastle delivered a counterattacking clinic with Harvey Barnes on target twice Newcastle kick off and spring upfield quickly … Na, na na, na na na naaaaa … “Hey Jude” rings out over the Gtech PA, and we’re just about ready to go.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/brentford-v-newcastle-united-premier-league-live",
-      "imageUrl": "https://i.guim.co.uk/img/media/fd22351dd3bb9b6ea78430777fd59bdf543d39fd/84_8_1623_1298/master/1623.jpg?width=140&quality=85&auto=format&fit=max&s=10483e1663b2b0d3b3151bfdf524fc48",
-      "author": "Niall McVeigh",
-      "publishedAt": "2026-12-19T14:41:49+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "description": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-      "author": "",
-      "publishedAt": "2026-12-19T13:01:23+00:00",
-      "source": "BBC News",
-      "category": "science"
-    },
-    {
-      "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – as it happened",
-      "description": "Team news and interviews ahead of Saturday’s action in the Premier League, Women’s Super League and beyond Arsenal Women have appointed Nick Cushing as their new head coach after paying to release him from his contract at Denver Summit. The Englishman has been speaking to the club’s website … Arsenal is a huge club, one of the biggest in the women’s game. It has set the standard in this country for a long time, and I’ve got massive respect for that history and for everyone who has built it. There’s real quality in this squad. I’ll demand the highest standards from myself, the players and everyone around us. We want to keep improving, keep pushing and ultimately win trophies. That’s what Arsenal is about. When Cushing won the WSL, he did so with a rock-solid defence; his City side that went through the 2016 season unbeaten did so while conceding on average a goal every four games. In his new job, addressing failings at the other end of the pitch will have to be an early priority, with Arsenal having scored fewer than half as many WSL goals as Chelsea and London City. Arsenal’s hierarchy will have noted that Cushing’s Denver side were the third-highest scorers in 2026’s 16-team NWSL. Continue reading...",
-      "summary": "That’s what Arsenal is about. Arsenal’s hierarchy will have noted that Cushing’s Denver side were the third-highest scorers in 2026’s 16-team NWSL.",
-      "url": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-      "imageUrl": "https://i.guim.co.uk/img/media/f101aac8d54cf386c19df0fc229e64c09131b89a/0_13_4967_3974/master/4967.jpg?width=140&quality=85&auto=format&fit=max&s=3a2481ee7627dea60300e73adf0783e3",
-      "author": "Billy Munday",
-      "publishedAt": "2026-12-19T12:10:19+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "description": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro. “They’re filthy people, people whose faces you look at and want to run away,” she said. “And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. Horrified! They’re not Brazilian, man! [It’s] a sub-race!” Continue reading...",
       "summary": "“And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian. They’re not Brazilian, man!",
@@ -442,28 +618,6 @@
       "imageUrl": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54",
       "author": "Tiago Rogero in Rio de Janeiro",
       "publishedAt": "2026-12-19T11:00:36+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
-      "description": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-shaking. Hearts, with the title in the palm of their hand on matchday 38 of 38, had supposedly jousted with giants as a one-off. This sentiment, often delivered with force by those who have no interest in Glaswegian dominance being threatened, felt lazy in May. Subsequent months have emphasised not only Tony Bloom’s golden touch but that the Hearts story will not dissipate. They remain the most compelling element within Scottish football, in an upwardly mobile and positive position while stable off the field as unseen in more than 150 years of history. It was folly to ever take one’s eyes off Hearts. Their disruption plan has credible people at its root. Even brief time around this club reveals excitement alongside quiet and absolute confidence about the direction of travel. May and Celtic Park hurt . It was never likely to halt a sharp trajectory. Continue reading...",
-      "summary": "Hearts, with the title in the palm of their hand on matchday 38 of 38, had supposedly jousted with giants as a one-off. It was folly to ever take one’s eyes off Hearts.",
-      "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
-      "imageUrl": "https://i.guim.co.uk/img/media/b8df038a136599d3c7cfee769e30dfb4e32630d5/0_0_6051_4841/master/6051.jpg?width=140&quality=85&auto=format&fit=max&s=2fde9df0abffb377bef87e9f3adaef03",
-      "author": "Ewan Murray",
-      "publishedAt": "2026-12-19T08:00:31+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-      "description": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030. Continue reading...",
-      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with regular public messaging from western and Russian politicians and intelligence officials about the potential for conflict. In September, the Polish prime minister, Donald Tusk, said Russia was planning to launch imminent missile attacks on Nato states, citing intelligence reports, while in October, the British defence secretary, Wes Streeting, said his country could face war by 2030.",
-      "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
-      "imageUrl": "https://i.guim.co.uk/img/media/491ca3176185cb8b62e761b97c03afda14a9ba3a/485_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=ec2e4fa36ccd2ea7c6296e29c37925a1",
-      "author": "Shaun Walker",
-      "publishedAt": "2026-12-19T05:00:28+00:00",
       "source": "The Guardian",
       "category": "world"
     },
@@ -508,160 +662,6 @@
       "imageUrl": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
       "author": "Guardian staff and agencies",
       "publishedAt": "2026-12-19T01:17:07+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Tech Now",
-      "description": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "summary": "Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptymky.jpg",
-      "author": "",
-      "publishedAt": "2026-12-19T01:00:00+00:00",
-      "source": "BBC News",
-      "category": "technology"
-    },
-    {
-      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
-      "description": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
-      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "author": "",
-      "publishedAt": "2026-12-18T23:01:59+00:00",
-      "source": "BBC News",
-      "category": "world"
-    },
-    {
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "description": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution. A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday. Continue reading...",
-      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "imageUrl": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
-      "author": "Associated Press",
-      "publishedAt": "2026-12-18T20:06:26+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "description": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate. Continue reading...",
-      "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate.",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "imageUrl": "https://i.guim.co.uk/img/media/fdf5bbe4cc6fe819c0f9b399a501a2411cc3c174/238_0_3781_3024/master/3781.jpg?width=140&quality=85&auto=format&fit=max&s=5f681b554b09ab626175245ffadae287",
-      "author": "Nick Robins-Early",
-      "publishedAt": "2026-12-18T19:37:05+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
-      "title": "How are forests responding to global heating? Tree ring data has encouraging results",
-      "description": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water. Scientists already knew trees were retaining more water, but had previously attributed this to the closure of tiny pores that regulate carbon dioxide and water flows, rather than an increase in photosynthesis. Continue reading...",
-      "summary": "Leaf photosynthesis rose by a quarter between 1901 and 2014, according to a global study of tree species Forests have responded to a century of mounting carbon pollution by increasing their rate of photosynthesis, research shows, in an “encouraging” finding for efforts to stop the planet from heating. Leaf photosynthesis rose 25% between 1901 and 2014, according to the study of tree rings from 144 species around the world, driving an increase in how efficiently trees use water.",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/tree-ring-data-study-forests-global-heating",
-      "imageUrl": "https://i.guim.co.uk/img/media/2c47ae950b4e27a9f7e6d8f118e09cbe12c1fe9b/79_0_1120_896/master/1120.jpg?width=140&quality=85&auto=format&fit=max&s=d8f728e90a1ce70194779e8ed44ea1e0",
-      "author": "Ajit Niranjan Europe environment correspondent",
-      "publishedAt": "2026-12-18T19:00:15+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "You went to a game with your partner. Now your relationship is a reality TV show",
-      "description": "In the wake of the Coldplay kiss-cam scandal, sports broadcasters have discovered a rich new source of entertainment in the private lives of fans Here’s some free dating advice: avoid sporting events. Don’t serve yourself up to TV producers who appear to have grown so bored with the action in front of them that they’re now making a game of speculating on whatever may be going on in your relationship. Heed the case of Tallulah Wall and Braden Flournoy, Georgia Tech students who became the focus of ESPN cameras when the school hosted Wake Forest in Atlanta last month. With the game effectively decided as the home team trailed by 28 in the fourth quarter, announcer Joe Tessitore ceded the floor to Jesse Palmer – the standout former college quarterback turned analyst and, crucially, the square-jawed host of ABC’s Bachelor franchise – to break down the images on screen, a loves’ spat in his view. “They are in each other’s personal space, not happy with whatever she told him,” Palmer joked before moving on to the second-down play. Continue reading...",
-      "summary": "In the wake of the Coldplay kiss-cam scandal, sports broadcasters have discovered a rich new source of entertainment in the private lives of fans Here’s some free dating advice: avoid sporting events. “They are in each other’s personal space, not happy with whatever she told him,” Palmer joked before moving on to the second-down play.",
-      "url": "https://www.theguardian.com/sport/2026/dec/18/sports-tv-viral-couples-kiss-cam-fan-privacy",
-      "imageUrl": "https://i.guim.co.uk/img/media/591dd9b8b5a56d1d5af0fc57c61e94942f247703/391_27_1380_1106/master/1380.jpg?width=140&quality=85&auto=format&fit=max&s=851f7f0c78240cc6c5c2baf2422f9ca7",
-      "author": "Andrew Lawrence",
-      "publishedAt": "2026-12-18T18:30:47+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Miliband warns US against renewing hostilities against Iran",
-      "description": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz. In remarks that contrast with Donald Trump’s claim that the economic impact of the war is in effect over, Miliband said: “People in Britain and across the world are paying higher energy bills as a result of the continuing Iran conflict.” Continue reading...",
-      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an attempt to send a clear message to the US that renewed military hostilities would not be welcomed. Speaking at a meeting of eight foreign ministers in Berlin on Friday, Miliband underlined the continuing impact of the war on the cost of living in the UK, but also said Iran must not acquire a nuclear bomb and that freedom of navigation must be restored in the strait of Hormuz.",
-      "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-      "imageUrl": "https://i.guim.co.uk/img/media/34b511fbb375245b9f9a2b3f80dec62ad63bedfb/250_0_2179_1744/master/2179.jpg?width=140&quality=85&auto=format&fit=max&s=9e897a2e9d40621255e92a17251a77a1",
-      "author": "Patrick Wintour Diplomatic editor",
-      "publishedAt": "2026-12-18T17:17:44+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-      "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s Premier League meeting at the Emirates Stadium. United won 3-2 at Arsenal last season under Michael Carrick but are yet to pick up a league victory on the road this term. Pochettino, who was a teammate of Arteta’s when the latter spent a season on loan at Paris Saint-Germain as a teenager, replaced Carrick last month and takes United to the Emirates having overseen four defeats in seven games in all competitions. United, who have conceded in each of their past 18 matches across all competitions, their longest run without a clean sheet since February 1964, are 19th and could be bottom when they kick off at the Emirates. Continue reading...",
-      "summary": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s Premier League meeting at the Emirates Stadium. United won 3-2 at Arsenal last season under Michael Carrick but are yet to pick up a league victory on the road this term.",
-      "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-      "imageUrl": "https://i.guim.co.uk/img/media/d6f5d50a712df62b18d8581c66663dc89d9eba01/221_0_3824_3060/master/3824.jpg?width=140&quality=85&auto=format&fit=max&s=dcfd3d5857ff79c96ae0a6897ec9469e",
-      "author": "Ed Aarons",
-      "publishedAt": "2026-12-18T15:51:22+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "description": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
-      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000.",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "imageUrl": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
-      "author": "Lauren Almeida",
-      "publishedAt": "2026-12-18T14:57:29+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
-      "title": "Netflix has no plans to sub-license games to free US broadcasters amid backlash to World Cup paywall",
-      "description": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so. Fifa announced on Thursday that Netflix has won exclusive English- and Spanish-language rights for the 2030 and 2034 tournaments in the United States in a deal worth about $3.7bn, adding to a portfolio of sports content that includes the 2027 and 2031 Women’s World Cups in the US and the 2030 men’s competition in Spain. Continue reading...",
-      "summary": "Mamdani among politicians to criticize TV rights deal Streamer says matches will air for free in parks, bars Netflix has no plans to sub-license World Cup games to a free-to-air broadcaster despite calls from US politicians to do so. Fifa announced on Thursday that Netflix has won exclusive English- and Spanish-language rights for the 2030 and 2034 tournaments in the United States in a deal worth about $3.7bn, adding to a portfolio of sports content that includes the 2027 and 2031 Women’s World Cups in the US and the 2030 men’s competition in Spain.",
-      "url": "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights",
-      "imageUrl": "https://i.guim.co.uk/img/media/5797e092a3f5f284efe3d47da95fa32698db9bc5/272_0_2718_2174/master/2718.jpg?width=140&quality=85&auto=format&fit=max&s=abc4d96b2125dcb79264783f2644c0f1",
-      "author": "Matt Hughes",
-      "publishedAt": "2026-12-18T14:48:32+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "German states appoint working group to examine possible AfD ban",
-      "description": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month. Twelve of the 16 federal states voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”. Two states abstained, while Saxony-Anhalt – home to the new AfD-led government – along with Bavaria rejected the motion. Continue reading...",
-      "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move could bolster support for the party, which won its first state leadership earlier this month. Twelve of the 16 federal states voted “yes” on Friday to the motion in which the Bundesrat – Germany’s upper house – said it noted “with great concern the ongoing radicalisation and anti-constitutional tendencies within Alternative für Deutschland”.",
-      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-      "imageUrl": "https://i.guim.co.uk/img/media/4f833fd5985f4fdd763358fc8a102b7bb986886c/359_0_3333_2666/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=c1dcf3f1847cd9b0a78d68922313ad54",
-      "author": "Kate Connolly in Berlin",
-      "publishedAt": "2026-12-18T14:39:08+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Natural look or a trick for treats? Canine scientists scrutinise ‘puppy-dog eyes’",
-      "description": "Researchers to investigate when the doleful expression first emerges and want to enlist pets and their owners to help It is a doleful, imploring look that can make dog owners melt. Now researchers are exploring just when canine companions develop the ability to pull the puppy-dog eyes – and they want retriever owners to help. Experts are hoping to unpick at what age dogs start to pull this and other facial expressions, in order to better understand why they occur. Continue reading...",
-      "summary": "Researchers to investigate when the doleful expression first emerges and want to enlist pets and their owners to help It is a doleful, imploring look that can make dog owners melt. Now researchers are exploring just when canine companions develop the ability to pull the puppy-dog eyes – and they want retriever owners to help.",
-      "url": "https://www.theguardian.com/science/2026/dec/18/dogs-study-investigates-puppy-dog-eyes",
-      "imageUrl": "https://i.guim.co.uk/img/media/924a5db289a482edccb696c22414bc8db859e3c0/497_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=d484e38a0955aec362ba02ff4ee35bee",
-      "author": "Nicola Davis Science correspondent",
-      "publishedAt": "2026-12-18T13:10:16+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "description": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "author": "",
-      "publishedAt": "2026-12-18T12:20:42+00:00",
-      "source": "BBC News",
-      "category": "business"
-    },
-    {
-      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-      "description": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request. What Kennedy – then a leader of an anti-vaccine advocacy group – proposed doing there would not have helped the Samoan people, the scientists said. Instead, some of them told the Guardian, they believe he took advantage of a vaccination crisis to try to manufacture scientific-seeming evidence to support a false narrative: that vaccines are not very safe. Continue reading...",
-      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research about vaccines, according to a review of exclusive records of the trip, publicly available information and interviews with scientists who read the documents at the Guardian’s request.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-      "imageUrl": "https://i.guim.co.uk/img/media/84f30d4adbcfa41fee44763d0d67e0ec9cf30c1b/320_0_2678_2143/master/2678.jpg?width=140&quality=85&auto=format&fit=max&s=47af7a24c369f5a67c6540e1e041bfa5",
-      "author": "Michelle R Smith",
-      "publishedAt": "2026-12-18T11:00:06+00:00",
       "source": "The Guardian",
       "category": "world"
     }
