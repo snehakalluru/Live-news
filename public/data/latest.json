@@ -1,21 +1,10 @@
 {
-  "generatedAt": "2026-12-24T09:01:46.791292+00:00",
+  "generatedAt": "2026-12-24T19:02:04.384949+00:00",
   "edition": "morning",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "articleCount": 60,
   "collectionWarnings": [],
   "articles": [
-    {
-      "title": "Greek court orders detention of PM’s former aide over wiretapping scandal",
-      "description": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government. The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a long-running court case that has riveted Greeks and turned up the heat on Mitsotakis’s conservative government as it heads toward a general election next year. Continue reading...",
-      "summary": "Grigoris Dimitriadis, who lost his job over the scandal in 2022, refused to testify on grounds of national security A Greek court ordered the detention of a former aide to the prime minister on Wednesday for refusing to answer questions as a witness during a trial over a wiretapping scandal that has roiled the country’s government. The detention order for Grigoris Dimitriadis, who lost his job as general secretary of the office of Kyriakos Mitsotakis over the spyware scandal in 2022, is the latest twist in a long-running court case that has riveted Greeks and turned up the heat on Mitsotakis’s conservative government as it heads toward a general election next year.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
-      "imageUrl": "https://i.guim.co.uk/img/media/b63564a53d2babfe067d0f6e411974dacd0abe50/2069_338_2439_1952/master/2439.jpg?width=140&quality=85&auto=format&fit=max&s=7a8474c668e06924280b086e50cee667",
-      "author": "Associated Press",
-      "publishedAt": "2026-12-23T16:32:16+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
     {
       "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
       "description": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China’s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of Representatives unanimously passed the Export Controls Modernization Act a day after it secured unanimous passage in the Senate , even as some analysts warned that it could usher in a new era of tensions with Beijing, as well as with the European Union. Continue reading...",
@@ -39,15 +28,70 @@
       "category": "technology"
     },
     {
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "description": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters. Continue reading...",
-      "summary": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister. Lars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions , said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.",
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "imageUrl": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
-      "author": "Ajit Niranjan Europe environment correspondent",
-      "publishedAt": "2026-12-24T06:00:54+00:00",
+      "title": "‘I wish he hadn’t made the list’: our football team on Ronaldo, Raphinha and the 100 best footballers of 2026 – as it happened",
+      "description": "Marcus Christenson and Suzanne Wrack answered your questions on who was too high, who was too low and who just missed out. The top 100 male players for 2026 The top 100 female players for 2026 Andy writes by email : Interested to see your judges averages/answers. But it would make more sense if you also reported the spread (standard deviation) of the results. Some will be very large, reflecting very different opinions, and some may be narrow, reflecting consensus. So, I would like to know by how much the judges agreed, or differed. Marcus: Hi Andy and funnily enough I was thinking this week that it would be good to have more stats on the final list, such as how many judges voted for the player, highest ranking from one judge and total points. We have all that in our spreadsheets and I will look to implement that next year. I hope, of course, that you have enjoyed our new graphics which charts the past ten years of each players’ position. Marcus: The judges are sent a longlist of players they can pick from. The amount of players vary from year to year but this year it was around 370 players for both the men’s and the women’s. Most of them will have descriptions of what they achieved in 2026 to jog the judges’ memories of what they achieved (in fact all the women’s ones had descriptions). Some of them will have stats in them, some of them don’t. It is up to the judges to decide whether they use the descriptions or do the voting from their own memories of how the year has been. Suzanne: Personally, a bit of both when I’m looking at the women’s longlist. It can be a struggle to stay across all leagues and players’ domestic and international form, so stats (and looking up clips) play a big role. Naturally each judge will likely favour their own territory just because they know it more deeply, but that’s the beauty in compiling a list of judges that reflects the global game and the unevenness of its development. Continue reading...",
+      "summary": "The amount of players vary from year to year but this year it was around 370 players for both the men’s and the women’s. Some of them will have stats in them, some of them don’t.",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "imageUrl": "https://i.guim.co.uk/img/media/e2a6a4eebf8bc0e0e7d5df3ba77c6057a2b80884/0_0_2000_1600/master/2000.jpg?width=140&quality=85&auto=format&fit=max&s=c748f6947a4ee196acedd5c09b308571",
+      "author": "Marcus Christenson, Suzanne Wrack, Lauren MacDougall and Guardian moderators",
+      "publishedAt": "2026-12-24T15:39:45+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+      "description": "Former England players denied NOCs to play in APL Hales to explore legal challenge in civil courts Moeen Ali and Alex Hales have lost their appeals against the England and Wales Cricket Board’s decision to block them from playing in the Afghanistan Premier League (APL). The former England internationals were among eight English players who signed contracts with franchises in the new competition run by the Afghanistan Cricket Board (ACB), only to be denied No Objection Certificates (NOCs) by the ECB. Continue reading...",
+      "summary": "Former England players denied NOCs to play in APL Hales to explore legal challenge in civil courts Moeen Ali and Alex Hales have lost their appeals against the England and Wales Cricket Board’s decision to block them from playing in the Afghanistan Premier League (APL). The former England internationals were among eight English players who signed contracts with franchises in the new competition run by the Afghanistan Cricket Board (ACB), only to be denied No Objection Certificates (NOCs) by the ECB.",
+      "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+      "imageUrl": "https://i.guim.co.uk/img/media/3ca76be1b5b2e4db758e996eca99cd9f8131385b/0_1_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5bd6c65c9ffb42a67d3f7288a7426738",
+      "author": "Exclusive by Matt Hughes",
+      "publishedAt": "2026-12-24T15:37:11+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "description": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+      "author": "",
+      "publishedAt": "2026-12-24T15:28:06+00:00",
+      "source": "BBC News",
+      "category": "business"
+    },
+    {
+      "title": "They were promised student loan forgiveness. Then nothing happened",
+      "description": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, forced to continue paying off their loans with no end in sight. Under the Public Service Loan Forgiveness (PSLF) program, public service and non-profit workers can have their student loans erased after 120 qualifying monthly payments, or at least 10 years. Continue reading...",
+      "summary": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, forced to continue paying off their loans with no end in sight. Under the Public Service Loan Forgiveness (PSLF) program, public service and non-profit workers can have their student loans erased after 120 qualifying monthly payments, or at least 10 years.",
+      "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
+      "imageUrl": "https://i.guim.co.uk/img/media/cefce4a819921887076a7d260999b66bc2b038d0/154_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=8159a897dcee3ee44c66bc5f74cab926",
+      "author": "Léonie Chao-Fong",
+      "publishedAt": "2026-12-24T13:00:25+00:00",
       "source": "The Guardian",
       "category": "world"
+    },
+    {
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "description": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive. Here’s a look at five for the Premier League in 2026. Continue reading...",
+      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world.",
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "imageUrl": "https://i.guim.co.uk/img/media/4e0a28624683ea35ca58c9f7fe2c337746f41f02/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=253d847221ce8179a2040407006ce8fa",
+      "author": "Andrew Beasley",
+      "publishedAt": "2026-12-24T10:00:07+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "The 100 best male footballers 2026: what we learned from the data",
+      "description": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just short in each of the past three years before finally securing first place in 2026. The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three. Erling Haaland is the only man from the competition in the top 10 and who knows if he will still he be at Manchester City at the end of 2027? Having the most money has not given English football a divine right to monopolise the top tier of elite talent. Continue reading...",
+      "summary": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? The Premier League still dominates the standings but its share of the top 100 has fallen by six since 2025 , with its representation in the top 25 halving from six to three.",
+      "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+      "imageUrl": "https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f73242dc5eaee707138004795d4145d3",
+      "author": "Andrew Beasley",
+      "publishedAt": "2026-12-24T08:05:56+00:00",
+      "source": "The Guardian",
+      "category": "sports"
     },
     {
       "title": "Best of 2026: The incredible science of the sleeping brain – podcast",
@@ -138,17 +182,6 @@
       "category": "sports"
     },
     {
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "description": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on multiple features at once”. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said. The shift has made him more efficient, Wood said, and he enjoys “working on much larger problems than I would have imagined before AI”. Continue reading...",
-      "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said.",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "imageUrl": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=140&quality=85&auto=format&fit=max&s=61c5630e828cf0698c9fcee0bf81e2b5",
-      "author": "Taylor Telford",
-      "publishedAt": "2026-12-22T16:00:07+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
       "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "description": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”. Continue reading...",
       "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January. At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.",
@@ -191,17 +224,6 @@
       "publishedAt": "2026-12-21T05:00:26+00:00",
       "source": "The Guardian",
       "category": "science"
-    },
-    {
-      "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-      "description": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Senators from both parties pressed Lutnick on why the Singaporean cloud computing company Megaspeed, which is accused of diverting chips to China, was not put on a government trade blacklist sooner. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives. Continue reading...",
-      "summary": "Trump ally Howard Lutnick also faced questions at Senate hearing over personal conflicts of interest with his firm Lutnick testifies to Senate committee – follow live Howard Lutnick , the US commerce secretary and a key ally of Donald Trump, faced a furious committee of senators on Thursday who grilled him with questions about China’s access to advanced artificial intelligence chips from Nvidia and whether he made policy decisions that benefited his own family. Lutnick spent the majority of the hearing deferring the responsibility for that decision to US trade representatives.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
-      "imageUrl": "https://i.guim.co.uk/img/media/1f52d4114eae1e2baaf762573c06598e5cdd2cb4/268_0_6035_4827/master/6035.jpg?width=140&quality=85&auto=format&fit=max&s=138be425c7ba5f67ba3556bdfbce3613",
-      "author": "David Smith in Washington and Johana Bhuiyan",
-      "publishedAt": "2026-12-17T19:15:50+00:00",
-      "source": "The Guardian",
-      "category": "business"
     },
     {
       "title": "Tech is booming. Its laid-off workers are scrambling",
@@ -281,15 +303,125 @@
       "category": "science"
     },
     {
-      "title": "‘A weight has lifted,’ says British table football champion back home after detention by ICE",
-      "description": "Callum Oakes, from Darlington, describes ‘relief’ after 20-day detention but now faces 10-year ban from US A British table football champion who was detained in the US for 20 days under Donald Trump’s immigration crackdown said “a weight has lifted” after he was deported to the UK. Callum Oakes, from Darlington in County Durham, was held by six enforcement officers at Louis Armstrong New Orleans international airport on 2 December. Continue reading...",
-      "summary": "Callum Oakes, from Darlington, describes ‘relief’ after 20-day detention but now faces 10-year ban from US A British table football champion who was detained in the US for 20 days under Donald Trump’s immigration crackdown said “a weight has lifted” after he was deported to the UK. Callum Oakes, from Darlington in County Durham, was held by six enforcement officers at Louis Armstrong New Orleans international airport on 2 December.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/callum-oakes-interview-ice-deportation",
-      "imageUrl": "https://i.guim.co.uk/img/media/9f83bf70f92f334b954e5f996f123d3cb277491e/0_0_1206_965/master/1206.jpg?width=140&quality=85&auto=format&fit=max&s=4b17404ab6a314e76a77341d43f722c4",
-      "author": "Josh Halliday North of England editor",
-      "publishedAt": "2026-12-24T08:00:57+00:00",
+      "title": "Reform includes children’s commissioner and Shelter on ‘anti-party’ blocklist",
+      "description": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not engage with them. The insight into the party’s hostile view of the sector comes as charities and NGOs have privately been carrying out their own “wargaming” events to plan for how they might be affected if Reform came to power. Continue reading...",
+      "summary": "Instructions to shun charities and other bodies come as sector carries out ‘wargaming’ in event of Reform government Reform UK has created a blocklist of “anti-Reform” charities and organisations including Oxfam, Shelter and the children’s commissioner and requested that its representatives not engage with them. The insight into the party’s hostile view of the sector comes as charities and NGOs have privately been carrying out their own “wargaming” events to plan for how they might be affected if Reform came to power.",
+      "url": "https://www.theguardian.com/politics/2026/dec/24/reform-includes-childrens-commissioner-and-shelter-on-anti-party-blocklist",
+      "imageUrl": "https://i.guim.co.uk/img/media/f3912ba332cbc4ec96521b99066da7a4eb85e4da/159_0_1390_1112/master/1390.jpg?width=140&quality=85&auto=format&fit=max&s=7bd35f08ec4e4959bb862dfefe29bcc9",
+      "author": "Ben Quinn Political correspondent",
+      "publishedAt": "2026-12-24T16:00:27+00:00",
       "source": "The Guardian",
       "category": "world"
+    },
+    {
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "description": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . When he steps back out against Sunderland on Boxing Day, relations between the Scot and his detractors will be more strained than ever. The dark clouds that Moyes envisaged in September have gathered. Everton may have reached a cup semi-final for the first time in 11 seasons since their last home game but, in what Moyes describes as the “bread and butter” of the Premier League, results have gone stale. Six league games without a win since the last international break, including four defeats and two dismal performances at Brighton and Nottingham Forest, have holed a decent start to the campaign and left Moyes’s side six points off the relegation zone. Continue reading...",
+      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . Everton may have reached a cup semi-final for the first time in 11 seasons since their last home game but, in what Moyes describes as the “bread and butter” of the Premier League, results have gone stale.",
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "imageUrl": "https://i.guim.co.uk/img/media/6df6615176ac73e9530a06a8a0b99463631accfd/224_0_2237_1789/master/2237.jpg?width=140&quality=85&auto=format&fit=max&s=3ad222b7dc35c2a5e122b4bfc873a66d",
+      "author": "Andy Hunter",
+      "publishedAt": "2026-12-24T16:00:27+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "description": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
+      "summary": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked One miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon. The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "imageUrl": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640",
+      "author": "Tiago Rogero South America correspondent",
+      "publishedAt": "2026-12-24T15:23:55+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "description": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’ A Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. Meta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley. Continue reading...",
+      "summary": "Meta said it fundamentally disagreed with the findings and would appeal. Meta also makes smart glasses in partnership with Oakley.",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "imageUrl": "https://i.guim.co.uk/img/media/a7f6aef141b7eca9a7ab54e6631eca44ffde7b95/279_0_2788_2231/master/2788.jpg?width=140&quality=85&auto=format&fit=max&s=3af454132d30ba91ab5796fa711eee97",
+      "author": "Associated Press",
+      "publishedAt": "2026-12-24T14:01:14+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "description": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia. The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami. Continue reading...",
+      "summary": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire Get our breaking news email , free app or daily news podcast A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia. The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami.",
+      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "imageUrl": "https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=140&quality=85&auto=format&fit=max&s=b2bda6c13a2920abe3c07be12a68da08",
+      "author": "Josh Taylor Technology reporter",
+      "publishedAt": "2026-12-24T14:00:27+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Time travel is possible. Here’s how – podcast",
+      "description": "Jim Al-Khalili is a professor of theoretical physics, author and broadcaster. This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of time. Science correspondent Nicola Davis sat down with Al-Khalili to discuss the lectures, why time remains such a complex topic for us to wrap our heads around, and why he thinks making most of the time you have is more important than trying to extend it. Madeleine Finlay hears from them both in this Christmas special edition of Science Weekly Read more: Tech billionaires trying to live for ever? That’s a waste of time, says physicist Continue reading...",
+      "summary": "This year he will give the prestigious Royal Institution Christmas lectures, in which he will be investigating the awe-inspiring science of time. That’s a waste of time, says physicist Continue reading...",
+      "url": "https://www.theguardian.com/australia-news/audio/2026/dec/25/time-travel-is-possible-heres-how-full-story-podcast",
+      "imageUrl": "https://i.guim.co.uk/img/media/54df9ea7525ae51d6593a728732c29742e45a6df/206_0_3710_2968/master/3710.jpg?width=140&quality=85&auto=format&fit=max&s=d84693991a4b39b70e04101c21cbf1a6",
+      "author": "Presented and produced by Madeleine Finlay, with Nicola Davis, sound design by Ross Burns; the executive producer was Ellie Bury",
+      "publishedAt": "2026-12-24T14:00:25+00:00",
+      "source": "The Guardian",
+      "category": "science"
+    },
+    {
+      "title": "Giant airship company goes into administration",
+      "description": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+      "author": "",
+      "publishedAt": "2026-12-24T13:34:28+00:00",
+      "source": "BBC News",
+      "category": "business"
+    },
+    {
+      "title": "We still don’t know what ultra processed foods really are - video",
+      "description": "A new definition of ultra-processed foods has recently been announced by the US health secretary, Robert F Kennedy Jr, aiming to try and make it clearer what they are, but has it actually helped? The Guardian’s science editor Ian Sample joins Madeleine Finlay to discuss the new definition and what UPFs actually are. Continue reading...",
+      "summary": "A new definition of ultra-processed foods has recently been announced by the US health secretary, Robert F Kennedy Jr, aiming to try and make it clearer what they are, but has it actually helped? The Guardian’s science editor Ian Sample joins Madeleine Finlay to discuss the new definition and what UPFs actually are.",
+      "url": "https://www.theguardian.com/science/video/2026/dec/24/we-still-dont-know-what-ultra-processed-foods-really-are-video",
+      "imageUrl": "https://i.guim.co.uk/img/media/a5ace7d8b8171166a4ab7ae2c24ad9696aefd888/191_0_4264_3413/master/4264.jpg?width=140&quality=85&auto=format&fit=max&s=cac541b41bd38c53ea5dd5dfcd6e7a40",
+      "author": "presented by Madeleine Finlay , with Ian Sample , produced by Joshan Chana , video by Luke John Smith , the executive producer was Ellie Bury",
+      "publishedAt": "2026-12-24T12:06:08+00:00",
+      "source": "The Guardian",
+      "category": "science"
+    },
+    {
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "description": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson told the club’s website in advance of the Boxing Day game at West Ham: “Before anything else, I want to send my very best wishes to Philippe and his family. His health is what matters most, and we are all behind him. Continue reading...",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures.",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "imageUrl": "https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=140&quality=85&auto=format&fit=max&s=d1d990541e811cadea23f0def36c4062",
+      "author": "Press Association and Guardian sport",
+      "publishedAt": "2026-12-24T12:05:55+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
+      "description": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those headlines are still going strong as 2027 approaches. The game ended in a 4-0 defeat for India, a scoreline that was acceptable even if what has happened since seems less so. The All India Football Federation (AIFF), fresh from winning the gold distinction in the Asian Football Confederation’s member association of the year award in November, still owes around a combined £4.4m to Brazil and Uruguay, who also made the long trip to the subcontinent. According to the Indian media, the Brazil FA is talking of taking the case to Fifa. Continue reading...",
+      "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. Here was a chance for Indian football to make headlines.",
+      "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
+      "imageUrl": "https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=140&quality=85&auto=format&fit=max&s=b6a52c398ef874af379b2e15c63d2b23",
+      "author": "John Duerden",
+      "publishedAt": "2026-12-24T12:00:26+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "description": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive title. So why does it all feel so underwhelming? Now that the Pep Guardiola and Jürgen Klopp eras in the Premier League are over, Arteta is English soccer’s most formidable managerial force. His Arsenal team are setting the standard and it’s difficult to imagine any other league rival getting close to them in the near future. Not since the Invincibles season more than two decades ago have the Gunners been in such a position. Continue reading...",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas.",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "imageUrl": "https://i.guim.co.uk/img/media/b66e2dd2242fa409a62dc20182415caf66f851c9/0_0_4171_3336/master/4171.jpg?width=140&quality=85&auto=format&fit=max&s=5a285369d0abe9da0ace2b7a68314e88",
+      "author": "Graham Ruthven",
+      "publishedAt": "2026-12-24T10:00:03+00:00",
+      "source": "The Guardian",
+      "category": "sports"
     },
     {
       "title": "Chess: Sick Carlsen faces World Rapid and World Blitz title tests in Istanbul",
@@ -314,15 +446,15 @@
       "category": "science"
     },
     {
-      "title": "The 100 best male footballers in the world 2026",
-      "description": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "imageUrl": "https://i.guim.co.uk/img/media/34a183eb8272dad9a716005ccdbf893f763de3cd/0_0_1250_1000/master/1250.jpg?width=140&quality=85&auto=format&fit=max&s=0d601283e89f5602cfbc6fb939649e0a",
-      "author": "Marcus Christenson, Tom Richards, Garry Blight and Steven Bloor",
-      "publishedAt": "2026-12-24T08:00:07+00:00",
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "description": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight listed oil companies – including Shell and the US giant ExxonMobil – are likely to report profits of $218bn for 2026, more than double the $104bn made in 2025 when oil markets recorded their steepest annual fall since the Covid pandemic. Continue reading...",
+      "summary": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight listed oil companies – including Shell and the US giant ExxonMobil – are likely to report profits of $218bn for 2026, more than double the $104bn made in 2025 when oil markets recorded their steepest annual fall since the Covid pandemic.",
+      "url": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "imageUrl": "https://i.guim.co.uk/img/media/ae268c045247b0d1c7040c9df0ee085080baf8aa/909_196_4499_3601/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=825b8e25ab00675e80e2e5718ee06eee",
+      "author": "Jillian Ambrose Energy correspondent",
+      "publishedAt": "2026-12-24T07:00:55+00:00",
       "source": "The Guardian",
-      "category": "sports"
+      "category": "business"
     },
     {
       "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
@@ -358,50 +490,6 @@
       "category": "world"
     },
     {
-      "title": "Charity food market helps families at Christmas",
-      "description": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
-      "summary": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
-      "url": "https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/448b/live/e4b18b50-fee6-11f1-9f6b-0f12987c0a22.jpg",
-      "author": "",
-      "publishedAt": "2026-12-24T06:10:51+00:00",
-      "source": "BBC News",
-      "category": "business"
-    },
-    {
-      "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
-      "description": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the virus believed to be fuelling a spike in some states. The number of coronavirus cases across the country surged by 51% in November, a December report released by the Australian Centre for Disease Control has found. Continue reading...",
-      "summary": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say Get our breaking news email , free app or daily news podcast Thousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the virus believed to be fuelling a spike in some states. The number of coronavirus cases across the country surged by 51% in November, a December report released by the Australian Centre for Disease Control has found.",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-      "imageUrl": "https://i.guim.co.uk/img/media/c68b930c8b040f3ef2c008e594040707d6a444c9/0_0_3096_2477/master/3096.jpg?width=140&quality=85&auto=format&fit=max&s=4a0bbd1a2f8f0106aed4c1447ab02de5",
-      "author": "Kat Wong",
-      "publishedAt": "2026-12-24T05:32:10+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
-      "description": "Max Rushden is joined by Barry Glendenning , John Brewin and Jonathan Wilson for an episode of readers’ questions. Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: What’s the best five-a-side team the panel could pull together from their phone contacts? What are the worst games the panel have had to watch and then not be asked about ? How long into the food offerings on Christmas Day at the Langdon household would each panelist last before having to tap out? Continue reading...",
-      "summary": "Max Rushden is joined by Barry Glendenning , John Brewin and Jonathan Wilson for an episode of readers’ questions. What are the worst games the panel have had to watch and then not be asked about ?",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
-      "imageUrl": "https://i.guim.co.uk/img/media/e359c391df81f083e8e05f1db74f2389e8364d44/366_0_4075_3261/master/4075.jpg?width=140&quality=85&auto=format&fit=max&s=41978bf4800291fc80b8a2609a3e0578",
-      "author": "Presented by Max Rushden , with Barry Glendenning, John Brewin and Jonathan Wilson. Produced by Tayo Popoola and Rory Symon, and our executive producer is Joel Grove",
-      "publishedAt": "2026-12-24T05:00:52+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "US and China agree to extend trade truce by six months",
-      "description": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "author": "",
-      "publishedAt": "2026-12-24T04:50:47+00:00",
-      "source": "BBC News",
-      "category": "business"
-    },
-    {
       "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
       "description": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 National Women’s Soccer League season, the club said on Wednesday, ending a seven-season spell with the team. Wilson, whose contract expires on 31 December, confirmed her departure in a social media post thanking teammates, staff and supporters. Continue reading...",
       "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 National Women’s Soccer League season, the club said on Wednesday, ending a seven-season spell with the team. Wilson, whose contract expires on 31 December, confirmed her departure in a social media post thanking teammates, staff and supporters.",
@@ -435,39 +523,6 @@
       "category": "sports"
     },
     {
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "description": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in September 2023, before learning in August 2024 that he had stage four bile duct cancer. Tributes poured in from across English football following the news, led by West Brom, where he spent the defining years of his career. Continue reading...",
-      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in September 2023, before learning in August 2024 that he had stage four bile duct cancer.",
-      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-      "imageUrl": "https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&quality=85&auto=format&fit=max&s=52ddbc2e1b33fd74314b1649b63f7f07",
-      "author": "Press Association and Guardian sport",
-      "publishedAt": "2026-12-23T23:26:01+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
-      "description": "Van Gerwen beats Keane Barry despite eye infection Wessel Nijman, Ryan Searle and Luke Woodhouse all out Michael van Gerwen saw off Ireland’s Keane Barry 3-1 to reach the last 32 at the PDC World Championship – but a number of other seeded players crashed out on another day of surprises. Despite playing with an infection affecting his right eye, the three-times champion cruised through the first two sets, losing just one leg. Barry hit back in style, though, sweeping the third set and taking the fourth to a decider, which Van Gerwen clinched 3-2 with a 92 checkout. The Dutchman will face Ryan Joyce when the tournament resumes after its Christmas break. Continue reading...",
-      "summary": "Van Gerwen beats Keane Barry despite eye infection Wessel Nijman, Ryan Searle and Luke Woodhouse all out Michael van Gerwen saw off Ireland’s Keane Barry 3-1 to reach the last 32 at the PDC World Championship – but a number of other seeded players crashed out on another day of surprises. Barry hit back in style, though, sweeping the third set and taking the fourth to a decider, which Van Gerwen clinched 3-2 with a 92 checkout.",
-      "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
-      "imageUrl": "https://i.guim.co.uk/img/media/0c395a9127869e3ff44341ab1fddc1146109909e/344_0_4272_3419/master/4272.jpg?width=140&quality=85&auto=format&fit=max&s=7850c94da32d6dfb6b7ed5e24d30803d",
-      "author": "Niall McVeigh and Press Association",
-      "publishedAt": "2026-12-23T23:14:57+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-      "description": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
-      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
-      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "imageUrl": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=140&quality=85&auto=format&fit=max&s=fb388e253dd60e8899d29232e1dd62ee",
-      "author": "Guardian sport",
-      "publishedAt": "2026-12-23T22:58:11+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
       "description": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz. Continue reading...",
       "summary": "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño. In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
@@ -479,17 +534,6 @@
       "category": "world"
     },
     {
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "description": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s men. And yet, this is a player Liverpool reportedly tried to sell in the summer. Gakpo has never felt like a main character at Anfield, often being a useful partner to higher-profile attackers and producing a steady stream of goals rather than a significant number of them. He managed an impressive 18 goals in 49 games in all competitions in 2024-25, with a shot conversion rate of 20.5%, helping Liverpool to win the Premier League title. Continue reading...",
-      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023.",
-      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "imageUrl": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&quality=85&auto=format&fit=max&s=8baabfd096748969234f3798ecf3f44b",
-      "author": "David Segar",
-      "publishedAt": "2026-12-23T19:00:40+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "The Guardian view on the star of Bethlehem: modern humanity needs its guiding lights too. | Editorial",
       "description": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. There is, though, a bigger picture to consider For followers of astronomy and celestial matters in general, it has been an unusually lively buildup to Christmas. An impressive supermoon is currently lighting up the winter night, at least when skies are clear. Earlier this month, Nicolaus Copernicus was making headlines after a stolen copy of his 1543 masterpiece, On the Revolutions of the Heavenly Spheres, was miraculously recovered after being spotted at a London auction. And there has been breaking news on the enduring mystery of the star of Bethlehem. In a study just published in the NPJ Heritage Science journal, a US academic concludes that the shining light that guided the magi to the place of Jesus’s birth was an astronomical impossibility . According to the gospel of Matthew , a star in the east appeared to the three wise men then “went before them, till it came and stood over where the young child was”. After modelling roughly 529m possible orbital configurations with the help of AI, Dr Aaron Adair finds that such a trajectory, at the relevant historical moment, could not have happened. Do you have an opinion on the issues raised in this article? If you would like to submit a response of up to 300 words by email to be considered for publication in our letters section, please click here . Continue reading...",
       "summary": "A study has concluded that the astronomy in the gospel of Matthew does not stand up to scientific scrutiny. Do you have an opinion on the issues raised in this article?",
@@ -499,17 +543,6 @@
       "publishedAt": "2026-12-23T18:30:39+00:00",
       "source": "The Guardian",
       "category": "science"
-    },
-    {
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "description": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles. Continue reading...",
-      "summary": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect. The assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles.",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "imageUrl": "https://i.guim.co.uk/img/media/a5454e1454edc999a649fc924a202407d8377c9c/30_0_2472_1979/master/2472.jpg?width=140&quality=85&auto=format&fit=max&s=5100db653e2727927c4015e8e430cd46",
-      "author": "Pjotr Sauer",
-      "publishedAt": "2026-12-23T17:21:09+00:00",
-      "source": "The Guardian",
-      "category": "world"
     },
     {
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -530,17 +563,6 @@
       "imageUrl": "https://i.guim.co.uk/img/media/c2397363c1a879a83eae414a2656ec6f99115430/703_0_4679_3744/master/4679.jpg?width=140&quality=85&auto=format&fit=max&s=15f680d822eb1818ffa4e951c988b299",
       "author": "Pablo Iglesias Maurer",
       "publishedAt": "2026-12-23T15:51:03+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "description": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin during an argument. The 34-year-old former winger was found guilty by an Amsterdam court in 2024 of helping to smuggle 1,363kg (3,000lb) of cocaine from Brazil in 2020. The Amsterdam court of appeal sentenced him to seven years in prison for the drug trafficking offence, one year more than the six-year sentence handed down in February 2024, ruling that his “criminal involvement” had been proven. Continue reading...",
-      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin during an argument. The 34-year-old former winger was found guilty by an Amsterdam court in 2024 of helping to smuggle 1,363kg (3,000lb) of cocaine from Brazil in 2020.",
-      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
-      "imageUrl": "https://i.guim.co.uk/img/media/7767de23c5e80efedb7e345dfc2ef2c89fc61a4c/363_0_3568_2855/master/3568.jpg?width=140&quality=85&auto=format&fit=max&s=9a4be5edd5d9a4d2a8761f2b7c970242",
-      "author": "AFP",
-      "publishedAt": "2026-12-23T13:05:42+00:00",
       "source": "The Guardian",
       "category": "sports"
     },
@@ -600,6 +622,17 @@
       "category": "world"
     },
     {
+      "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+      "description": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+      "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+      "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+      "imageUrl": null,
+      "author": "Selena Simmons-Duffin",
+      "publishedAt": "2026-12-23T11:41:34+00:00",
+      "source": "NPR",
+      "category": "health"
+    },
+    {
       "title": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
       "description": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an interesting prediction : were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million. Trump missed the target, failing to deliver on his promise to cut the immigrant population. He is now, however, set to prove Chamie right. Continue reading...",
       "summary": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit In 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed the United Nations Population Division, made an interesting prediction : were Trump to win, by 2024 the population of the United States would probably have shrunk by about 1 million people, to 323 million. Trump missed the target, failing to deliver on his promise to cut the immigrant population.",
@@ -622,17 +655,6 @@
       "category": "world"
     },
     {
-      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
-      "description": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea legend’s summer 2026 farewell and switch to Gotham FC now resembles one of those trademark feigned runs towards the back post before a sudden change of direction, after the striker, who has produced some of the best off-the-ball movement the Women’s Super League has seen, provided one of the most unexpected off-the-pitch moves in the division’s 15-year history. Yes, your phone is working; Sam Kerr has indeed re-signed for Chelsea , on a three-and-a-half-year contract, no less, merely six months after saying goodbye to the club where she had won five WSL titles as well as three Women’s FA Cups, three League Cups and the hearts of Chelsea fans everywhere. Continue reading...",
-      "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Yes, your phone is working; Sam Kerr has indeed re-signed for Chelsea , on a three-and-a-half-year contract, no less, merely six months after saying goodbye to the club where she had won five WSL titles as well as three Women’s FA Cups, three League Cups and the hearts of Chelsea fans everywhere.",
-      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
-      "imageUrl": "https://i.guim.co.uk/img/media/26d61d463409fd207e080e2fe079da13423922b3/81_0_1310_1048/master/1310.jpg?width=140&quality=85&auto=format&fit=max&s=2ef1de4afff7b79e41a4d6ea375b6755",
-      "author": "Tom Garry",
-      "publishedAt": "2026-12-23T10:00:31+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
       "description": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
       "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
@@ -642,28 +664,6 @@
       "publishedAt": "2026-12-23T10:00:00+00:00",
       "source": "NPR",
       "category": "health"
-    },
-    {
-      "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
-      "description": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus.",
-      "summary": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus.",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
-      "imageUrl": null,
-      "author": "Maria Godoy",
-      "publishedAt": "2026-12-23T09:41:55+00:00",
-      "source": "NPR",
-      "category": "health"
-    },
-    {
-      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
-      "description": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”. Continue reading...",
-      "summary": "Pyongyang issues statement days after Japan announced a national security overhaul and defence budget increase North Korea has denounced Japan’s new security strategy, describing its planned military buildup as “reckless” and warning the move could make Japan a target, the country’s state news agency reported on Wednesday. In a statement released by the Korean Central News Agency, a foreign ministry spokesperson said that Japan’s revisions “have provided a guarantee for turning Japan into a war state” and were “diversifying its capability for making a preemptive strike at neighboring countries”.",
-      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
-      "imageUrl": "https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=140&quality=85&auto=format&fit=max&s=b2992c4fab90b3d2da1b771cd7ae508d",
-      "author": "Guardian staff and agencies",
-      "publishedAt": "2026-12-23T05:12:59+00:00",
-      "source": "The Guardian",
-      "category": "world"
     }
   ]
 }
