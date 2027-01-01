@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T09:57:19.259160+00:00",
-  "edition": "evening",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T20:12:21.547782+00:00",
+  "edition": "morning",
+  "date": "2027-01-02",
   "articleCount": 60,
   "collectionWarnings": [],
   "articles": [
@@ -13,17 +13,6 @@
       "imageUrl": "https://i.guim.co.uk/img/media/7fb04aca4abbcfe0f1a794742f0037e439674358/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2cb5f0e3a7cdbfd4676543fa100c868e",
       "author": "Guardian sport",
       "publishedAt": "2027-01-01T00:00:05+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "description": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note. I want my five pints of Kronenbourg before desperately failing to kiss anyone as the clock strikes midnight and proceeding to vomit in a bush or fall asleep on Parker’s Piece on the walk home. If they don’t get past the bouncers, I guess we’ll all go to the Granta. For comparison, three years ago I saw in the new year working on TalkSport. Sunday morning UK time, 10pm-00.30am Melbourne time. The studio I was broadcasting in reset my pass at midnight, so when the show finished I couldn’t get out of the building. The security man had gone for a walk and I was banging on the windows until he let me out. I then drove out of the car park into gridlocked traffic. I wanted a separate lane for people who always drive down Collins Street at half past midnight on a Sunday night. I am not one of you. Continue reading...",
-      "summary": "I’ve got a £10 note. Sunday morning UK time, 10pm-00.30am Melbourne time.",
-      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "imageUrl": "https://i.guim.co.uk/img/media/5432b2b66b3e98dcb39779c0e7eb08cde562b937/0_0_4975_3980/master/4975.jpg?width=140&quality=85&auto=format&fit=max&s=9b438ac706edd6a1d25f9d0b68e46523",
-      "author": "Max Rushden",
-      "publishedAt": "2026-12-31T13:38:59+00:00",
       "source": "The Guardian",
       "category": "sports"
     },
@@ -61,26 +50,81 @@
       "category": "business"
     },
     {
-      "title": "The space telescopes uncovering the secrets of dark matter and dark energy - video",
-      "description": "If you’re interested in the secrets of the universe… there have been lots of treats recently. Two space telescopes - called Gaia and Nancy Grace Roman - have been making waves with their amazing snapshots of the cosmos…Uncovering fresh clues about black holes, dark matter, dark energy… and maybe even other habitable planets. So what have they found? Guardian Science editor joins co-host Madeleine Finlay to talk through the images. Continue reading...",
-      "summary": "If you’re interested in the secrets of the universe… there have been lots of treats recently. Two space telescopes - called Gaia and Nancy Grace Roman - have been making waves with their amazing snapshots of the cosmos…Uncovering fresh clues about black holes, dark matter, dark energy… and maybe even other habitable planets.",
-      "url": "https://www.theguardian.com/science/video/2026/dec/22/the-space-telescopes-uncovering-the-secrets-of-dark-matter-and-dark-energy-video",
-      "imageUrl": "https://i.guim.co.uk/img/media/9ed095ecb5d009604c9a5f1e707c386ecdd08916/446_0_3107_2487/master/3107.jpg?width=140&quality=85&auto=format&fit=max&s=d4b402ec4646a52ca85c33ffa04d8099",
-      "author": "Presented by Madeleine Finlay , with Ian Sample , produced by Joshan Chana , video by Luke John Smith , the executive producer was Ellie Bury",
-      "publishedAt": "2026-12-22T11:52:09+00:00",
+      "title": "AI is everywhere. Why aren’t more businesses embracing it? | Eduardo Porter",
+      "description": "Lack of trust in a technology devised by tech bros that exhibit contempt for their fellow humans remains a major issue for ordinary people Artificial intelligence’s capabilities are mind-boggling and improving at breakneck speed. Generative AI has been found to boost workers’ completion of legal tasks by somewhere between 50% and 130%, raise productivity in professional writing by 40% to 60%, and improve performance in business consulting by 40%. More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations. Most tasks performed by translators, public relations specialists, animal scientists and even biostatisticians can be performed faster and often better by large language models. Almost 60% of computer and mathematical occupations are exposed. Eduardo Porter is a journalist focused on economics and politics. He writes the newsletter Being There on Substack Continue reading...",
+      "summary": "More recent studies suggest that agentic AI can raise capabilities further, doubling the productivity of workers writing code. AI can perform tasks in a growing range of occupations.",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "imageUrl": "https://i.guim.co.uk/img/media/d28c74501d24d7ffd145b235c9b782435d12c168/7_56_3951_3162/master/3951.jpg?width=140&quality=85&auto=format&fit=max&s=895ae95ce5070ac5e2bcfb10e6126678",
+      "author": "Eduardo Porter",
+      "publishedAt": "2026-12-26T13:00:23+00:00",
       "source": "The Guardian",
-      "category": "science"
+      "category": "technology"
     },
     {
-      "title": "Transfer window opens, full EFL programme, Premier League news and more: football – live",
-      "description": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can mail Michael When does the transfer window close? The transfer window opens in England on Friday 1 January and lasts until the winter transfer deadline for Premier League clubs on Monday 1 February. In England, the window will close at 11pm (all times GMT). Continue reading...",
-      "summary": "The transfer window opens in England on Friday 1 January and lasts until the winter transfer deadline for Premier League clubs on Monday 1 February. In England, the window will close at 11pm (all times GMT).",
-      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "imageUrl": "https://i.guim.co.uk/img/media/67be5dcae6a5e4aa4acec0d2a248377b671f175e/682_0_6055_4845/master/6055.jpg?width=140&quality=85&auto=format&fit=max&s=e5c266f54106e7244a67a91c5200a88c",
-      "author": "Michael Butler",
-      "publishedAt": "2027-01-01T09:52:05+00:00",
+      "title": "Leeds United v Everton: Premier League – live",
+      "description": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have come from 2-0 down at half-time against Sheffield United to win 4-2 and move out of the bottom three for the first time since October. They move up to the dizzy heights of 19th in the table, while the Blades are 11th, three points off a playoff spot. View the Championship table Continue reading...",
+      "summary": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have come from 2-0 down at half-time against Sheffield United to win 4-2 and move out of the bottom three for the first time since October. View the Championship table Continue reading...",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+      "imageUrl": "https://i.guim.co.uk/img/media/74f9840c6a9038ea5fe1799b578cae8ba3235720/1138_0_3953_3162/master/3953.jpg?width=140&quality=85&auto=format&fit=max&s=647594a729cb69b8b31cae0139fb7d50",
+      "author": "Barry Glendenning",
+      "publishedAt": "2027-01-01T19:58:45+00:00",
       "source": "The Guardian",
       "category": "sports"
+    },
+    {
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "description": "It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton Saturday 12.30pm TNT Sports 1 Venue Amex Stadium Continue reading...",
+      "summary": "It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton Saturday 12.30pm TNT Sports 1 Venue Amex Stadium Continue reading...",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+      "imageUrl": "https://i.guim.co.uk/img/media/a92913ea7e2f75c6cb47f4f6b33cc1c93cb31f1c/339_248_6315_5051/master/6315.jpg?width=140&quality=85&auto=format&fit=max&s=572945c3a4721f1d22b43d82b1bd9e92",
+      "author": "Guardian sport",
+      "publishedAt": "2027-01-01T17:06:44+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "description": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading...",
+      "summary": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces.",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "imageUrl": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492",
+      "author": "Rachel Savage",
+      "publishedAt": "2027-01-01T15:49:49+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+      "description": "Manchester City’s to decide on Donnarumma on Saturday Alonso backs FPL ban over risks of team-news leaks Continue reading...",
+      "summary": "Manchester City’s to decide on Donnarumma on Saturday Alonso backs FPL ban over risks of team-news leaks Continue reading...",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+      "imageUrl": "https://i.guim.co.uk/img/media/9446096e9212b2e4be0d5cef8f5cb7f47ad6b406/1025_86_4265_3412/master/4265.jpg?width=140&quality=85&auto=format&fit=max&s=cd98e9911c60e3a84616b9a980beaaaf",
+      "author": "Guardian sport",
+      "publishedAt": "2027-01-01T13:00:19+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+      "description": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work The Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty. Spain are putting pressure on Cape Verde in their opening game of the 2026 World Cup. The clock is ticking towards the 47th minute of the first half and Aymeric Laporte is certain he is about to give Spain the lead after directing his header towards the far post. It seems impossible to stop. But, then, across the goal scampers a 40-year-old goalkeeper who produces a finger-top save to deny the centre-back. Continue reading...",
+      "summary": "The Cape Verde goalkeeper looks back on achieving worldwide fame at the World Cup after more than 20 years of hard work The Guardian Footballer of the Year is an award given to a player who has done something remarkable, whether by overcoming adversity, helping others or setting a sporting example by acting with exceptional honesty. Spain are putting pressure on Cape Verde in their opening game of the 2026 World Cup.",
+      "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+      "imageUrl": "https://i.guim.co.uk/img/media/e1710673986fe61c069d09b5c0a3b5c32a907c3b/342_0_5639_4510/master/5639.jpg?width=140&quality=85&auto=format&fit=max&s=6a19c1a6006ea5b8256a3aa381d063f8",
+      "author": "Cecilia Lagos in Santiago",
+      "publishedAt": "2027-01-01T12:00:18+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "The linguistic finesse of a sentence that changed Irish and UK history for ever",
+      "description": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA . Continue reading...",
+      "summary": "New book highlights intense diplomacy and personalities behind declaration that drew line under Troubles The sentence had 52 words, with numerous sub-clauses, and is now largely forgotten despite saving lives and reshaping the history of Ireland and the United Kingdom. It was tucked into the Downing Street declaration , a joint statement by the British and Irish governments that was announced to the world in December 1993 with a particular audience in mind: the Provisional IRA .",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/linguistic-finesse-sentence-that-changed-irish-uk-history-for-ever",
+      "imageUrl": "https://i.guim.co.uk/img/media/e734e41a58212862ea1b7fa275e2ec34ac8818ce/53_0_2100_1679/master/2100.jpg?width=140&quality=85&auto=format&fit=max&s=b1cbb443d950db0b333f53084959d370",
+      "author": "Rory Carroll Ireland correspondent",
+      "publishedAt": "2027-01-01T10:00:15+00:00",
+      "source": "The Guardian",
+      "category": "world"
     },
     {
       "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
@@ -94,28 +138,6 @@
       "category": "world"
     },
     {
-      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "description": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to light up our January. That means the humble Mill is back too, and we’ll start with our favourite grist providers, Manchester United . It seems home wins over Nottingham Forest and Sunderland weren’t quite enough to convince Mauricio Pochettino that his squad doesn’t need major investment this month. United’s shortlist includes Igor Matanovic , whose goals are leading Freiburg’s title charge. Sadly for Poch – and Freiburg’s title charge – Bayern Munich are also interested in the Croatia striker. Continue reading...",
-      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. United’s shortlist includes Igor Matanovic , whose goals are leading Freiburg’s title charge.",
-      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "imageUrl": "https://i.guim.co.uk/img/media/3318cc7c2ef060543f00211b4ce9ee3c3aba35f8/1120_382_3076_2460/master/3076.jpg?width=140&quality=85&auto=format&fit=max&s=a49f9b4d43c836958067af75a259a3fb",
-      "author": "Niall McVeigh",
-      "publishedAt": "2027-01-01T00:00:05+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "description": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the team’s Carabao Cup quarter-final defeat by Everton two weeks ago. Continue reading...",
-      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the team’s Carabao Cup quarter-final defeat by Everton two weeks ago.",
-      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "imageUrl": "https://i.guim.co.uk/img/media/af5c2db588833e137c9fc9e2f0c8c136d6a15184/0_239_2259_1807/master/2259.jpg?width=140&quality=85&auto=format&fit=max&s=10f1084e7c55f987fd5354d0a69d97cc",
-      "author": "Guardian sport",
-      "publishedAt": "2026-12-31T22:14:30+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
       "description": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran. Continue reading...",
       "summary": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran.",
@@ -125,17 +147,6 @@
       "publishedAt": "2026-12-31T17:05:15+00:00",
       "source": "The Guardian",
       "category": "world"
-    },
-    {
-      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-      "description": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Liverpool’s 5-2 Premier League comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’ first-half tackle on Alexis Mac Allister serious foul play. Villa were leading 2-0 when Mings was sent off after a video review. The video assistant referee, Matt Donohue, advised Madley that Mings caught Mac Allister “on the shin, with studs. Straight leg, serious foul play.” Continue reading...",
-      "summary": "The referee, Andy Madley, deemed Mings’ first-half tackle on Alexis Mac Allister serious foul play. Villa were leading 2-0 when Mings was sent off after a video review.",
-      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-      "imageUrl": "https://i.guim.co.uk/img/media/80b556061958a8345d288a71cd50817d501d8b16/909_0_4717_3774/master/4717.jpg?width=140&quality=85&auto=format&fit=max&s=6a11f493982ab308f0e12cb4bbcd61a3",
-      "author": "Ben Fisher",
-      "publishedAt": "2026-12-31T16:00:00+00:00",
-      "source": "The Guardian",
-      "category": "sports"
     },
     {
       "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
@@ -171,17 +182,6 @@
       "category": "business"
     },
     {
-      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-      "description": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz-Balart, a pro-intervention Cuban American congressman who spoke at Trump’s press conference at Mar-a-Lago on Monday following the US strikes on Havana, said this week he was “absolutely convinced” that Cuba’s communist government would not survive the remaining two years of Trump’s presidency. Continue reading...",
-      "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman from south Florida has cast doubt on whether Donald Trump could replicate his Venezuela strategy in Cuba, saying he does not believe there is a figure within the Cuban government equivalent to interim president Delcy Rodríguez who would be willing to follow Washington’s instructions. In a phone interview with the Guardian, Mario Díaz-Balart, a pro-intervention Cuban American congressman who spoke at Trump’s press conference at Mar-a-Lago on Monday following the US strikes on Havana, said this week he was “absolutely convinced” that Cuba’s communist government would not survive the remaining two years of Trump’s presidency.",
-      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-      "imageUrl": "https://i.guim.co.uk/img/media/8f6c1a7dbf5bb806cee03d4c9e919b9d0ca8b309/458_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=dfa5a847a643210a5499e6f8366dbcf8",
-      "author": "Angélica Franganillo Diaz in Miami",
-      "publishedAt": "2026-12-31T11:00:49+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
       "title": "‘There are just no buyers out there’: the homeowners trapped by the stagnant UK housing market",
       "description": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. The 50-year-old project manager had to relocate to Somerset for work and family reasons and has been trying to sell her three-bedroom house in Bournemouth since 2025. “I eventually had to let my home out for a year and rent in my new location,” she says of a financial balancing act that left her with a £300-a-month shortfall. “The tenant then refused to leave … despite me telling him this was my plan when he moved in. Continue reading...",
       "summary": "Higher interest rates triggered by the Iran war have had a huge impact on the finances and dreams of sellers “It has been a nightmare,” says Jane. “I eventually had to let my home out for a year and rent in my new location,” she says of a financial balancing act that left her with a £300-a-month shortfall.",
@@ -193,28 +193,6 @@
       "category": "business"
     },
     {
-      "title": "Greek cabinet ministers barred from testifying in Predator spyware trial",
-      "description": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful to Greece’s interests and national security. Continue reading...",
-      "summary": "Government says ban is necessary to safeguard national security as appeal by surveillance firm founder is heard Greece’s government has banned cabinet ministers from testifying at a landmark trial centred on an Israeli-made spyware scandal that has severely embarrassed the administration months before parliamentary elections. Ministers were due to give evidence from 15 January, but the government barred their testimony on Wednesday, citing 1976, 1985 and 2019 laws against disclosing information potentially harmful to Greece’s interests and national security.",
-      "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
-      "imageUrl": "https://i.guim.co.uk/img/media/08811976d751965d867860adadbe0e04e1787078/461_0_3768_3016/master/3768.jpg?width=140&quality=85&auto=format&fit=max&s=3da5f63146221fd0e495e2f7973dfe7b",
-      "author": "Jon Henley",
-      "publishedAt": "2026-12-31T06:00:43+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026",
-      "description": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI models have solved mathematical problems that eluded humans for more than a century; dramatically changed entire professions; carried out autonomous cyber-attacks that brought digital infrastructure to its knees; and even replicated themselves . AI today would baffle even a time traveler from January. At the same time, the year saw incredibly stupid behavior that threatened an industry in which hundreds of billions of dollars have been invested and on which the US stock market heavily depends. Some of what 2026 witnessed in the AI field would give credence to the weak pun of even human beings’ intelligence becoming artificial in the current day and age. It’s a young industry populated by people who wield stunning genius and basic ignorance with equal confidence. People are still trying things out and making mistakes, some of them huge. Continue reading...",
-      "summary": "Artificial intelligence may have supreme compute power, but the humans in its realm have behaved rather bizarrely The past year has seen remarkable advances in artificial intelligence. AI today would baffle even a time traveler from January.",
-      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-wrap-2026",
-      "imageUrl": "https://i.guim.co.uk/img/media/d68d6f7e891bfc8c93e25ed762ab8d5b7c04c0a8/381_0_4563_3651/master/4563.jpg?width=140&quality=85&auto=format&fit=max&s=9a8292fee2c3116520bbf2cbc0d9bea6",
-      "author": "Blake Montgomery US tech editor",
-      "publishedAt": "2026-12-30T16:00:26+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
       "title": "The space arms race is pushing us towards destruction. But it can be stopped – and this is how | Laura Grego",
       "description": "At times of high tension, catastrophic errors of judgment become more likely. Act now, and we might avert a devastating chain reaction ‘Was that the starting gun of the space arms race?” I’ve heard this sobering question many times since the US secretary of the air force, Troy Meink, acknowledged for the first time in September that it has deployed weapons in orbit. It was later revealed that the purpose of the deployment is to target adversary satellites that enable attacks on the US. Rather than signalling the start of an arms race, the announcement by the US, which has long been secretive about its military space programmes, is better viewed as part of a series of escalatory moves by rival powers. This includes a reported recent test of a Chinese space weapon system and Russia’s reported plan to potentially soon deploy a nuclear-armed satellite in space. As we enter 2027, it is clear the space arms race is accelerating, with the situation increasingly critical. Dr Laura Grego is a senior research director in the global security programme at the Union of Concerned Scientists Continue reading...",
       "summary": "This includes a reported recent test of a Chinese space weapon system and Russia’s reported plan to potentially soon deploy a nuclear-armed satellite in space. As we enter 2027, it is clear the space arms race is accelerating, with the situation increasingly critical.",
@@ -224,17 +202,6 @@
       "publishedAt": "2026-12-30T12:00:19+00:00",
       "source": "The Guardian",
       "category": "science"
-    },
-    {
-      "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
-      "description": "The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. Now on a break as she expects her first child, she reflects on a career spent breaking barriers Much of Kathryn Nesbitt’s officiating career has required blazing new trails. Her résumé, which begins with her first assignment in 2013, teems with distinguished feats. In 2020, she was the first woman to be named Major League Soccer’s assistant referee of the year and the first to work a men’s championship match in North America. In 2022, she became the first woman to officiate in a men’s World Cup knockout match. In 2023, she was part of the first US refereeing team to handle a World Cup final. This year provided its own famous firsts, working with established crewmates Tori Penso and Brooke Mayo as the first all-female, all-American crew at a men’s World Cup. Continue reading...",
-      "summary": "The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. In 2022, she became the first woman to officiate in a men’s World Cup knockout match.",
-      "url": "https://www.theguardian.com/football/2026/dec/30/kathryn-nesbitt-world-cup-female-referees",
-      "imageUrl": "https://i.guim.co.uk/img/media/edbbea511137608c2da32a7f9fdbfdf89a85cdf7/420_0_4295_3438/master/4295.jpg?width=140&quality=85&auto=format&fit=max&s=d50e8572ae1cf2d274a0ff0ef303a308",
-      "author": "Jeff Rueter",
-      "publishedAt": "2026-12-30T10:00:18+00:00",
-      "source": "The Guardian",
-      "category": "sports"
     },
     {
       "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
@@ -292,17 +259,6 @@
       "category": "business"
     },
     {
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "description": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. He and other young engineers on his team at a Wisconsin software company mostly spend their days overseeing artificial intelligence agents, he said. At his college internships, a single task or feature would take him all day . Now, at his first job, he’s constantly working “on multiple features at once”. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said. The shift has made him more efficient, Wood said, and he enjoys “working on much larger problems than I would have imagined before AI”. Continue reading...",
-      "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasks Michael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer program by hand. And if he is stuck on a bug or has a question, “AI’s gotten so good that I can ask it rather than having to spend time finding a senior software engineer,” he said.",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "imageUrl": "https://i.guim.co.uk/img/media/bba2c4f6d8e15ada71c47d1078c83a3c8de2904e/227_0_5445_4358/master/5445.jpg?width=140&quality=85&auto=format&fit=max&s=61c5630e828cf0698c9fcee0bf81e2b5",
-      "author": "Taylor Telford",
-      "publishedAt": "2026-12-22T16:00:07+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
       "title": "Moment Nasa spacecraft hit asteroid - and what happened next",
       "description": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
       "summary": "The crash was \"like something out of a disaster movie\", the BBC's science editor Rebecca Morelle says.",
@@ -325,6 +281,204 @@
       "category": "science"
     },
     {
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "description": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+      "author": "",
+      "publishedAt": "2027-01-01T19:10:11+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Rose Bowl postponed for first time as flooding and tornado threat batter southern California",
+      "description": "Wake Forest and Texas to meet on Saturday at 4pm ET Roads around Pasadena stadium submerged by flooding Rose Parade postponed for first time in 138 years The Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread flooding and the threat of tornadoes to southern California, with organizers urging fans to stay away from the stadium. The College Football Playoff quarter-final between No 4 Wake Forest and No 5 Texas will kick off at 1pm local time (4pm ET) on Saturday following a joint decision by tournament organizers, local authorities, both universities and their respective conferences. Continue reading...",
+      "summary": "Wake Forest and Texas to meet on Saturday at 4pm ET Roads around Pasadena stadium submerged by flooding Rose Parade postponed for first time in 138 years The Rose Bowl has been postponed until Saturday after a powerful winter storm brought widespread flooding and the threat of tornadoes to southern California, with organizers urging fans to stay away from the stadium. The College Football Playoff quarter-final between No 4 Wake Forest and No 5 Texas will kick off at 1pm local time (4pm ET) on Saturday following a joint decision by tournament organizers, local authorities, both universities and their respective conferences.",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/rose-bowl-postponed-wake-forest-texas-california-flooding",
+      "imageUrl": "https://i.guim.co.uk/img/media/b6aab16fd24a487caf25ada82e550246284c8a40/0_0_4890_3915/master/4890.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ebf6c491a0ba45ff7499f2337344e",
+      "author": "Guardian sport and agencies",
+      "publishedAt": "2027-01-01T19:07:23+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+      "description": "Aaron Ramsey’s Bristol City reign began with defeat while table-topping Boro thrashed rock-bottom Preston January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in England, after he passed away at the age of 82. Continue reading...",
+      "summary": "Aaron Ramsey’s Bristol City reign began with defeat while table-topping Boro thrashed rock-bottom Preston January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in England, after he passed away at the age of 82.",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "imageUrl": "https://i.guim.co.uk/img/media/51a703d95765a228519d5bc9adf2a17876838491/191_0_3006_2405/master/3006.jpg?width=140&quality=85&auto=format&fit=max&s=58eef580230cfaa710c42db75eaee9fc",
+      "author": "Luke McLaughlin and Michael Butler",
+      "publishedAt": "2027-01-01T17:54:12+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Championship roundup: Middlesbrough tighten grip at top with 7-1 mauling of Preston",
+      "description": "West Brom defeat Stoke and leapfrog them to second Norwich beat Lincoln, stretching unbeaten streak to 14 Middlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg. The Teessiders were in imperious form as they scored four goals before the break, with Aidan Morris claiming a double and Tommy Conway and Amario Cozier-Duberry also finding the net. Continue reading...",
+      "summary": "West Brom defeat Stoke and leapfrog them to second Norwich beat Lincoln, stretching unbeaten streak to 14 Middlesbrough strengthened their position at the top of the Championship table as they thrashed Preston 7-1 to claim their biggest victory under Kim Hellberg. The Teessiders were in imperious form as they scored four goals before the break, with Aidan Morris claiming a double and Tommy Conway and Amario Cozier-Duberry also finding the net.",
+      "url": "https://www.theguardian.com/football/2027/jan/01/championship-roundup-millwall-wolves-middlesbrough-southampton-west-ham",
+      "imageUrl": "https://i.guim.co.uk/img/media/757bc3198b4b906abd3ef14b2576ae2cf66e17ac/212_0_4582_3665/master/4582.jpg?width=140&quality=85&auto=format&fit=max&s=6e96b54707f560766ea5c3aeaedc2b5c",
+      "author": "Press Association",
+      "publishedAt": "2027-01-01T17:53:33+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "Virginia governor declares state of emergency to tackle cyber threats",
+      "description": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services”. Continue reading...",
+      "summary": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services”.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "imageUrl": "https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=de8e68db8a146c2c1f9bb791329c9b77",
+      "author": "Sara Braun",
+      "publishedAt": "2027-01-01T17:41:06+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "The Guardian view on early-onset cancer: a medical mystery and a societal wake-up call",
+      "description": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at why some cancers are rising faster in younger adults and what governments can do to reverse this worrying trend It is one of the most baffling mysteries in modern medicine. Across the developed world there has been a worrying rise in so-called early-onset cancers – that is, cases affecting people below the age of 50. A recent report from the World Cancer Research Fund found that the rates of bowel, uterine and kidney cancers in under-50s in England had more than doubled between 2001 and 2023, rising faster than the rate in older people. Another study published this year found that rates of 11 cancers rose among younger adults in England between 2001 and 2019. International research suggests that some cancers, notably bowel cancer, are increasing disproportionately rapidly among younger adults. These findings have shaken up settled assumptions about the nature of cancer itself, and senior researchers have begun calling for an urgent research programme to tackle what they have named a “ tsunami of cancer ”. The fact that this is occurring in multiple cancers and multiple countries suggests that there are powerful and widespread underlying causes. But the rise in the young has only been a central question in cancer research since the early 2020s, as the scale of the problem became apparent. As a result, much of the most recent work is aimed at analysing existing data to confirm which cancers are rising and which age groups are most affected, and to try to link well‑known lifestyle factors or pollutants to the rise. This has produced many useful results. But this approach is vulnerable to the streetlight effect: researchers may concentrate on familiar risk factors simply because these are the ones they know how to measure. Continue reading...",
+      "summary": "Another study published this year found that rates of 11 cancers rose among younger adults in England between 2001 and 2019. International research suggests that some cancers, notably bowel cancer, are increasing disproportionately rapidly among younger adults.",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/the-guardian-view-on-early-onset-cancer-a-medical-mystery-and-a-societal-wake-up-call",
+      "imageUrl": "https://i.guim.co.uk/img/media/35142d02632f0283952ef16e472f76500f72b341/1440_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=d85cddbf0d0a544fd8e9ba2ae2645d74",
+      "author": "Editorial",
+      "publishedAt": "2027-01-01T17:30:25+00:00",
+      "source": "The Guardian",
+      "category": "science"
+    },
+    {
+      "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+      "description": "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Outside, a colourful pop-art poster depicts Aaron Ramsey as a superhero, red cape soaring through the air. Leaning into the West Country thing, the establishment has christened him Ciderman. Bristol City require a saviour to maintain their Championship status and the early signs, chiefly a swarming second-half performance, were positive despite Ramsey’s first game ending in defeat. West Ham, a team belatedly on the up under Scott Parker, rise to sixth but the hosts were the better side after the break, only for the substitute Mohamadou Kanté to strike late on. Continue reading...",
+      "summary": "The Three Lions pub in Bedminster, a mile down the road from Ashton Gate, has made a habit of welcoming new managers to the city and this week it was no different. Leaning into the West Country thing, the establishment has christened him Ciderman.",
+      "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+      "imageUrl": "https://i.guim.co.uk/img/media/c8afd274602218848534d3b6aa9ede1c9fa5fe77/243_0_4008_3205/master/4008.jpg?width=140&quality=85&auto=format&fit=max&s=a437b29088ded08ad2130e3e5d2fbc00",
+      "author": "Ben Fisher at Ashton Gate",
+      "publishedAt": "2027-01-01T17:10:35+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "GWR train drivers offered 18% pay rise and end to Sunday premium",
+      "description": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them. Continue reading...",
+      "summary": "DfT says cost of agreement would be mitigated by service no longer having to pay more for Sunday working The government has proposed an 18% pay increase for Great Western Railway (GWR) train drivers as part of a “buyout” deal in return for a change in “outdated” working practices. If the offer is accepted by members of the train drivers’ union Aslef, Sundays would be considered part of the working week, with drivers no longer paid a premium to work them.",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+      "imageUrl": "https://i.guim.co.uk/img/media/43a7d385471b3407210102d3c5ba870961226164/657_521_3812_3050/master/3812.jpg?width=140&quality=85&auto=format&fit=max&s=15b93eb3a4afc63f50dc1a13264256b6",
+      "author": "Caroline Davies",
+      "publishedAt": "2027-01-01T16:46:48+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Outcry after Trump seeks use of cold war-era anti-communist law",
+      "description": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from legal experts and members and supporters of the DSA, who will next week see five members sworn into Congress. Donald Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with a party who tries to overthrow the government of the United States. Continue reading...",
+      "summary": "DSA supporters push back after president directs officials to use 1954 Communist Control Act The authorization of a cold war-era anti-communist law that could potentially be used to investigate leftists and members of the Democratic Socialists of America got strong pushback from legal experts and members and supporters of the DSA, who will next week see five members sworn into Congress. Donald Trump invoked the 1954 Communist Control Act, which opens the door to federal prosecution of anyone affiliated with a party who tries to overthrow the government of the United States.",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+      "imageUrl": "https://i.guim.co.uk/img/media/5ccc0c41554e89fafb7511ffad1a47cc3e8e36ec/408_0_4080_3264/master/4080.jpg?width=140&quality=85&auto=format&fit=max&s=e72927b0dd657f84c43816e5f55676fd",
+      "author": "Edward Helmore",
+      "publishedAt": "2027-01-01T16:36:22+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+      "description": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas. Continue reading...",
+      "summary": "Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank Israeli strikes in Gaza have killed at least 20 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took power in Israel early last month. Casualties included at least seven members of a single family killed in a series of strikes on and around an apartment in the Tuffah neighbourhood of Gaza City, near the “yellow line” that separates Israeli-controlled parts of Gaza from those controlled by Hamas.",
+      "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "imageUrl": "https://i.guim.co.uk/img/media/4d3fdd8a41a04404b244b22093959f2af3a1345c/406_0_4076_3260/master/4076.jpg?width=140&quality=85&auto=format&fit=max&s=5c51a67fea3e5571828fe0fff3e85d53",
+      "author": "Jason Burke in Jerusalem",
+      "publishedAt": "2027-01-01T15:56:35+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "description": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”. Such inscrutable advertising copy has left many of us grappling with existential questions. Who are these for? What are the rest of us supposed to glean from them? And, do words have meaning any more? Continue reading...",
+      "summary": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San Francisco are bombarded with spell-like incantations such as “auth for agents”, or “always-on agents for finally launching pentesters,” or, simply, “that’s so agentic”.",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "imageUrl": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=140&quality=85&auto=format&fit=max&s=8043f94f98550b22cc4a3dfeddc45f0b",
+      "author": "Kari Paul",
+      "publishedAt": "2027-01-01T15:00:23+00:00",
+      "source": "The Guardian",
+      "category": "technology"
+    },
+    {
+      "title": "Inside the lobbying war over the US AI laws",
+      "description": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business & my customers. We can’t afford it,” said one of Gavin Newsom. Dozens of these billboards blanketed Interstate 80, between the Bay Area and Sacramento, during the summer of 2025. They had been paid for by Chamber of Progress, a tech trade group that counts companies such as Amazon, Uber and DoorDash, among its members. Continue reading...",
+      "summary": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. SB 7 will hurt my business & my customers.",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "imageUrl": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=140&quality=85&auto=format&fit=max&s=a4c0ec4c5769fea753a04681dfea4e83",
+      "author": "Katie McQue",
+      "publishedAt": "2027-01-01T15:00:22+00:00",
+      "source": "The Guardian",
+      "category": "technology"
+    },
+    {
+      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "description": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone. Come and see for yourself,” said a voiceover from Khan, whose office is spending £7m on a campaign to challenge disinformation about the capital promoted by the US president and others. Continue reading...",
+      "summary": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful message of togetherness”, according to the office of its mayor, Sadiq Khan, in an apparent riposte to critics of the city including Donald Trump. “London is for everyone.",
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "imageUrl": "https://i.guim.co.uk/img/media/8dd726bb2bdd8b4d5a36d3d618396637a17d4bd5/1008_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=c448df430cdc9ff9bad77ceae9be55cc",
+      "author": "Ben Quinn Political correspondent",
+      "publishedAt": "2027-01-01T14:59:01+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "description": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks. Continue reading...",
+      "summary": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme risks, including AI models escaping human control, manipulation of people, spreading biological and nuclear weapons and launching autonomous cyber-attacks.",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "imageUrl": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=140&quality=85&auto=format&fit=max&s=3e099255f637154dc7c60d2ab91e10f4",
+      "author": "Robert Booth and Rebecca Bailey",
+      "publishedAt": "2027-01-01T14:11:33+00:00",
+      "source": "The Guardian",
+      "category": "technology"
+    },
+    {
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "description": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar. Continue reading...",
+      "summary": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow).",
+      "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "imageUrl": "https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&quality=85&auto=format&fit=max&s=cd52a3db574912521f6e44296850b26d",
+      "author": "Luke Harding",
+      "publishedAt": "2027-01-01T13:26:36+00:00",
+      "source": "The Guardian",
+      "category": "world"
+    },
+    {
+      "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+      "description": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George ’s pickled appendage after paying £5,000 for it at auction. The toe, which was removed in 1999 because of a genetic deformity, has been preserved in vodka and kept behind George’s home bar for 27 years. Continue reading...",
+      "summary": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. The toe, which was removed in 1999 because of a genetic deformity, has been preserved in vodka and kept behind George’s home bar for 27 years.",
+      "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+      "imageUrl": "https://i.guim.co.uk/img/media/7d06a5f70c4294a230c7f4917ae80ecff3bb5b99/148_0_1958_1566/master/1958.jpg?width=140&quality=85&auto=format&fit=max&s=a30c77fd57d74351d5b3e8e8d85bedb9",
+      "author": "Josh Halliday North of England editor",
+      "publishedAt": "2027-01-01T11:58:39+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "description": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e674/live/332ccd50-05cf-11f2-857b-116d6e26972c.jpg",
+      "author": "",
+      "publishedAt": "2027-01-01T11:47:07+00:00",
+      "source": "BBC News",
+      "category": "world"
+    },
+    {
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "description": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs including Bristol City, Wrexham and Ipswich. The defender made the first of 119 Wrexham appearances in February 1966. Continue reading...",
+      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs including Bristol City, Wrexham and Ipswich.",
+      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "imageUrl": "https://i.guim.co.uk/img/media/7393b9b30c7b36a232c9aa932a224b6cf8ef0c77/152_0_4964_3972/master/4964.jpg?width=140&quality=85&auto=format&fit=max&s=d9f35715c833ce88351fd7d264ad67f3",
+      "author": "Associated Press",
+      "publishedAt": "2027-01-01T11:33:45+00:00",
+      "source": "The Guardian",
+      "category": "sports"
+    },
+    {
       "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
       "description": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge The best division in football reaches its climax on Sunday. It may even be the best division ever, if the Vikings and Packers win this week. If they do, the NFC North will finish a combined 35-9 against non-division opponents beating the bar set by the 1984 AFC West (31-9). All the better that this quartet’s champion will be decided with a head-to-head showdown. The winner also secures at least the NFC’s No 2 playoff seed with the No 1 seed still on the table. To get the No 1 seed Sunday’s winner would have to win out and get some help from the 49ers’ next two opponents, the Eagles and Cardinals (both 4-11). Continue reading...",
       "summary": "The best division in football arrives at its climax on Sunday with Chicago looking to secure the season sweep and Detroit out for revenge The best division in football reaches its climax on Sunday. The winner also secures at least the NFC’s No 2 playoff seed with the No 1 seed still on the table.",
@@ -341,7 +495,7 @@
       "summary": "On the heels of another sports year that was chock full of surprises, Guardian US contributors make their bold predictions for the months to come The best, worst and weirdest of American sports in 2026 Here are our bold predictions for 2027 in sports. Please note the bold (or should that be bold ?) in bold predictions: these are mostly to be taken with a pinch of salt.",
       "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
       "imageUrl": "https://i.guim.co.uk/img/media/b37c4216a5da2ba5d2b0e16578b58d4cbd3a1285/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2e735f5e981cae9cbd21b0bacd356521",
-      "author": "Alexander Abnos, Ella Brockway, Tumaini Carayol, Beau Dure, Lee Escobedo, Bryan Armen Graham, Andrew Lawrence, Nicholas Levine, Ewan Murray and Leon Sonkin",
+      "author": "Alexander Abnos, Ella Brockway, Tumaini Carayol, Beau Dure, Lee Escobedo, Bryan Armen Graham, Andrew Lawrence, Nicholas Levine, Ewan Murray, Leon Sonkin and Karim Zidan",
       "publishedAt": "2027-01-01T09:00:15+00:00",
       "source": "The Guardian",
       "category": "sports"
@@ -413,32 +567,10 @@
       "category": "world"
     },
     {
-      "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
-      "description": "Popovic is the first foreign manager to take charge of Ulsan HD FC He announced his exit following the postponement of the Asian Cup Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after confirming his departure from the national team. Popovic led the Australians to ⁠the knockout ⁠rounds ​of the World Cup in July, losing on penalties to Egypt in the last ⁠32, but announced on Monday he was standing down from the role following protracted negotiations with Football Australia. Continue reading...",
-      "summary": "Popovic is the first foreign manager to take charge of Ulsan HD FC He announced his exit following the postponement of the Asian Cup Former Socceroos manager Tony Popovic has been appointed head coach ⁠of South Korea’s Ulsan HD, less than a week after confirming his departure from the national team. Popovic led the Australians to ⁠the knockout ⁠rounds ​of the World Cup in July, losing on penalties to Egypt in the last ⁠32, but announced on Monday he was standing down from the role following protracted negotiations with Football Australia.",
-      "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
-      "imageUrl": "https://i.guim.co.uk/img/media/f6dce9b86a8b40867585ee3304fcd8869dbe2cd5/524_0_4132_3304/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=f3fe42dd4b1601c4b29889194b75c5eb",
-      "author": "Reuters",
-      "publishedAt": "2026-12-31T21:28:55+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
-      "description": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English clubs. However, the clause increases by €10m (£8m) on 15 January and the Merseyside club have made their move. Fernández has scored 10 times in 18 matches this season, including nine goals in the league, and David Moyes is desperate for reinforcements up front. A shambolic summer transfer window left him with just the raw Thierno Barry, who has 13 goals so far –, including seven in the league, as his only striker. Continue reading...",
-      "summary": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. Fernández has scored 10 times in 18 matches this season, including nine goals in the league, and David Moyes is desperate for reinforcements up front.",
-      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
-      "imageUrl": "https://i.guim.co.uk/img/media/723800460ce8599b18fa2e1f7b857ad00ea3e53f/532_128_3046_2437/master/3046.jpg?width=140&quality=85&auto=format&fit=max&s=186c08fb58f47a03d43d9479a9206518",
-      "author": "Press Association",
-      "publishedAt": "2026-12-31T21:00:19+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "BBC Inside Science",
       "description": "What does 2027 have in store for science?",
       "summary": "What does 2027 have in store for science?",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
       "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
       "author": "",
       "publishedAt": "2026-12-31T21:00:00+00:00",
@@ -491,7 +623,7 @@
     },
     {
       "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-      "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading...",
+      "description": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent more than 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading...",
       "summary": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind.",
       "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
       "imageUrl": "https://i.guim.co.uk/img/media/fe35473b0332ffa218e2bf09f44bae6331bc910d/582_0_2918_2333/master/2918.jpg?width=140&quality=85&auto=format&fit=max&s=aec8c90ccafb436f51b20c99bc97e9be",
@@ -512,28 +644,6 @@
       "category": "world"
     },
     {
-      "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-      "description": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would examine any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime. Continue reading...",
-      "summary": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would examine any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime.",
-      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-      "imageUrl": "https://i.guim.co.uk/img/media/fbeab89870f2d0211560e019b70df4bf46f16737/1155_34_5717_4573/master/5717.jpg?width=140&quality=85&auto=format&fit=max&s=8b1ee212b5f8ad6e21f1f7eb81f305f7",
-      "author": "Jon Henley",
-      "publishedAt": "2026-12-31T13:41:41+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
-      "description": "US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026 Don’t already get First Thing in your inbox? Sign up here Good morning and happy last day of 2026. The Cuban president, Miguel Díaz-Canel, has accused the US of seeking geopolitical domination and using “lies, slander and manipulation” to justify its bombing of a naval shipyard this week. What does the US say? Trump has doubled down on his claims that Cuba possesses a menacing arsenal, reposting on Truth Social a supportive statement from Palmer Luckey, a US weapons manufacturer who offered a $1m bet that Cuban drones could hit the US. He has also maintained that some of the reasoning behind the attack was that “we want to see a free Cuba”. What will the US do next? Trump has given mixed signals about his next moves, reserving the right to order fresh airstrikes but also hailing what he described as “extremely good talks” that were happening on an hourly basis between the secretary of state, Marco Rubio, and Cuban officials. Diplomatic fallout: While Cuban-Americans rallied in the streets of Florida in support of the strikes, fresh street protests around the world underlined the Trump administration’s diplomatic isolation. ‘A recipe for unintended escalation’: Ricardo Zúñiga, the Cuba negotiator for the Obama administration, spoke to the Guardian about the US airstrikes and the future of US-Cuba relations. Trump’s shifting timeline: Several times in recent months, Trump has asserted that the hostility between Washington and Tehran began before the 1979 Islamic revolution. The Guardian’s Robert Tait delves into the possible reasons why the president’s timeline has changed. Continue reading...",
-      "summary": "What will the US do next? ‘A recipe for unintended escalation’: Ricardo Zúñiga, the Cuba negotiator for the Obama administration, spoke to the Guardian about the US airstrikes and the future of US-Cuba relations.",
-      "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
-      "imageUrl": "https://i.guim.co.uk/img/media/1371d278284f3e82dd5fee4823754380f4834513/730_0_6006_4807/master/6006.jpg?width=140&quality=85&auto=format&fit=max&s=d7784b9ed358af4be860884cc721522e",
-      "author": "Vivian Ho",
-      "publishedAt": "2026-12-31T11:56:18+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
       "title": "US housing market is in a slump – and next year might not be much better",
       "description": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market. Next year isn’t expected to be much better. The housing market was looking up at the beginning of 2026. Mortgage rates were falling, asking rents were going down, and home sales were projected to grow. Continue reading...",
       "summary": "‘Toxic combination’ of high mortgage rates, high house prices and weak sales have caused pain – will the new Congress act? It’s been a rough year for the housing market.",
@@ -545,17 +655,6 @@
       "category": "business"
     },
     {
-      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
-      "description": "Reasons cited include stadiums and training pitches Women’s team get £1m a year from John Coates and club Stoke City say their women’s team will not apply for promotion to Women’s Super League 2, despite sitting third in tier three at the halfway stage of the season. Steph Wakelin, the club’s women and girls’ performance director, gave a number of reasons in an in-house interview , including stadiums, availability of pitches at their training ground and what she called a “massive jump” in staffing and operational requirements. Continue reading...",
-      "summary": "Reasons cited include stadiums and training pitches Women’s team get £1m a year from John Coates and club Stoke City say their women’s team will not apply for promotion to Women’s Super League 2, despite sitting third in tier three at the halfway stage of the season. Steph Wakelin, the club’s women and girls’ performance director, gave a number of reasons in an in-house interview , including stadiums, availability of pitches at their training ground and what she called a “massive jump” in staffing and operational requirements.",
-      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
-      "imageUrl": "https://i.guim.co.uk/img/media/cdd1e75b2dba7aa7e878c6bdd95e8e717b48775b/381_106_2248_1798/master/2248.jpg?width=140&quality=85&auto=format&fit=max&s=27c999233ec2ea30d5eebf1ea55905d2",
-      "author": "Tom Garry",
-      "publishedAt": "2026-12-31T09:24:54+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
       "title": "The best, worst and weirdest of American sports in 2026",
       "description": "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sports For every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. With the more conventional end-of-year honors largely accounted for, we’ve taken a somewhat broader view, recognizing everything from cathartic comebacks, improbable love stories and acts of sporting decency to petty feuds, craven profiteering and spectacular lapses in judgment. Here are our yearbook superlatives for the best, worst and weirdest of the past 12 months. Continue reading...",
       "summary": "From the heroes to the haters to the hopelessly delusional, Guardian US contributors dole out 66 yearbook superlatives for another unforgettable 12 months in American sports For every moment of triumph and disaster on the field of play in 2026, there was something equally memorable happening in the stands, behind a microphone, in the boardroom or across the liminal spaces of the internet. Here are our yearbook superlatives for the best, worst and weirdest of the past 12 months.",
@@ -565,105 +664,6 @@
       "publishedAt": "2026-12-31T09:00:45+00:00",
       "source": "The Guardian",
       "category": "sports"
-    },
-    {
-      "title": "Scientists taking ingenious steps in search for aliens",
-      "description": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Another year without a hint of alien contact. Yet a leading expert has said the search for life beyond Earth remains high on the agenda for space agencies. Prof Andrew Siemion, an astrophysicist and the director of the Breakthrough Listen programme at the University of Oxford, said that while humans have been gazing up at the sky for thousands of years, only a small fraction of the universe has been searched for signatures of extraterrestrial life. Continue reading...",
-      "summary": "Search for extraterrestrial life has largely relied on scanning for radio signals but experts now look for unusual events Another year without a hint of alien contact. Yet a leading expert has said the search for life beyond Earth remains high on the agenda for space agencies.",
-      "url": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
-      "imageUrl": "https://i.guim.co.uk/img/media/2701346511e8daf3727c4c8c083e77c56d8be152/0_1_5000_3998/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0683b4b81fb2a8c5189341c3d570b9cf",
-      "author": "Nicola Davis Science correspondent",
-      "publishedAt": "2026-12-31T08:00:45+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "Astronaut wants to inspire more girls into space",
-      "description": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
-      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg",
-      "author": "",
-      "publishedAt": "2026-12-31T06:14:43+00:00",
-      "source": "BBC News",
-      "category": "science"
-    },
-    {
-      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-      "description": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech , I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others seem more realistic. The key to figuring out which is which is understanding human desire. You cannot overestimate how insatiable human desire is. The moment that we have something, we come up with something new to want. What is the aim of your industry? In the sense that the aim of medicine is for people to feel better and live longer, and the aim of novels (perhaps) is for people to have a fuller experience of being alive. How far are we now from the full aim of that industry being fulfilled? I imagine the answer is “really quite far.” What if your job could be done perfectly by a machine? Just imagine it for a moment without fear. What’s the next thing we’d need on the ladder implied by “the aim of the industry”? What do the very richest people in the world get as a product of your industry? What are the fun little extras that people pay over the odds for? What is something (like a beautiful view from a penthouse) that you think you just can’t have because it’s so laborious and exhausting to obtain? Naomi Alderman is an author and games writer. Her latest nonfiction book is Don’t Burn Anyone at the Stake Today and her latest novel is The Strangers A version of this piece was first published on Naomi Alderman’s Substack Continue reading...",
-      "summary": "What is the aim of your industry? How far are we now from the full aim of that industry being fulfilled?",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-      "imageUrl": "https://i.guim.co.uk/img/media/4f5788a8bf881b0217ce47b7de4bd7a6460decc4/0_0_6634_5307/master/6634.jpg?width=140&quality=85&auto=format&fit=max&s=eb7babc29767eb5667b3812ca533a77a",
-      "author": "Naomi Alderman",
-      "publishedAt": "2026-12-31T06:00:42+00:00",
-      "source": "The Guardian",
-      "category": "science"
-    },
-    {
-      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
-      "description": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story. Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world about the mortal peril into which it’s now pitched. And he did so the best way he knew how: witty liberal commentary in erudite east coast periodicals and meta-textual podcasts. Continue reading...",
-      "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. Simon Rich did it to save our souls.",
-      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
-      "imageUrl": "https://i.guim.co.uk/img/media/9697c208d5408b1d6cde8fc9ec8eb97b13013dce/3979_809_2711_2168/master/2711.jpg?width=140&quality=85&auto=format&fit=max&s=96cb6e84e7341de7864c3b03a964dcc5",
-      "author": "Catherine Shoard",
-      "publishedAt": "2026-12-31T05:00:44+00:00",
-      "source": "The Guardian",
-      "category": "technology"
-    },
-    {
-      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
-      "description": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin. Continue reading...",
-      "summary": "Ruling junta’s ‘unlawful’ order could leave Mahamid nomads stateless, say rights groups Tens of thousands of Arab nomads have fled Niger ahead of a 31 December deadline for them to leave the country over alleged support for jihadists. The interior minister, Gen Mohamed Toumba, announced the expulsion of the Mahamid Arabs in April, alleging that some of them were supporting armed groups operating in the Lake Chad basin.",
-      "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
-      "imageUrl": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29",
-      "author": "Eromo Egbejule West African correspondent",
-      "publishedAt": "2026-12-31T05:00:42+00:00",
-      "source": "The Guardian",
-      "category": "world"
-    },
-    {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "description": "The latest attacks have drawn condemnation from countries around the world.",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
-      "author": "",
-      "publishedAt": "2026-12-31T01:16:09+00:00",
-      "source": "BBC News",
-      "category": "world"
-    },
-    {
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "description": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night . Andoni Iraola was on the losing end of that seesawing contest at Anfield but this time he was able to celebrate as Chiesa scored with his first touch to cap a wild comeback, sparked by the first-half dismissal of Tyrone Mings, at which point Aston Villa led 2-0. Chiesa has found minutes hard to come by since joining Liverpool but he will go down as a cult hero because of moments like this. He now has more Premier League goals (three) than starts (two). By the end of more than 105 minutes, Liverpool’s joyous away support were cycling through the Christmas songs, Lewis Koumas and Florian Wirtz adding to the lopsided scoreline. Koumas, also a sub, missed a chance to make it six at the death, when Villa’s flying start felt an awful long time ago. Liverpool finished the game stroking the ball around defence, with Giovanni Leoni, the 20-year-old making his Premier League debut, among those to revel in the victory. Continue reading...",
-      "summary": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night .",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-      "imageUrl": "https://i.guim.co.uk/img/media/d18ddb0005619dc726ab450d4e28d41354933347/477_0_2965_2372/master/2965.jpg?width=140&quality=85&auto=format&fit=max&s=824f932934ba0758ae59c319fc5f3b73",
-      "author": "Ben Fisher at Villa Park",
-      "publishedAt": "2026-12-30T22:25:11+00:00",
-      "source": "The Guardian",
-      "category": "sports"
-    },
-    {
-      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
-      "description": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months. Continue reading...",
-      "summary": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months.",
-      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
-      "imageUrl": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
-      "author": "Reuters",
-      "publishedAt": "2026-12-30T21:20:02+00:00",
-      "source": "The Guardian",
-      "category": "business"
-    },
-    {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "description": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
-      "author": "",
-      "publishedAt": "2026-12-30T18:49:24+00:00",
-      "source": "BBC News",
-      "category": "world"
     }
   ]
 }
